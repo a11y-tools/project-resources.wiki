@@ -1,3 +1,3 @@
-[Home](/)
+[Home]()
 
-[Meetings](/#meetings)
+[Meetings](#meetings)
