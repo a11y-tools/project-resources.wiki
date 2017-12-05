@@ -1,3 +1,3 @@
-[Home](wiki)
+[Home](/)
 
-[Meetings](wiki#meetings)
+[Meetings](/#meetings)
