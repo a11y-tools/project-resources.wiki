@@ -1,7 +1,7 @@
 ## A11y Tools
 
 ## Meetings
-* [Design and Development Coordination Meetings](wiki/Design_and_Development_Coordination_Meetings)
+* [Design and Development Coordination Meetings](wiki/Design-and-Development-Coordination-Meetings)
 
 ## Collaborators
 
