@@ -1,3 +1,3 @@
-[Home]()
+[Home](https://github.com/a11y-tools/project-resources/wiki/)
 
-[Meetings](#meetings)
+[Meetings](https://github.com/a11y-tools/project-resources/wiki/#meetings)
