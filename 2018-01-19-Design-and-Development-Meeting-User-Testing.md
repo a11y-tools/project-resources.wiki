@@ -33,4 +33,5 @@
   * Introduction to task
     * Verbal instructions versus reading a document
     * Ask them to run the accessibility checker
+* Next meeting 2:00pm 
     
