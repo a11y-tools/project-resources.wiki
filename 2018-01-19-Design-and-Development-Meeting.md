@@ -11,6 +11,21 @@
 
 ## Objectives
 * Enable users to understand the purpose of the editor and how the features of A11yFirst support accessible document creation and editing
+  * Introductory document
+  * A getting started video
+  * A training tutorial (e.g blackboard course)
+  * A11yFirst Help 
+* Provide users with just-in-time feedback on accessibility issues
+  * Heading levels allowed
+  * Purpose of heading levels
+  * Quality of link text and what makes good link text
+  * Quality of image descriptions and how to create good image descriptions
+  * Use of list mark up to identify groups of related items
+* Support dissemination of A11yFirst
+  * Contribute to CKEditor plug-in repository
+  * Support plug-in for WordPress
+  * Support plug-in for Drupal
+ 
 
 ## Priorities
 * 
