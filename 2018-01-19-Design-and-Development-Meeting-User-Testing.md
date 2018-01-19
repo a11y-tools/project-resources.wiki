@@ -8,6 +8,8 @@
 
 ## Agenda
 * User testing resources 
+  * Dena Strong (4 hours every Wednesday)
+  * Optimal Workshop (AB testing of terminology/layout)
 * What to test
   * The current redesign
   * CR + some new introductory feature
