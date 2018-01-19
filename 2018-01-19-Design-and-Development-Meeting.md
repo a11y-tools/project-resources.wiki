@@ -1,8 +1,11 @@
 ## Present
 * Nick Hoyt
-* Mike McCarthy
+* Mark McCarthy
 * Jon Gunderson
 
-## Agenda
-* A11yFirst
-* AInspector Next
+## A11yFirst Agenda
+* Priorities
+* Roles
+
+
+
