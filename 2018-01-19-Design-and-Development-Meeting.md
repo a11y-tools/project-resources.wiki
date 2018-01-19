@@ -28,7 +28,21 @@
  
 
 ## Priorities
-* 
+
+### First Level Priority
+* "Getting Started" document: An effective way to orient users to the task of accessible document creation and their role in creating accessible documents
+
+
+### All Priorities
+* Introductory material
+* Accessibility support materials (Information Design)
+* Add new features (Design and Development)
+* User testing of current design and new features and resources
+* Dissemination
+
+
+ 
+  
 
 ## Orientation Ideas
 
