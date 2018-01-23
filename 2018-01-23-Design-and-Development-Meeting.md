@@ -40,6 +40,10 @@
     * A mailing address
     * A quotation 
 
+### Last Step 3
+* Test content for accessibility
+* Fix any accessibility issues found
+
 ### Observation Notes
 * How is content added (e.g. typing or copy/paste)
 
