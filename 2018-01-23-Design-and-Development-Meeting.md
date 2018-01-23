@@ -40,6 +40,7 @@
     * List 
     * A mailing address
     * A quotation 
+  * Highlight at least one important word or phrase
 
 ### Step 3 (_last_)
 * Test content for accessibility
