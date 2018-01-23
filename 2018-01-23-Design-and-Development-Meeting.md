@@ -46,6 +46,7 @@
 
 ### Observation Notes
 * How is content added (e.g. typing or copy/paste)
+* Do people look at the A11yFirst help menu
 
 
 
