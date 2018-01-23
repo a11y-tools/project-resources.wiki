@@ -2,6 +2,7 @@
 
 * Nick Hoyt
 * Jon Gunderson
+* Mark McCarthy
 
 ## Agenda
 
@@ -18,6 +19,28 @@
   * This organization values accessibility to people with disabilities
   * You play role
   * Headings
+* What should the user tasks be?
+* What is the initial state of the "editor" and "editor" environment (e.g. any other content on the page containing the edit) at the start of the test?
+
+### Testing Task
+
+### State of the editor
+* Editor should be empty
+
+### Task Part 1
+* Read the getting started document
+
+### Task Part 2
+* Create a sample document by doing the following:
+  * Provide a document title
+  * Create at least two subsections
+  * Title each subsection
+  * Add the following to one or more of the subsections:
+    * List 
+    * A mailing address
+    * A quotation 
+
+
 
 
 
