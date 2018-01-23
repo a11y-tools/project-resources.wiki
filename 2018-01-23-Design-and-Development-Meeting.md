@@ -40,7 +40,7 @@
     * A mailing address
     * A quotation 
 
-### Last Step 3
+### Step 3 (_last_)
 * Test content for accessibility
 * Fix any accessibility issues found
 
