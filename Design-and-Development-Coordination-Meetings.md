@@ -3,9 +3,9 @@
 ### January
 
 * [Tue 16 Jan 2018](2018-01-16-Design-and-Development-Meeting)
-* [Fri 19 Jan 2018](2018-01-19-Design-and-Development-Meeting)
-* [Fri 19 Jan 2018 Testing](2018-01-19-Design-and-Development-Meeting-User-Testing)
-* [Tue 23 Jan 2018](2018-01-23-Design-and-Development-Meeting)
+* [Fri 19 Jan 2018 A11yFirst Design and Development Coordination Meeting](2018-01-19-Design-and-Development-Meeting)
+* [Fri 19 Jan 2018 A11yFirst User Testing and Planning Meeting](2018-01-19-Design-and-Development-Meeting-User-Testing)
+* [Tue 23 Jan 2018 Design and Development Coordination Meeting](2018-01-23-Design-and-Development-Meeting)
 
 
 ## 2017
