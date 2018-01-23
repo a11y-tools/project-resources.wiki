@@ -40,6 +40,8 @@
     * A mailing address
     * A quotation 
 
+### Observation Notes
+* How is content added (e.g. typing or copy/paste)
 
 
 
