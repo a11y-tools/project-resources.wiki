@@ -50,7 +50,13 @@
 * How is content added (e.g. typing or copy/paste)
 * Do people look at the A11yFirst help menu
 
+### Work Plan
 
+* Nick is going draft getting started document
+* We setup a new testing page with:
+  * Placeholder for getting started
+  * Editor with no content
+* Schedule the tests
 
 
 
