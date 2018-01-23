@@ -27,10 +27,10 @@
 ### State of the editor
 * Editor should be empty
 
-### Task Part 1
+### Step 1
 * Read the getting started document
 
-### Task Part 2
+### Step 2
 * Create a sample document by doing the following:
   * Provide a document title
   * Create at least two subsections
