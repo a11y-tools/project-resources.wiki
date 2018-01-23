@@ -22,10 +22,11 @@
 * What should the user tasks be?
 * What is the initial state of the "editor" and "editor" environment (e.g. any other content on the page containing the edit) at the start of the test?
 
-## Testing Tasks
+## Testing Script
 
-### State of the editor
+### Environment
 * Editor should be empty
+* Users are not restricted from browsing for content
 
 ### Step 1
 * Read the getting started document
@@ -47,7 +48,6 @@
 ### Observation Notes
 * How is content added (e.g. typing or copy/paste)
 * Do people look at the A11yFirst help menu
-
 
 
 
