@@ -22,7 +22,7 @@
 * What should the user tasks be?
 * What is the initial state of the "editor" and "editor" environment (e.g. any other content on the page containing the edit) at the start of the test?
 
-### Testing Task
+## Testing Tasks
 
 ### State of the editor
 * Editor should be empty
