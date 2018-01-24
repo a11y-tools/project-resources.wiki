@@ -47,3 +47,10 @@
 
 ## Testing Schedule
 
+
+## Work Plans
+* Nick is working on getting started document
+* Mark will update A11yMorae Task Scripts in Box.com and group will review next week at 1:30 on Tuesday
+* 
+
+
