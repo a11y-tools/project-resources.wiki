@@ -51,6 +51,7 @@
 ## Work Plans
 * Nick is working on getting started document
 * Mark will update A11yMorae Task Scripts in Box.com
+* Mark with contact Professor Twidale about potential subjects
 * We will do the usability testing in the library lab
   * Need to keep track of gift cards, Dena has information on documentation
 * Next meeting on Wednesday the 31st at 2:00pm
