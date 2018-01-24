@@ -50,7 +50,13 @@
 
 ## Work Plans
 * Nick is working on getting started document
-* Mark will update A11yMorae Task Scripts in Box.com and group will review next week at 1:30 on Tuesday
-* 
+* Mark will update A11yMorae Task Scripts in Box.com
+* We will do the usability testing in the library lab
+  * Need to keep track of gift cards, Dena has information on documentation
+* Next meeting on Wednesday he 31st at 2:00pm
+  * Review getting started candidate
+  * Review changes to A11y Morae script on box
+  * Coordinate getting demo server updated
+ 
 
 
