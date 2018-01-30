@@ -60,4 +60,6 @@ Lastly for now, Jim Thatcher presents a textbook approach to link text, and how 
 ### Recommendation
 Jim Thatcher's page would be an *excellent* resource for those wanting to learn more (after they're hooked on A11yFirst and couldn't live without it), but I am reticent to follow such an example for documentation.
 
+
+---
 Last updated: 1/30/2018 by Mark McCarthy
