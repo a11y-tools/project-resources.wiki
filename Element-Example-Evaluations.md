@@ -42,19 +42,19 @@ UserFocus' article is much like Shopify's - written for UX or webdev folks. It r
 ### Recommendation
 ✅ Could be good for more reading, but I'd leave such lengthy discussions out of the equation for now.
 
-## Penn State Uni
+## Penn State Uni - Link Text Example
 Penn State's page on the matter is actually for link text, though has [an excellent description of alt text](http://accessibility.psu.edu/images/alttext/) as well. Nonetheless, both pages are brief and to the point, and contain a trove of useful, digestible information.
 
 ### Recommendation
 ✅ Penn State's page, much like Leicester's, would be an excellent model to follow.
 
-## Nielsen Norman Group
+## Nielsen Norman Group - Link Text Example
 NNGroup presents an excellent overview of link text, specifically the discussion of links on Twitter's FAQ page. Again, it is mostly written from a UX/SEO point of view, but I don't think that'd hurt in this case. It's still digestible enough (the first half of the page is anyhow) for most users to glean useful information. 
 
 ### Recommendation
 ✅ NNGroup provides useful examples of why link text is important and how to construct it. It may be wise to follow their examples.
 
-## Jim Thatcher
+## Jim Thatcher - Link Text Example
 Lastly for now, Jim Thatcher presents a textbook approach to link text, and how to properly construct it. Rooted in WCAG, the page is dense but incredibly informative. As a result, however, it reads as more of a manual than a primer.
 
 ### Recommendation
