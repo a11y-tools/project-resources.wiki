@@ -7,6 +7,7 @@
 * [Fri 19 Jan 2018 A11yFirst User Testing and Planning Meeting](2018-01-19-A11yFirst-User-Testing-Planning-and-Coordination)
 * [Tue 23 Jan 2018 Design and Development Coordination Meeting](2018-01-23-Design-and-Development-Meeting)
 * [Wed 24 Jan 2018 A11yFirst User Testing and Planning Meeting](2018-01-24-A11yFirst-User-Testing-Planning-and-meeting)
+* [Tue 30 Jan 2018 A11yFirst Coordination Meeting](2018-01-24-A11yFirst-Coordination-meeting)
 
 ## 2017
 
