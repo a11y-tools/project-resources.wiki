@@ -30,7 +30,7 @@ ThoughtCo has a good piece on alt text, but is a bit wordy. It provides detail a
 ### Recommendation
 ThoughtCo may be better linked as a "more reading" or something similar. I don't imagine a reader/user picking up and going from their explanation.
 
-## Shopif
+## Shopify
 Shopify's UX team produces a robust piece of documentation, discussing alt text's role in SEO. Robust as it is, it is ultimately written for UX folks, targeting website design rather than one-off documents. It also has a heavy emphasis on HTML/ARIA tags and how those function for users. 
 
 ### Recommendation
@@ -60,4 +60,4 @@ Lastly for now, Jim Thatcher presents a textbook approach to link text, and how 
 ### Recommendation
 Jim Thatcher's page would be an *excellent* resource for those wanting to learn more (after they're hooked on A11yFirst and couldn't live without it), but I am reticent to follow such an example for documentation.
 
-Last updated: 1/30/2018
+Last updated: 1/30/2018 by Mark McCarthy
