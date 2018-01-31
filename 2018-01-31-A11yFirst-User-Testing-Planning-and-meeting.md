@@ -21,5 +21,5 @@
 * First test subject next week
 * Mark and Dena will coordinate recruitment of subjects
 * Dena will present the project at Caffine break tomorrow and also recruit subjects
-
+* Mark has colleague who might be able to help to run tests
 
