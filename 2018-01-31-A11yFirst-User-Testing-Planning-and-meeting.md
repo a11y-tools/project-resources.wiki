@@ -9,4 +9,5 @@
 ## Agenda
 * Getting started text
 
-## 
+## Getting Started
+* https://github.com/a11yfirst/design-resources/wiki/Getting-Started-with-A11yFirst
