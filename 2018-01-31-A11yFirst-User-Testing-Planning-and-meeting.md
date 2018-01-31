@@ -11,3 +11,5 @@
 
 ## Getting Started
 * https://github.com/a11yfirst/design-resources/wiki/Getting-Started-with-A11yFirst
+* Nick has updated the document based on feedback
+* Created a "testdrive" page: https://rawgit.com/a11yfirst/plugins-dev/a11yfirst/custom/testdrive.html
