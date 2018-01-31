@@ -20,5 +20,6 @@
 * Testing script: https://uofi.app.box.com/notes/269478658359 
 * First test subject next week
 * Mark and Dena will coordinate recruitment of subjects
+* Dena will present the project at Caffine break tomorrow and also recruit subjects
 
 
