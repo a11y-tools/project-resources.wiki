@@ -2,7 +2,8 @@
 
 ### February
 
-* [Tue 2 Feb 2018 Design and Development Coordination Meeting](2018-02-02-Design-and-Development-Meeting)
+* [Fri 2 Feb 2018 Design and Development Coordination Meeting](2018-02-02-Design-and-Development-Meeting)
+* [Tue 6 Feb 2018 Design and Development Coordination Meeting](2018-02-06-Design-and-Development-Meeting)
 
 ### January
 
