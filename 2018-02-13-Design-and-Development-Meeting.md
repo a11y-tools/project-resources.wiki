@@ -17,3 +17,5 @@
 * Move checkbox after Display Text
   * Change: "Use URL as Display Text"
 * Disable checkbox when Display Text is non-empty
+* Change current tooltip help, 'Please see A11yFirst Link Help' 
+* Test if a button can be added to link dialog to open the A11yFirst link Help
