@@ -11,8 +11,9 @@
 * Focus should start in "Display Text"
 * First check should be the display text 
 * When Display Text is:
-  * Empty: "Dialog should say "Please type the Display Text for the link"
-  * Invalid Display Text: ""
+  * Empty: "Dialog should say "Please type the display text for the link"
+  * Invalid Display Text: "Please replace the display text for the link with text that describes the target of the link"
   * Starting with invalid text: ""
 * Move checkbox after Display Text
   * Change: "Use URL as Display Text"
+
