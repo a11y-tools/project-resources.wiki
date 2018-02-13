@@ -16,4 +16,4 @@
   * Starting with invalid text: ""
 * Move checkbox after Display Text
   * Change: "Use URL as Display Text"
-
+* Disable checkbox when Display Text is non-empty
