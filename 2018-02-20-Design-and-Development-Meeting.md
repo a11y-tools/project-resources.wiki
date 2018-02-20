@@ -25,8 +25,8 @@
 * Help button
 * checkbox for decorative image
 * Select box on location of longer description
-* [Some notes on OneNet features](https://publish.illinois.edu/a11yfirst/onenet-editor-functional-requirements-draft
-### Image Dialog Usability enhancements)
+* [Some notes on OneNet features](https://publish.illinois.edu/a11yfirst/onenet-editor-functional-requirements-draft)
+### Image Dialog Usability enhancements
 * Configure text in "preview" to describe that its purpose is to look at alignment of the image with text
 
 
