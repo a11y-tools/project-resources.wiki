@@ -17,7 +17,7 @@
   * Test again with checker to make sure that they valid with the checker 
 * For example page with all the heading and paragraph types
   * Verify the checked item in the heading/paragraph menu is updating properly
-* Nick will draft procedures for testin
+* Nick will draft procedures for testing
 
 ## a11yimage plug-in
 ### Features
@@ -26,6 +26,12 @@
 * checkbox for decorative image
 * Select box on location of longer description
 * [Some notes on OneNet features](https://publish.illinois.edu/a11yfirst/onenet-editor-functional-requirements-draft)
+* Design Issues
+  * Content and organization of the "Image Help"
+  * Adding ALT text and testing conditions
+  * Options available for longer descriptions
+    * Having people enter a long description (e.g. always visible or a disclosure pattern)
+    * Having people link to a long description (e.g. internal or external)
 ### Image Dialog Usability enhancements
 * Configure text in "preview" to describe that its purpose is to look at alignment of the image with text
 
