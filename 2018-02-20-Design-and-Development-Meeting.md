@@ -28,9 +28,10 @@
 * [Some notes on OneNet features](https://publish.illinois.edu/a11yfirst/onenet-editor-functional-requirements-draft)
 * Design Issues
   * Content and organization of the "Image Help"
-  * Adding ALT text and testing conditions
+  * Adding ALT text and validation issues
   * Options available for longer descriptions
     * Having people enter a long description (e.g. always visible or a disclosure pattern)
+      * [ARIA example](https://www.w3.org/TR/wai-aria-practices-1.1/examples/disclosure/disclosure-img-long-description.html)
     * Having people link to a long description (e.g. internal or external)
 ### Image Dialog Usability enhancements
 * Configure text in "preview" to describe that its purpose is to look at alignment of the image with text
