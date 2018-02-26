@@ -17,3 +17,11 @@
     * "Link to Anchor": When an anchor is selected and their is no display text, then prompt for display text
     * "E-mail": The logic for testing should look at e-mail address, rather than URL.
     * "E-mail": Dialog box message "For accessibility reasons the E-Mail Address is considered a poor choice as the Display Text for the link.  You can override this warning by selecting 'Use E-Mail Address as Display Text'.
+
+## a11yimage Plug-in
+* Image Select Box
+  * Decorative image (no ALT text)
+  * Simple image
+  * Complex Image
+* Description Options (only when complext
+  *  
