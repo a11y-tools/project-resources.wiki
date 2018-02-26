@@ -23,5 +23,8 @@
   * Decorative image (no ALT text)
   * Simple image
   * Complex Image
-* Description Options (only when complext
-  *  
+    * Description Options (only when complex image is selected)
+      * Description follows image
+      * Description precedes image
+      * Image is "embedded in or surrounded by" description
+      * Description is included in table row  
