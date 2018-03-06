@@ -38,7 +38,17 @@ What changes in A11yfirst
 ## Heading/Paragraph Plug-in
 * Style pre-format in menu
 * Style address in menu
- 
+
+## a11yimage plug-in
+* Use image2 as base for the new plug-in
+* Add image type
+  * Simple 
+  * Complex
+  * Decorative
+* Add "Location of Description" as radio buttons
+  * Before
+  * After
+  * Both 
 
 
 
