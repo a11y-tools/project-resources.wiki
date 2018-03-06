@@ -24,6 +24,22 @@ What changes in A11yfirst
 * Everyone testing URL and e-mail link type, more advanced users will test anchor link type
 * Updated Heading/Paragraph plug-in: formatting of preformat and address menu items
 
+## a11ylink plugin
+* Add checking for a selected anchor in the anchor link type
+  * Message: Please select an anchor for the link
+* Updated a11ylink help documentation
+
+## Adding edit/save buttons
+* See if the checker can check document on save, if there are issues prompt the user to check the document with the checker
+
+## A11yChecker
+* See if the blockquote rule can be disabled or ignored
+
+## Heading/Paragraph Plug-in
+* Style pre-format in menu
+* Style address in menu
+ 
+
 
 
    
