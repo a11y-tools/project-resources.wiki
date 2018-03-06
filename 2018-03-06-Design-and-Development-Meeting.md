@@ -16,6 +16,15 @@
   * What are bugs:
     * Message that it gives you is not correct with respect to the length of the text
     * The ignore button does not seem to affect behavior, still checks ignored blockquotes
+  * Jon will check to see if there is a way to disable checking Blockquote accessibility
+
+## Testing
+* What changes in A11yfirst
+  * Updated link plug-in
+  * Everyone testing URL link, every other person gets e-mail or Anchor link
+  * Updated Heading/Paragraph plug-in: formatting of preformat and address menu items
+  
+
 
    
 
