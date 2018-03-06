@@ -1,10 +1,10 @@
 ## Present
-* Dena Strong
+* Dena Strong (1st half)
 * Nick Hoyt
 * Mark McCarthy
 * Jon Gunderson
-* Jemma
-* Robert Slater
+* JaEun Jemma Ku (1st half)
+* Robert Slater (1st half)
 
 ## Review Last Weeks Testing
 * Improved overall user interface
