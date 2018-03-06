@@ -20,8 +20,8 @@
 
 ## Testing
 What changes in A11yfirst
-* Updated link plug-in
-* Everyone testing URL link, every other person gets e-mail or Anchor link
+* Updated a11ylink plug-in
+* Everyone testing URL and e-mail link type, more advanced users will test anchor link type
 * Updated Heading/Paragraph plug-in: formatting of preformat and address menu items
 
 
