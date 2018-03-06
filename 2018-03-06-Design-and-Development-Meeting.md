@@ -19,11 +19,11 @@
   * Jon will check to see if there is a way to disable checking Blockquote accessibility
 
 ## Testing
-* What changes in A11yfirst
-  * Updated link plug-in
-  * Everyone testing URL link, every other person gets e-mail or Anchor link
-  * Updated Heading/Paragraph plug-in: formatting of preformat and address menu items
-  
+What changes in A11yfirst
+* Updated link plug-in
+* Everyone testing URL link, every other person gets e-mail or Anchor link
+* Updated Heading/Paragraph plug-in: formatting of preformat and address menu items
+
 
 
    
