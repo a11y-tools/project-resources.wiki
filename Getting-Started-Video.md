@@ -15,11 +15,6 @@
   * Adding links
   * Adding images
 
-## Potential New Help Topics
-* The accessibility of resources that are being linked to
-* PDF accessibility
-* Captioning videos
-
 ### Video Script Outline
 * Possible Names for Video
   * "A different way of thinking"
