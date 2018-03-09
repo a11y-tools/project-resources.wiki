@@ -4,4 +4,4 @@
 
 [Element Examples](https://github.com/a11y-tools/project-resources/wiki/Element-Example-Evaluations)
 
-[Getting Started Video](https://github.com/a11y-tools/project-resources/wiki/Getting-Started-Video)
+[A11yFirst Getting Started Video](https://github.com/a11y-tools/project-resources/wiki/Getting-Started-Video)
