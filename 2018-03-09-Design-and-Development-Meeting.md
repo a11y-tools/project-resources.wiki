@@ -19,12 +19,15 @@
 
 ## Quality Assurance Testing
 * Nick will look at this some more
+* Nick will come up with a testing protocol for links
+* Jon will ask Christy and Lori to go through it
 
 ## Review changes to user testing protocol
 * Added testing e-mail links
 * Changed protocol to ask users if the use anchors, before testing anchors
 
 ## Review changes to a11ylink plugin
+* 
 
 ## Discussion of disabling blockquote rules in quail
 
