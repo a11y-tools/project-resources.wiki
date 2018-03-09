@@ -1,5 +1,7 @@
 ## Overview
 * Introduce the importance of accessibility
+  * Making an impression that what I am doing is ethically important and makes a difference 
+  * Requires the user (me) to think about some of the tasks I need to in a different way
 * Dynamic and fun
 * Showing assistive technologies
   * Reading ALT text
