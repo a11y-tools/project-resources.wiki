@@ -11,3 +11,9 @@
 
 ## a11ylink plugin
 * [Testing](https://github.com/a11yfirst/project-resources/wiki/QA-Testing:-Link-Plugin) 
+* Accessibility issues of link to anchor
+  * Jon will add validation for the condition of display text the same as the name or ID of an anchor
+* Reviewed distribution build process and documentation
+
+## a11yimage2 plugin
+
