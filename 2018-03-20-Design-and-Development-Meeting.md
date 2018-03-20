@@ -9,3 +9,17 @@
 * a11yimage2 design and features
 * Blockquote rules in quail
 * webcon presentation
+
+## Drupal Plugin
+* Nick will create a repository for the plug-in
+* Invite `jproctor` as a committer
+
+## a11ylink
+* Usability testing
+  * Bring back view HTML button
+  * Some HTML developers would rather hand code and check the code generated
+* Changes to headers/paragraph menu
+  * Add codesnippet(geshi) plug-in to toolbar
+  * Change "Computer Code" to "Preformat"
+  * Considering adding the tag in parentheses after the label for paragraph formats 
+
