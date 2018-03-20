@@ -21,10 +21,12 @@
 * Changes to interface
   * Change `urlType` widget from `select` to `radio` 
   * Change order of options 
-
+* Testing
+  * Mark and Nick will test using the [testing protocol](https://github.com/a11yfirst/project-resources/wiki/QA-Testing:-Link-Plugin)
 ## a11yheading
 * Changes to headers/paragraph menu
   * Add codesnippet(geshi) plug-in to toolbar
   * Change "Computer Code" to "Preformat"
   * Considering adding the tag in parentheses after the label for paragraph formats 
+
 
