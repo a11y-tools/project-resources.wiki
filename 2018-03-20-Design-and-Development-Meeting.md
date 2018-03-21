@@ -29,4 +29,6 @@
   * Change "Computer Code" to "Preformat"
   * Considering adding the tag in parentheses after the label for paragraph formats 
 
+## a11yimage2
+* Change "Help" to "info"
 
