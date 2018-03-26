@@ -1,5 +1,5 @@
 # Present 
-* Nick HOyt
+* Nick Hoyt
 * Mark McCarthy
 * Jon Gunderson
 
