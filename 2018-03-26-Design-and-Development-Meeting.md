@@ -16,16 +16,14 @@
   * Adding topics like language, lists, table, "Special Formats"
 
 ## What is left for version 1.0?
-* Toolbar
+* Toolbar (low)
   * removeFormat button (remove or redesign?)
-* a11yheading
+* a11yheading (high)
   * User testing of new labels
-* Special Formats
-  * Blockquote
-    * a11ychecker issues a warning when used in a document
-  * Code snippet
-    * User testing of new toolbar button
-  * Help topics?
+* Blockquote
+  * a11ychecker issues a warning when used in a document
+* Code snippet
+  * User testing of new toolbar button
 * a11ylink
   * Change "Help" button to "Info"
   * QA testing
