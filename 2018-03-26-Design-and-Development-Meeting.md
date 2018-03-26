@@ -20,15 +20,20 @@
   * removeFormat button (remove or redesign?)
 * a11yheading (high)
   * User testing of new labels
-* Blockquote
+* Blockquote (medium)
   * a11ychecker issues a warning when used in a document
-* Code snippet
+* Code snippet (medium)
   * User testing of new toolbar button
-* a11ylink
+* a11ylink (high)
   * Change "Help" button to "Info"
   * QA testing
   * User testing
-* a11yHelp
+* a11yimage2 (high)
+  * Complete the design
+  * Changes to prototype user interface and messaging
+  * QA Testing
+  * User testing
+* a11yHelp (high)
   * Change name of menu to "Accessibility", but still call the project a11yFirst
   * Review Top level categories
   * Current Categories
@@ -59,4 +64,5 @@
     * --------
     * Getting Started (exists)
       * Keyboard shortcut button
-    
+* a11yChecker (medium)
+  * Remove block quote rules
