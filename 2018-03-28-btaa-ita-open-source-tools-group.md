@@ -33,3 +33,14 @@ ITAG FTF meeting in Iowa on March 27th, 2018
 * Influence the design of other tools
 * Support the use of web and other standards for accessibility (e.g interoperability)
 
+## What does the working Group do with this information
+
+###  Issues of Security and Privacy
+
+* University security and privacy audits of FAE technology, make that information public
+* HTTPS protocol
+* Security features of browser extensions 
+* People like bookmarklets since they do not need admin to install, allot locked down to extensions to browsers, but bookmarklets can added
+
+### 
+
