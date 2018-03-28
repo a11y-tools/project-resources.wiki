@@ -55,5 +55,12 @@ ITAG FTF meeting in Iowa on March 27th, 2018
   * Visualization of hidden accessibility features
   * Browser extensions that allow people to generate archivable reports
   * Support information on WCAG 2.0 Level A and AA
+* fae 2.0
+  * Downloadable/archivable reports
+* faeAuditor
+  * Accessibility dashboard
+  * Compare institutions
+
+  
 
 
