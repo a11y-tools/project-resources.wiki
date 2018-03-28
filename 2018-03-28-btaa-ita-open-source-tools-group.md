@@ -42,5 +42,18 @@ ITAG FTF meeting in Iowa on March 27th, 2018
 * Security features of browser extensions 
 * People like bookmarklets since they do not need admin to install, allot locked down to extensions to browsers, but bookmarklets can added
 
-### 
+### What are the priorities
+
+* ePub resources for authoring and reading ePub documents (eText working issue)
+* a11yFirst, building accessible authoring into web WYSISWYG tools, like CKEditor
+  * Immediate feedback on accessibility issues
+  * Support material to help people understand accessibility
+  * Training resources to orient people to the institutional requirements for accessibility and authors responsibility
+* Office Tools
+  * Build add-ons to make accessibility issues of office documents easier to identify and add accessibility information
+* Browser extensions and bookmarklets that support helping people understand accessibility standards
+  * Visualization of hidden accessibility features
+  * Browser extensions that allow people to generate archivable reports
+  * Support information on WCAG 2.0 Level A and AA
+
 
