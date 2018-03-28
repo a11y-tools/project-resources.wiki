@@ -60,7 +60,11 @@ ITAG FTF meeting in Iowa on March 27th, 2018
 * faeAuditor
   * Accessibility dashboard
   * Compare institutions
-
+* Continue to develop online training resources to help people to understand accessible design and evaluation with standards
+  * [Illinois Badging Program](https://go.illinois.edu/a11y-badges)
+  * Make the online courses available more often with recorded lectures
+  * Make training materials available for others to use in training 
+    * [ATIG training resources](https://aitg.disability.illinois.edu/courses/)
   
 
 
