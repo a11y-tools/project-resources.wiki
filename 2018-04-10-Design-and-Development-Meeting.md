@@ -19,5 +19,7 @@
 
 ## AInspector Sidebar
 * Discussion of where informative links and links to specs open in new windows and/or tabs
-* Line ending issues with the PC
+* Line ending issues with the PC (set "default_line_ending": "unix" in sublime), try a package called "line endings"
+* Move toCVS and toHTML -> evaluation_export.js
+
 
