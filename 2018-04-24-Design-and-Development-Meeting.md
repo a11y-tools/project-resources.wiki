@@ -27,8 +27,10 @@
   * -----
   * Getting Started
   * Keyboard Shortcuts
-* Nick will work on updating a11tFirstHelp plugin
+* Nick will work on updating a11yFirstHelp plugin
 
+## Testing Protocol for a11yimage2 plugin
+* 
 
 
 
