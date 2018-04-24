@@ -16,6 +16,8 @@
 
 ## a11yimage2 plugin
 * Updated spacing and checked in the changes
+* Create a Q/A testing table
+* Ask Lori or Christy to test a11yimage2 and a11ylink plug-ins
 
 ## a11yFirstHelp plugin
 * Menu Options
@@ -28,6 +30,7 @@
   * Getting Started
   * Keyboard Shortcuts
 * Nick will work on updating a11yFirstHelp plugin
+* Will work on image help first and then create distribution that can be used for user testing
 
 ## Testing Protocol for a11yimage2 plugin
 * 
