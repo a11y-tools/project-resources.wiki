@@ -30,7 +30,8 @@
   * Getting Started
   * Keyboard Shortcuts
 * Nick will work on updating a11yFirstHelp plugin
-* Will work on image help first and then create distribution that can be used for user testing
+* Update image help and then create distribution that can be used for user testing
+* Work on other help features for next distribution
 
 ## Testing Protocol for a11yimage2 plugin
 * 
