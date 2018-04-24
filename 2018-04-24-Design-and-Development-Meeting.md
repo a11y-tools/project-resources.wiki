@@ -30,11 +30,17 @@
   * Getting Started
   * Keyboard Shortcuts
 * Nick will work on updating a11yFirstHelp plugin
-* Update image help and then create distribution that can be used for user testing
-* Work on other help features for next distribution
 
+## Sequence of Events
+* Create a11yimage2 Q/A testing procedure
+* Update a11yimage2 help
+* Create new distribution
+* a11yimage2 usability testing
+* Work on updating the remaining a11yFirstHelp features
+ 
 ## Testing Protocol for a11yimage2 plugin
-* 
+* Mark and Dena working on details
 
+# 
 
 
