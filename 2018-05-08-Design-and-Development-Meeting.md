@@ -24,6 +24,10 @@
   * defer discussion until next week
 * Resources
   * Mark's availability: has some time this week
-    * back in early June
+    * will be back in town early June
     * this week: feedback on a11yimage feature and user testing
+    * if testing takes place, Nick will review results next week
   * potential roles for student employee
+    * ideally, design and usability interest
+    * more realistic: conduct usability tests with Dena
+
