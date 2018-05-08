@@ -4,6 +4,13 @@
 
 ## Agenda
 * a11yimage
+* a11ychecker
+* CKSource relationship
+* a11yfirsthelp
+* design and development resources
+
+## Discussion
+* a11yimage
   * Nick will rename plugin/references to a11yimage
   * remove assets folder
   * create image resources file, possibly used for testing
@@ -22,7 +29,7 @@
   * our plugins should be seen as a group
 * a11yfirsthelp
   * defer discussion until next week
-* Resources
+* design and development resources
   * Mark's availability: has some time this week
     * will be back in town early June
     * this week: feedback on a11yimage feature and user testing
@@ -30,4 +37,3 @@
   * potential roles for student employee
     * ideally, design and usability interest
     * more realistic: conduct usability tests with Dena
-
