@@ -8,6 +8,7 @@
   * remove assets folder
   * create image resources file, possibly used for testing
   * ready for user testing
+  * update a11yfirsthelp content for image
 * a11ychecker
 * a11yfirsthelp
 * Resources
