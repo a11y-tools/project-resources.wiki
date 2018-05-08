@@ -7,7 +7,7 @@
   * Nick will rename plugin/references to a11yimage
   * remove assets folder
   * create image resources file, possibly used for testing
-  * ready for user testing
+  * ready for user testing: send email to Mark and Dena early Tuesday
   * update a11yfirsthelp content for image
 * a11ychecker
   * [GitHub Repo](https://github.com/cksource/ckeditor-plugin-a11ychecker)
@@ -21,6 +21,9 @@
   * need to explain what we're trying to do, a11y credentials, etc.
   * our plugins should be seen as a group
 * a11yfirsthelp
+  * defer discussion until next week
 * Resources
-  * Mark's availability
+  * Mark's availability: has some time this week
+    * back in early June
+    * this week: feedback on a11yimage feature and user testing
   * potential roles for student employee
