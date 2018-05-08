@@ -13,6 +13,10 @@
   * [GitHub Repo](https://github.com/cksource/ckeditor-plugin-a11ychecker)
   * questions re. maintenance
   * features
+* CKSource relationship
+  * Nick will attempt to establish relationship via pull requests
+  * need to explain what we're trying to do, a11y credentials, etc.
+  * our plugins should be seen as a group
 * a11yfirsthelp
 * Resources
   * Mark's availability
