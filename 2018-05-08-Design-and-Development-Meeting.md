@@ -10,6 +10,8 @@
   * ready for user testing
   * update a11yfirsthelp content for image
 * a11ychecker
+  * questions re. maintenance
+  * features
 * a11yfirsthelp
 * Resources
   * Mark's availability
