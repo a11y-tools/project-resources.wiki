@@ -13,6 +13,8 @@
   * [GitHub Repo](https://github.com/cksource/ckeditor-plugin-a11ychecker)
   * questions re. maintenance
   * features
+    * Jon will remove two rules: blockquote and image title attrib.
+    * Do we want to remove image alt text rule, which is broken when multiple decorative images
 * CKSource relationship
   * Nick will attempt to establish relationship via pull requests
   * need to explain what we're trying to do, a11y credentials, etc.
