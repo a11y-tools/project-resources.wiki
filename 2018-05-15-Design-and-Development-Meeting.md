@@ -13,5 +13,11 @@
 * Schedule annual review
 * New windows computer
 
+## a11yimage plug-in
+* title attribute issue
+* Updated the title attribute messages for the location of the long descriptions
+* Nick will merge the changes to feature/a11yimage
+* Look at changing the heuristics for identifying a complex image when the dialog is initialized
 
+ 
 
