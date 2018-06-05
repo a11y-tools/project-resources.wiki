@@ -18,3 +18,10 @@
    * "To Screen Reader Users"
    * "To everyone"
   
+## a11yimage plug-in
+* Update alignment labels to remove the word "align"
+
+## Usability Testing
+* Marc will talk to Dean or Robert about library lab
+* Test Pages
+  * Marc will look at script to define a set of test pages
