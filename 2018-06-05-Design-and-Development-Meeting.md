@@ -18,8 +18,9 @@
    * "To Screen Reader Users"
    * "To everyone"
   
-## a11yimage plug-in
+## a11yimage plug-in (Jon)
 * Update alignment labels to remove the word "align"
+* Fix bug if there is no ALT attribute, should come up as simple, not decorative image
 
 ## Usability Testing
 * Marc will talk to Dean or Robert about library lab
