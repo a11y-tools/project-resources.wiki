@@ -17,5 +17,6 @@
 ## Usability Testing
 * Going to talk to Dena getting subjects
 * Biggest problems getting subjects
+* Jon will contact some students about participating in the study
  
 
