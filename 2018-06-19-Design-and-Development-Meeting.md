@@ -22,3 +22,21 @@
   * Drupal (2) 
 * Design and Development Group
 * Usability Testing Group
+
+## WordPress Working Group
+* Robert Slater
+* Jemma
+* Nick Hoyt
+* Jon Gunderson
+
+## Drupal Working Group
+* Nate Baxley
+* Jon Gunderson
+* Lauren Haden, Drupal, IT Services
+* Mount Holoyke person
+
+## Web Tools
+* Jon Gunderson
+* Jon will talk to Jim and Lance about integration
+
+## User Testing
