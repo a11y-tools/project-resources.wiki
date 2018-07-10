@@ -35,3 +35,17 @@
     * DRES staff 
     * Facebook survey
   * Webtools survey
+  * Mark will work on this
+
+## A11yChecker ruleset
+* Three potential rules to remove or to modify
+  * Prompting for use of blockquote (+)
+  * Prompting got use of title attribute on a img element (+)
+  * Prompting for images marked decorative (modify this rule to see ignore if people have used our plug-in) (~)
+
+## WordPress Plug-in
+* Talk to Robert Slater about writing the plug-in
+
+## Browser Plug-ins
+* Firefox has a sidebar component
+ 
