@@ -32,3 +32,20 @@ Actions:
 * Be able to drop in a new A11yFirst distribution in to the plug-in file directory structure
 * Have a default configuration that will work with most WordPress instances without additional configuration
 * Consult with Robert Slater on the issues and capabilities of what possible with WordPress Plug-ins
+
+## Usability Testing
+* Waiting for approval from IRB, Jemma is working on this
+* People on the team need to take the online training
+* Need to separate the gift card issue from the IRB approval for HSR issue
+* Next Round of Usability Testing
+  * a11yimage plug-in
+  * If people seem confused suggest the help system
+  * Test the image help feature after completion for feedback
+
+## Next Distribution of A11yFirst
+* Updated a11yimage plug-in
+* Updated a11yfirsthelp plug-in
+* Replace a11ychecker plug-in from Builder with our modified version of a11ychecker
+* Remove full justification toolbar button
+
+## Agenda for Meeting Tomorrow
