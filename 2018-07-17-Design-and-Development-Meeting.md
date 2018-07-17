@@ -9,6 +9,7 @@
 * Wordpress plug-in
 * Usability testing
 * Update Ainspector for Quantum
+* Meeting agenda for tomorrow
 
 ## a11yimage plugin
 * See if hover can change the cursor to finger pointer for link to info
@@ -16,3 +17,16 @@
 * Jon will try to finish a prototype this afternoon and send to Nick and Mark for testing
 * Nick will work on updating the help documentation for the changes in the user interfaces
 
+## a11ychecker modifications
+Three potential rules to remove or to modify
+* Prompting for use of blockquote (+)
+* Prompting got use of title attribute on a img element (+)
+* Prompting for images marked decorative (modify this rule to see ignore if people have used our plug-in) (~)
+
+Actions:
+* Jon contact CKeditor to see if someone can help understand where the validation functions are executed from
+* Can we detect image insertions and bring up our a11yimage plug-in
+* Build a feature/a11ychecker with first two rules removed
+
+## WordPress Plug-in
+* 
