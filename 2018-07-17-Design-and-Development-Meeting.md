@@ -29,4 +29,6 @@ Actions:
 * Build a feature/a11ychecker with first two rules removed
 
 ## WordPress Plug-in
-* 
+* Be able to drop in a new A11yFirst distribution in to the plug-in file directory structure
+* Have a default configuration that will work with most WordPress instances without additional configuration
+* Consult with Robert Slater on the issues and capabilities of what possible with WordPress Plug-ins
