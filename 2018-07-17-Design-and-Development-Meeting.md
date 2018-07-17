@@ -27,6 +27,7 @@ Actions:
 * Jon contact CKeditor to see if someone can help understand where the validation functions are executed from
 * Can we detect image insertions and bring up our a11yimage plug-in
 * Build a feature/a11ychecker with first two rules removed
+* See if we can get the rules removed form the CKEditor distribution
 
 ## WordPress Plug-in
 * Be able to drop in a new A11yFirst distribution in to the plug-in file directory structure
@@ -47,5 +48,15 @@ Actions:
 * Updated a11yfirsthelp plug-in
 * Replace a11ychecker plug-in from Builder with our modified version of a11ychecker
 * Remove full justification toolbar button
+* Have ready by the end of this week
 
 ## Agenda for Meeting Tomorrow
+* Coordinate the IRB approval process (Jemma and Mark)
+* WordPress Plug-in development (Jemma, Robert and Nick)
+* Usability testing next rounds (Mark and Dena)
+* Forming a Drupal Plug-in Group (Jon, Nick, ???)
+* Strategy for A11yFirst Future development
+  * Plug-in for WordPress (1st Priority)
+  * Getting plug-ins into CKEditor eco system (2nd Priority)
+  * Plug-in for Drupal (3rd Priority)
+  * Porting to TinyMCE (4th Priority)
