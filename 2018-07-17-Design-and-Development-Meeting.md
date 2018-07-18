@@ -60,3 +60,6 @@ Actions:
   * Getting plug-ins into CKEditor eco system (2nd Priority)
   * Plug-in for Drupal (3rd Priority)
   * Porting to TinyMCE (4th Priority)
+
+## Next Meeting (Tentative)
+Wednesday, August 15th at 3:00 in Room 4407 Siebel Center
