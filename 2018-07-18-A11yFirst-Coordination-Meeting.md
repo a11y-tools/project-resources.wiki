@@ -2,6 +2,7 @@
 * Nick Hoyt
 * Mark McCarthy
 * Jon Gunderson
+* Dena Strong (phone)
 
 ## Regrets
 * Robert Slater
