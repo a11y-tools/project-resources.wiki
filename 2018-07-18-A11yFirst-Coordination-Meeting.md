@@ -34,12 +34,18 @@
 * May want to try to coop the current CKEditor for WordPress Plug-in
 * Nick will explore building a WordPress Plug-in
 * Maybe get some student help
+* Jon needs to contact the people at Western Washington University about helping
 
 ## Wisconsin Knowledge Base
 * Wisconsin people might want to use CKEditor to replace home grown editor
 * Leigh Scheide is a contact person (DO-IT): leah.scheide@wisc.edu (leah.scheide%40wisc.edu)
 
 ## Forming a Drupal Plug-in Group (Jon, Nick, ???)
+* Jon Person at Mount Holyoke college
+* Pixo might also be able to help
+* Try to contact John Barkley to see if he could help or consult
+
+
 
 
 
