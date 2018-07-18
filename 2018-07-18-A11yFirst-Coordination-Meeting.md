@@ -28,3 +28,20 @@
 * Nick has created updated branches for merging UI branches 
 * Nick will look at the image testing matrix
 
+## WordPress Plug-in development
+* Reaching out to Pixo
+* Mark will look around for someone who might now
+* May want to try to coop the current CKEditor for WordPress Plug-in
+* Nick will explore building a WordPress Plug-in
+* Maybe get some student help
+
+## Wisconsin Knowledge Base
+* Wisconsin people might want to use CKEditor to replace home grown editor
+* Leigh Scheide is a contact person (DO-IT): leah.scheide@wisc.edu (leah.scheide%40wisc.edu)
+
+## Forming a Drupal Plug-in Group (Jon, Nick, ???)
+
+
+
+
+
