@@ -12,9 +12,19 @@
 * WordPress Plug-in development (Jemma, Robert and Nick)
 * Usability testing next rounds (Mark and Dena)
 * Forming a Drupal Plug-in Group (Jon, Nick, ???)
-  * Strategy for A11yFirst Future development
+* Strategy for A11yFirst Future development
   * Plug-in for WordPress (1st Priority)
   * Getting plug-ins into CKEditor eco system (2nd Priority)
   * Plug-in for Drupal (3rd Priority)
   * Porting to TinyMCE (4th Priority)
+
+## Coordinate the IRB approval process
+* Mark will follow up with Jemma on the current status of our IRB approval
+* Separate gift card issue from IRB approval
+* Mark will update the testing script and review with Dena and Jemma
+* Next set of testing will test the image and help plugins
+
+## Update on next Distribution
+* Nick has created updated branches for merging UI branches 
+* Nick will look at the image testing matrix
 
