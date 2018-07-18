@@ -43,7 +43,7 @@
 ## Forming a Drupal Plug-in Group (Jon, Nick, ???)
 * Jon Person at Mount Holyoke college
 * Pixo might also be able to help
-* Try to contact John Barkley to see if he could help or consult
+* Try to contact John Barclay (he has a website) to see if he could help or consult
 
 
 
