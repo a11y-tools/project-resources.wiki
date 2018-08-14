@@ -24,6 +24,13 @@
 * Need to test changes to a11yimage 
 * Mark will not be able to conduct testing, but can attend some meetings and help Dena with protocols
 
+## WordPress-Plugin with Pixo
+* Roles for people from Pixo
+* Who is going to be responsible for the repository
+* We need to show them a11yFirst project
+
+## AInspector 
+* Demonstrated current prototype
 
 
 
