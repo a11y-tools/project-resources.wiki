@@ -31,4 +31,17 @@
 * Nick and Jon will talk tomorrow about potential changes to a11yimage
 * Maintaining our own version of a11image
 
-## 
+## Usability Testing Update 
+* Dena is available on some Wednesday mornings
+* Dena and Mark will lead the development of the protocols for testing 
+* Student interns or practicum from the iSchool to help with testing and research
+
+## WordPress Plug-in development
+* We met with Pixo and hopefully have relationship with them to build a plug-in
+* Jason R at Pixo seems to have some ideas on how a basic plug-in work
+* Jon will talk to Pat Malik about resources
+* I will see it there is anyone else who can help with the plug-in
+
+## Drupal Plug-in Development Group
+* Jon will organize a Drupal plug-in group
+
