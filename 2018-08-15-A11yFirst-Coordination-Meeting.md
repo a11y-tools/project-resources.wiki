@@ -12,6 +12,7 @@
   * CPanel @ Illinois (if we have a WordPress Plug-in)
   * UIS WordPress
   * University of Western Washington
+  * WebTools
 * IRB approval update for usability testing
 * Status of A11yFirst 1.0 for CKEditor
 * Usability testing update 
@@ -35,6 +36,7 @@
 * Dena is available on some Wednesday mornings
 * Dena and Mark will lead the development of the protocols for testing 
 * Student interns or practicum from the iSchool to help with testing and research
+* Jemma will get 10 gift cards for next round of testing
 
 ## WordPress Plug-in development
 * We met with Pixo and hopefully have relationship with them to build a plug-in
@@ -46,4 +48,7 @@
 * Jon will organize a Drupal plug-in group
 
 ## Review strategy for A11yFirst Future development
-* 
+* Issue of Guttenburg editor
+* Porting to TinyMCE
+
+
