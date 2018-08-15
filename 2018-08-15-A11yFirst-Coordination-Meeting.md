@@ -50,5 +50,5 @@
 ## Review strategy for A11yFirst Future development
 * Issue of Guttenburg editor
 * Porting to TinyMCE
-
+* Prioritizing TinyMCE porting over new CKEditor Features
 
