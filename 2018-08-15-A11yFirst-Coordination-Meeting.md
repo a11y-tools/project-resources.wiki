@@ -2,7 +2,7 @@
 * Dena Strong
 * Nick Hoyt
 * Jemma
-* Mike McCarthy
+* Mark McCarthy
 * Jon Gunderson
 
 ## Agenda
