@@ -19,4 +19,15 @@
 * Nick will update the help based on the new design for a11yimage plugin
 * Jon and Mark will read the current help information for image and send comments to Nick today
 
+## a11ychecker modification
+* Send out a review using rawgit with a test page
+* Jon check to see if there is any response to my issue submission
+
+## Next Steps for a11yFirst 1.0
+* Nick will send a request for review once the new image help is ready
+* Jon will send out a request for review of the updated a11y checker
+* Once available, send out a wider review for a11yFirst beta (Jemma will update the public site)
+
+
+
 
