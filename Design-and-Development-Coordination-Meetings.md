@@ -1,6 +1,7 @@
 ## 2018
 
 ### August
+* [Tue 21 August 2018 Design and Development Coordination Meeting](2018-08-21-Design-and-Development-Meeting)
 * [Wed 15 August 2018 A11yFirst Coordination Meeting](2018-08-15-A11yFirst-Coordination-Meeting)
 * [Tue 14 August 2018 Design and Development Coordination Meeting](2018-08-14-Design-and-Development-Meeting)
 
