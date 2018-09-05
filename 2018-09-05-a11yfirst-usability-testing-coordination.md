@@ -11,6 +11,7 @@
 * Overview of the project development
   * Orienting people to accessibility
   * Teaching people about accessibility
+# Discusses issues relating to the current a11yChecker rules
 # Next Steps
 * Dena, Mark and Lucy will update the a11yimage testing protocol based on changes to the plug-in
 * Dena will create a Doodle poll for recruiting subjects and share with Lucy
