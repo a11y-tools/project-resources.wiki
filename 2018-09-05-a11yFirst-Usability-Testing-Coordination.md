@@ -7,6 +7,7 @@
 * Jon Gunderson
 
 ## Notes
+* Welcome to Lucy Chang, our newest team member to help with usability testing
 * Introductions
 * Overview of the project development
   * Orienting people to accessibility
