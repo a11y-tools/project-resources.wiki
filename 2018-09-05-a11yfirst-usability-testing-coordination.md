@@ -6,7 +6,7 @@
 * Mark McCarthy
 * Jon Gunderson
 
-## Agenda
+## Notes
 * Introductions
 * Overview of the project development
   * Orienting people to accessibility
