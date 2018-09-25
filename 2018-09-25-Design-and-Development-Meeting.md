@@ -17,13 +17,13 @@
   
 ### Agenda for Tomorrow
 1. Future meetings
-  * online meetings
-  * Open up meetings to people on the list
-  * Advertise the meeting on listservs
+    * online meetings
+    * Open up meetings to people on the list
+    * Advertise the meeting on listservs
 1. Usability feedback on current a11yFirst prototype
 1. A11yFirst for the library
-  * Option 1: Build Plug-in for CKEditor 
-  * Option 2: Port a11yFirst to TinyMCE and use existing  
+    * Option 1: Build Plug-in for CKEditor 
+    * Option 2: Port a11yFirst to TinyMCE and use existing  
 1. Drupal Plug-in
   * CKEditor is an option in Drupal 7 and 8
   * Create a separate group for working on Drupal integration
