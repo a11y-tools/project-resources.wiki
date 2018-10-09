@@ -21,3 +21,8 @@
 * Updated protocol to explicitly including reading getting started
 
 ## Next steps with a11yFirst development
+* Submit a11yFirst plug-ins to CKeditor
+* Focus on Drupal 8 module since Drupal natively supports CKEditor
+  * Setup Drupal development environment
+* Continue to discuss how to support WordPress environment
+
