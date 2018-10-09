@@ -26,3 +26,5 @@
   * Setup Drupal development environment
 * Continue to discuss how to support WordPress environment
 
+## AInspector Sidebar
+* Initial release of [AInspector WCAG available](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/?src=search)
