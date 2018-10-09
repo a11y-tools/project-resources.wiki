@@ -2,6 +2,7 @@
 * Nick Hoyt
 * Elieen López
 * Mark McCarthy (Skype)
+* Lucy Chang (Skype)
 * Jon Gunderson
 
 ## Agenda
