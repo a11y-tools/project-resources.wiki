@@ -7,7 +7,6 @@
   * Setting up a meeting with Barry Abram
 * A11yFirst priorities
 * Setting up linux development environment
-
 * Changes to a11yFirst help system
   * Create popup dialogs with specific accessibility information
 * Usability testing results and procedures of a11yFirst
@@ -28,5 +27,18 @@
 
 ## A11yFirst Plug-in Development
 1. Help system modifications
+
+## Setting up virtual environments for Linux
+* VMware
+  * Problems with university license for staff
+* WSL (Windows Subsystem for Linux)
+  * Pretty nice, works on Windows 10 Pro
+  * Visual Studio Code (VScode) is an impressive editor (Git integration)
+  * Problem is with the filesystem, it is hidden from the user
+* VirtualBox (Oracle)
+  * It is open source, not as nice as VMWare
+  * Was able to install ubuntu
+
+
 
 
