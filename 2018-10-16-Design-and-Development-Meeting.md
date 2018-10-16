@@ -39,6 +39,11 @@
   * It is open source, not as nice as VMWare
   * Was able to install ubuntu
 
+## Usability Testing
+* Usability results
+  * Notes are in box
+* Protocol for usability testing
+
 
 
 
