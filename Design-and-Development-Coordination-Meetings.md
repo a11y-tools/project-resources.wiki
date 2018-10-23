@@ -1,6 +1,7 @@
 ## 2018
 ### October
-* [Tue 18 October 2018 Design and Development Coordination Meeting](2018-10-18-Design-and-Development-Meeting)
+* [Tue 23 October 2018 Design and Development Coordination Meeting](2018-10-23-Design-and-Development-Meeting)
+* [Thu 18 October 2018 Design and Development Coordination Meeting](2018-10-18-Design-and-Development-Meeting)
 * [Tue 16 October 2018 Design and Development Coordination Meeting](2018-10-16-Design-and-Development-Meeting)
 * [Tue 9 October 2018 Design and Development Coordination Meeting](2018-10-09-Design-and-Development-Meeting)
 * [Tue 2 October 2018 Design and Development Coordination Meeting](2018-10-02-Design-and-Development-Meeting)
