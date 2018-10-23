@@ -21,7 +21,8 @@
 * Checking the Caption checkbox does not add any additional text to the dialog box
 
 ## Usability Testing
-* Lucy go over new design with Dena 
+* [Link to new image plug-in design demo](https://raw.githack.com/a11yfirst/plugins-dev/a11yfirst/custom/testdrive.html)
+* Lucy go over new design of the image plug-in with Dena 
 * Dena and Lucy update scripts for new interface on Wednesday 
 * Meet online Thursday to review changes in the scripts 
 
