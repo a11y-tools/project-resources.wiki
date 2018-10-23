@@ -35,5 +35,6 @@
   1. Drupal
   1. Porting TinyMCE
   1. WordPress using TinyMCE
-
+* Code-a-thon on Monday (11/19)
+  * Focus on Drupal 8 module 
 
