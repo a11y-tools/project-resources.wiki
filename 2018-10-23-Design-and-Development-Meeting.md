@@ -32,8 +32,8 @@
 ## Meeting Agenda
 * Update on A11yFirst UX design and usability
 * Priorities on CMS integration
-    1. Drupal
-    1. Porting TinyMCE
-    1. WordPress using TinyMCE
+  1. Drupal
+  1. Porting TinyMCE
+  1. WordPress using TinyMCE
 
 
