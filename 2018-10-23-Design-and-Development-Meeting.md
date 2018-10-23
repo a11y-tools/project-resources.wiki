@@ -15,7 +15,9 @@
 * Relabelled "Complex Image" Checkbox to "Long description included in document"
 * Moved link between checkbox and location radio group to after radio group
 * Relabelled help link to "More information on text alternatives for images"
+* Image help was reorganized and edited
 * Updated or added tooltips 
 * Dialog box now does not change width when changing "Type of image"
+* Checking the Caption checkbox does not add any additional text to the dialog box
 
 
