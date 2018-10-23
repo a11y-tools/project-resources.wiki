@@ -20,4 +20,20 @@
 * Dialog box now does not change width when changing "Type of image"
 * Checking the Caption checkbox does not add any additional text to the dialog box
 
+## Usability Testing
+* Lucy go over new design with Dena 
+* Dena and Lucy update scripts for new interface on Wednesday 
+* Meet online Thursday to review changes in the scripts 
+
+## Next Steps in A11yFirst
+* Refactor image plug-in code (Nick)
+* Work on making help features independent of help plug-ins (Nick)
+
+## Meeting Agenda
+* Update on A11yFirst UX design and usability
+* Priorities on CMS integration
+    1. Drupal
+    1. Porting TinyMCE
+    1. WordPress using TinyMCE
+
 
