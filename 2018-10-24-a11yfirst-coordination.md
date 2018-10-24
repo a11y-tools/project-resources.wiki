@@ -11,18 +11,15 @@
 * Mark McCarthy, Illinois
 
 1. Introductions
-
 1. Overview of A11yFirst design 
-
 1. Usability Testing
-  * Next meeting: Thursday, 25 October, 3:00-4:00 
-
+    * Next meeting: Thursday, 25 October, 3:00-4:00 
 1. Priorities on CMS integration 
-  * Drupal 8
-  * Porting TinyMCE
-    * Canvas maybe using TinyMCE
-  * WordPress using TinyMCE
-  * Interest from PSU and Iowa in canvas integration
+    * Drupal 8
+    * Porting TinyMCE
+        * Canvas maybe using TinyMCE
+    * WordPress using TinyMCE
+    * Interest from PSU and Iowa in canvas integration
 
 
  
