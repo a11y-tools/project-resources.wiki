@@ -1,0 +1,18 @@
+Present
+* Nick Hoyt, Illinois
+* Jon Gunderson, Illinios
+* Todd Weissenberger, Iowa
+* Sean McCurry, PSU
+* Joanne Littell, Country Financial
+* Lucy Chang, Illinois
+* Dena Strong, Illinois
+* Robert Slater, Illinois
+* Jeremy Sydik, 
+* Mark McCarthy, Illinois
+
+1. Introductions
+
+2. Usability Testing
+* Next meeting: 3:00-4:00 
+
+3. 
