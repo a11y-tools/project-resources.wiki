@@ -1,5 +1,6 @@
 ## 2018
 ### October
+* [Tue 24 October 2018 A11yFirst Coordination Meeting](2018-10-24-a11yfirst-coordination)
 * [Tue 23 October 2018 Design and Development Coordination Meeting](2018-10-23-Design-and-Development-Meeting)
 * [Thu 18 October 2018 Design and Development Coordination Meeting](2018-10-18-Design-and-Development-Meeting)
 * [Tue 16 October 2018 Design and Development Coordination Meeting](2018-10-16-Design-and-Development-Meeting)
