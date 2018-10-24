@@ -23,6 +23,10 @@
 1. Drupal Working group
     * Todd will look for someone to participate from Iowa
     * Sean will look for someone at PSU
-  
+    * Reach out to the Drupal accessibility working group
+1. Code-a-thon
+    *  Focus on Drupal Plug-in
+
+ 
 
  
