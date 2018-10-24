@@ -12,7 +12,9 @@ Present
 
 1. Introductions
 
-2. Usability Testing
+2. Overview of A11yFirst design 
+
+3. Usability Testing
 * Next meeting: 3:00-4:00 
 
 3. 
