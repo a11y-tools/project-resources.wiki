@@ -20,6 +20,9 @@
         * Canvas maybe using TinyMCE
     * WordPress using TinyMCE
     * Interest from PSU and Iowa in canvas integration
-
+1. Drupal Working group
+    * Todd will look for someone to participate from Iowa
+    * Sean will look for someone at PSU
+  
 
  
