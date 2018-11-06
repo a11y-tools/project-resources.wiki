@@ -1,4 +1,8 @@
 ## 2018
+
+### November
+* [Tue 6 November 2018 A11yFirst Coordination Meeting](2018-11-06-a11yfirst-coordination)
+
 ### October
 * [Tue 24 October 2018 A11yFirst Coordination Meeting](2018-10-24-a11yfirst-coordination)
 * [Tue 23 October 2018 Design and Development Coordination Meeting](2018-10-23-Design-and-Development-Meeting)
