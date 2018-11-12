@@ -10,6 +10,7 @@
 ## Agenda
 * Update on Drupal integration and changes to user interface
 * Common goals of usability testing
+* Recruiting subjects
 * Preparation and orientation of subjects
 * Goals and tasks of subject
 
@@ -19,6 +20,9 @@
 * How many subjects before we can see patterns?
 * What behaviors and comments do we care about?
 * What behaviors and comments we don't care about?
+
+## Recruiting subjects
+* How are we recruiting subject now?
 
 ## Preparation and Orientation of Subjects
 * Subject need to understand accessibility is a part of their task
