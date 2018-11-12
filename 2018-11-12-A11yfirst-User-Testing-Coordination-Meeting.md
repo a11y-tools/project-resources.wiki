@@ -14,9 +14,11 @@
 * Goals and tasks of subject
 
 ## Common goals of usability testing
-* What do we want to know after the test
-* What do we care about?
-* What we don't care about?
+* What do we want to know after the test that we didn't know before
+* Collecting data on behaviors and user comments
+* How many subjects before we can see patterns?
+* What behaviors and comments do we care about?
+* What behaviors and comments we don't care about?
 
 ## Preparation and Orientation of Subjects
 * Subject need to understand accessibility is a part of their task
