@@ -23,7 +23,7 @@
 
 ## Goals and task of the subject
 * Look at more of a complete task
-* Example task create an online recipe that is accessible, goals include: 
+* Possible task create is create an online recipe that is accessible, goals include: 
   * Needs to include nutritional information
   * Steps in making the recipe 
   * Pictures in the process of making the dish
