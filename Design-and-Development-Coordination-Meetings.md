@@ -1,6 +1,7 @@
 ## 2018
 
 ### November
+* [Mon 12 November 2018 A11yFirst User Testing Meeting](2018-11-12-a11yfirst-coordination)
 * [Tue 6 November 2018 A11yFirst Coordination Meeting](2018-11-06-a11yfirst-coordination)
 
 ### October
