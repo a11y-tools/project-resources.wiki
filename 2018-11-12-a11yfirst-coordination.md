@@ -22,7 +22,7 @@
 * Subject need to understand accessibility is a part of their task
 
 ## Goals and task of the subject
-* Look at more of a complete task
+* Look at more of a complete task with specific goals
 * Possible task create is create an online recipe that is accessible, goals include: 
   * Needs to include nutritional information
   * Steps in making the recipe 
