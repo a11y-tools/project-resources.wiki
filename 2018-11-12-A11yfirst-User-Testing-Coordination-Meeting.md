@@ -1,4 +1,4 @@
-## Present
+## Invited
 * Lucy Chang
 * Jon Gunderson
 * Nick Hoyt
