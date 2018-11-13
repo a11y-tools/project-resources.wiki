@@ -10,7 +10,7 @@
 * Does the use of A11yFirst configuration on the part of the administrator
   * Toolbar/Editor configuration
 * Identify the configuration requirements to use the A11yFirst CKEditor plug-ins in place of the standard CKEditor CKEditor plug-ins 
-* Modify the Drupal 8 link and image CKEditor plug-ins
+* Identify and develop the Drupal 8 link and image CKEditor plug-ins
 * Define a road map for releasing a Drupal 8 module for A11yFirst 
 
 ## Development Resources
