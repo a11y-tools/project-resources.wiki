@@ -12,6 +12,7 @@
 * Identify the configuration requirements to use the A11yFirst CKEditor plug-ins in place of the standard Drupal CKEditor plug-ins 
 * Identify and develop the Drupal 8 link and image CKEditor plug-ins for using the A11yFirst accessibility features
 * Define a road map for releasing a Drupal 8 module for A11yFirst 
+  * This is needed for the ACES extension Drupal deployment
 
 ## Development Resources
 
