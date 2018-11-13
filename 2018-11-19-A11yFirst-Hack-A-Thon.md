@@ -8,7 +8,7 @@
 ## Agenda
 * Identify the parts of using A11yFirst for CKEditor that needs an administration interface for Drupal integration
 * Does the use of A11yFirst configuration on the part of the administrator
-  * Toolbar/Editor configuration
+  * Toolbar/Editor configuration (e.g. replace the Format plug-in with the A11yFirst Heading plug-in)
   * Configuration of the A11yFirst Heading module for the headings allowed and whether there can be more than one H1 (title)
 * Identify the configuration requirements to use the A11yFirst CKEditor plug-ins in place of the standard Drupal CKEditor plug-ins 
 * Identify and develop the Drupal 8 link and image CKEditor plug-ins for using the A11yFirst accessibility features
