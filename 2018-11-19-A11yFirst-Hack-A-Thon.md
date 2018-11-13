@@ -6,13 +6,21 @@
 * John Barclay, ACES
 
 ## Agenda
+* Identify the parts of CKEditor that needs administration interface
+* Does the use of A11yFirst configuration on the part of the administrator
+  * Toolbar/Editor configuration
+* Identify the configuration requirements to use the A11yFirst CKEditor plug-ins in place of the standard CKEditor CKEditor plug-ins 
+* Modify the Drupal 8 link and image CKEditor plug-ins
+*  
 
-## Resources
+## Development Resources
 
-### John Barclay
+### John Barclay Recommends
 * Internet connection
 * Share code on Github
 * Local copy of Drupal 
 * Acquia dev desktop (https://www.acquia.com/drupal/acquia-dev-desktop) 
+
+
 
 
