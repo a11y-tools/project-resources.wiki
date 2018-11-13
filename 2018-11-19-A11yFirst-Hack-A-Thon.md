@@ -5,6 +5,12 @@
 * Robert Slater, Engineering Services
 * John Barclay, ACES
 
+## Location
+* Room 4403 Siebel Center
+
+## Time
+* 9:00am to 4:30pm
+
 ## Agenda
 * Identify the parts of using A11yFirst for CKEditor that needs an administration interface for Drupal integration
 * Does the use of A11yFirst configuration on the part of the administrator
