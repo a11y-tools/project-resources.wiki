@@ -11,7 +11,7 @@
 ## Time
 * 9:00am to 4:30pm
 
-## Agenda
+## Draft Agenda
 * Identify the parts of using A11yFirst for CKEditor that needs an administration interface for Drupal integration
 * Does the use of A11yFirst configuration on the part of the administrator
   * Toolbar/Editor configuration (e.g. replace the Format plug-in with the A11yFirst Heading plug-in)
@@ -21,13 +21,10 @@
 * Define a road map for releasing a Drupal 8 module for A11yFirst 
   * This is needed for the ACES extension Drupal deployment
 
-## Development Resources
-
-### John Barclay Recommends
+## Recommended Development Resources
 * Internet connection
-* Share code on Github
-* Local copy of Drupal 
-* Acquia dev desktop (https://www.acquia.com/drupal/acquia-dev-desktop) 
+* Share code on Github (use our own repositories)
+* Local copy of Drupal using Acquia dev desktop (https://www.acquia.com/drupal/acquia-dev-desktop) 
 
 
 
