@@ -13,4 +13,6 @@
 * Internet connection
 * Share code on Github
 * Local copy of Drupal 
+* Acquia dev desktop (https://www.acquia.com/drupal/acquia-dev-desktop) 
+
 
