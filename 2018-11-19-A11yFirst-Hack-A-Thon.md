@@ -1,9 +1,9 @@
 ## Present
 * Nick Hoyt, DRES
 * Jon Gunderson, DRES
-* Jemma Ku, ACES
+* Jemma Ku, Extension in ACES
 * Robert Slater, Engineering Services
-* John Barclay, ACES
+* John Barclay, Extension in ACES
 
 ## Location
 * Room 4403 Siebel Center
