@@ -9,7 +9,7 @@
 * Room 4403 Siebel Center
 
 ## Time
-* 9:00am to 4:30pm
+* 9:00am to 4:00pm
 
 ## Lunch
 * DRES will provide lunch (group can decide what they want to do)
