@@ -1,6 +1,6 @@
 ## Present
 * Nick Hoyt
-* JOn Gunderson
+* Jon Gunderson
 
 ## Agenda
 * Next steps with A11yFirst for Drupal
