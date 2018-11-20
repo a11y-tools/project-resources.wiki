@@ -1,5 +1,5 @@
 ## Present
-* Nick Hoyt
+* Nicholas Hoyt
 * Jon Gunderson
 
 ## Agenda
@@ -10,5 +10,9 @@
 * Source code management (Nick)
   * Update repository name from 'drupal-plugin' to 'drupal-module'
   * Create a archive branch called 'archive/jason-proctor' or a tag with version 0.1 annotated, original version created by Jason Proctor
-* Help System (
+* Help System (proposed architecture by Nick)
+  * Each plugin would have a content folder that contains (1) `help-en.md`, (2) `SetLang.js` and (3) `build.sh`.
+  * The `help-en.md` file would contain the markdown-formatted help content.
+  * The `SetLang.js` would have all of the other settings that are not part of the help content, plus a placeholder such as `HELPCONTENT`.
+  * The `build.sh` script would process the SetLang.js file by replacing the `HELPCONTENT` placeholder with the output of running the `showdown` processor on the `help-en.md` content and then copy the output to the `lang` folder as `en.js`.
 * CSS for styling the CKEditor UI Components (Jon)
