@@ -1,6 +1,7 @@
 ## 2018
 
 ### November
+* [Tue 20 November 2018 Design and Development Coordination Meeting](2018-11-20-Design-and-Development-Meeting)
 * [Mon 19 November 2018 A11yFirst Hack-A-Thon](2018-11-19-A11yFirst-Hack-A-Thon)
 * [Mon 12 November 2018 A11yFirst User Testing Meeting](2018-11-12-a11yfirst-coordination)
 * [Tue 6 November 2018 A11yFirst Coordination Meeting](2018-11-06-a11yfirst-coordination)
