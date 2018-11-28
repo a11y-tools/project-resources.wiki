@@ -1,6 +1,7 @@
 ## 2018
 
 ### November
+* [Wed 28 October 2018 A11yFirst Coordination Meeting](2018-11-28-a11yfirst-coordination)
 * [Tue 27 November 2018 Design and Development Coordination Meeting](2018-11-27-Design-and-Development-Meeting)
 * [Tue 20 November 2018 Design and Development Coordination Meeting](2018-11-20-Design-and-Development-Meeting)
 * [Mon 19 November 2018 A11yFirst Hack-A-Thon](2018-11-19-A11yFirst-Hack-A-Thon)
