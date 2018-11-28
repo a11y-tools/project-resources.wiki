@@ -25,7 +25,9 @@
 * Working on image plug-in results
 * People have trouble understanding understanding text alternatives
 * Even after people read about accessibility people still didn't understand
-* 
+* Nick has created an update to try to address some of the issues of people having trouble with understanding accessibility
+
+
 
 
 
