@@ -27,7 +27,7 @@
 * Even after people read about accessibility people still didn't understand
 * Nick has created an update to try to address some of the issues of people having trouble with understanding accessibility
 * Link to latest prototoype:
-9https://rawcdn.githack.com/a11yfirst/plugins-dev/271d49b32efc6e7a571aed5fa5e44b251acf954e/custom/testdrive.html) 
+(https://rawcdn.githack.com/a11yfirst/plugins-dev/271d49b32efc6e7a571aed5fa5e44b251acf954e/custom/testdrive.html) 
  
 
 
