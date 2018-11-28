@@ -1,11 +1,11 @@
 ## Present
-* Mark McCarthy
-* Mike Scott
-* Lucy Chang
-* Jemma Ku
-* Nick Hoyt
-* Jon Gunderson
-* Eileen Lopez
+* Mark McCarthy, AITS
+* Mike Scott, State of Illinois
+* Lucy Chang, Information Science Illinois
+* Jemma Ku, ACES Extension
+* Nick Hoyt, DRES
+* Jon Gunderson, DRES
+* Eileen Lopez, Information Science Illinois
 * Todd Weissenberger, Iowa
 
 ## Notes
