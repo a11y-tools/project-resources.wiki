@@ -26,8 +26,14 @@
 * People have trouble understanding understanding text alternatives
 * Even after people read about accessibility people still didn't understand
 * Nick has created an update to try to address some of the issues of people having trouble with understanding accessibility
-* Link to latest prototoype:
+* Link to latest prototype:
 (https://rawcdn.githack.com/a11yfirst/plugins-dev/271d49b32efc6e7a571aed5fa5e44b251acf954e/custom/testdrive.html) 
+* Discussion of how to recruit subjects for usability testing
+* Need to have a better process on how to use testing results
+* Do some testing on the current information
+
+### Training material development
+
  
 
 
