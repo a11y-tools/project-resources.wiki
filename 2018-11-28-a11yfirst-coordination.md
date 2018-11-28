@@ -44,6 +44,9 @@
 * Todd: Iowa is a Drupal campus, using Drupal 7, starting to adopt Drupal 8 process, want  decision makers at Iowa to know these features are available
 * Mike: I am now in charge of OneNet for the state, we want to modify the OneNet to be able to run on something other than Internet Explorer
  
+
+## Next Meeting
+* December 19th, 2018 at 3:00pm Central Time
  
 
 
