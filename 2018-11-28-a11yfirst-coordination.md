@@ -21,7 +21,12 @@
   * Link plug-in
   * A11yFirst Help
 
-### 
+### Usability Testing Results
+* Working on image plug-in results
+* People have trouble understanding understanding text alternatives
+* Even after people read about accessibility people still didn't understand
+* 
+
 
 
 
