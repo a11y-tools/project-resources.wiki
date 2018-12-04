@@ -1,5 +1,8 @@
 ## 2018
 
+### December
+* [Tue 4 December 2018 Design and Development Coordination Meeting](2018-12-04-Design-and-Development-Meeting)
+
 ### November
 * [Wed 28 October 2018 A11yFirst Coordination Meeting](2018-11-28-a11yfirst-coordination)
 * [Tue 27 November 2018 Design and Development Coordination Meeting](2018-11-27-Design-and-Development-Meeting)
