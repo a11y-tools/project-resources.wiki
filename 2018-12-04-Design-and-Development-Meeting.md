@@ -15,7 +15,7 @@
   * Talk to John Tubbs at COB
   * Angie Anderson students
   * Efficiency of scheduling, goal would be two sessions back-to-back
-  * Questions
+  * Discussion with People
     * Could this be part of their paid time at work
     * People could refuse to participate
     * Told specifically is is designed to help improve the accessibility of documents to people with disabilities
