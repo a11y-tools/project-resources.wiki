@@ -20,4 +20,5 @@
   * HTML markup
   * CSS for styling
   * Javascript/DOM programming
-* What is your responsibility is for insuring applications are accessible
+* What is your responsibility for insuring applications are accessible
+* What level of confidence do you have in the applications you are creating are accessible
