@@ -5,7 +5,8 @@
 ## Agenda
 * A11yFirst Usability Testing
 * A11yFirst User Research
-* 
+* A11yFirst Website
+  * Jon talk to Jemma about updates the website
 
 ## A11yFirst Usability Testing
 * Recruitment
@@ -24,5 +25,8 @@
   * Goal is to produce an accessible document
   * Instructions include making a web document for other people to use
   * People with disabilities will want to use the document
-* CI/CD system setup
-  * 
+* CI/CD system setup for 
+  * Using GitLabs to mirror HitHub distribution site and then publish to http://a11yfirst.gitlab.io
+  * Nick will send out a message about new URL for testing
+* Setup a weekly meeting for usability testing and user research
+   
