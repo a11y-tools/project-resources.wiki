@@ -10,9 +10,11 @@
 * What is their level of knowledge of accessibility
   * Use of landmarks and headings
   * Color contrast
-  * Keyboard support and focus styling
+  * Keyboard support
+  * Keyboard focus styling
   * Links
-  * Form controls and widgets
+  * Form control labeling
+  * Instructions and error feedback
   * How familiar with WCAG 2.0 document requirements
 * What is their level of knowledge on accessibility
 * What do they think there responsibility is for insuring content is accessible
