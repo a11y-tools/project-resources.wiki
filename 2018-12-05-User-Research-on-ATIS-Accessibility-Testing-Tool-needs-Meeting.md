@@ -15,7 +15,7 @@
   * Links
   * Form control labeling
   * Instructions and error feedback
-  * How familiar with WCAG 2.0 document requirements
+  * How familiar with WCAG 2.0 document requirements and campus requirements
 * What is your level of knowledge of web technologies
   * HTML markup
   * CSS for styling
