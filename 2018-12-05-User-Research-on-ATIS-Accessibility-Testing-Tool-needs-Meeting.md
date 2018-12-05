@@ -4,6 +4,15 @@
 
 ## Questions
 * What is your role
-* What are the tools people are using
-* What is there level of knowledge on accessibility
+* What tools are you using
+    * How the tools help you identify and fix accessibility issues
+    * What would make the tools more useful for identifying and fixing accessibility issues
+* What is their level of knowledge of accessibility
+  * Use of landmarks and headings
+  * Color contrast
+  * Keyboard support and focus styling
+  * Links
+  * Form controls and widgets
+  * How familiar with WCAG 2.0 document requirements
+* What is their level of knowledge on accessibility
 * What do they think there responsibility is for insuring content is accessible
