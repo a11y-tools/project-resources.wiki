@@ -3,8 +3,8 @@
 * Eileen Lopez
 
 ## Questions
-* What is your role
-* What tools are you using
+* What is your role in application development
+* What tools are you using for accessibility inspection and testing
     * How the tools help you identify and fix accessibility issues
     * What would make the tools more useful for identifying and fixing accessibility issues
 * What is their level of knowledge of accessibility
