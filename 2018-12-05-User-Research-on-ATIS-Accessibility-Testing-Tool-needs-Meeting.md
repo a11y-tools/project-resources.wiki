@@ -16,5 +16,8 @@
   * Form control labeling
   * Instructions and error feedback
   * How familiar with WCAG 2.0 document requirements
-* What is their level of knowledge on accessibility
+* What is their level of knowledge of web technologies
+  * HTML markup
+  * CSS for styling
+  * Javascript/DOM programming
 * What do they think there responsibility is for insuring content is accessible
