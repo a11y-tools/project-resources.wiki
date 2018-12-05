@@ -4,6 +4,7 @@ Open source tools to help designers, developers, quality assurance and accessibi
 
 ## Meetings
 * [Design and Development Coordination Meetings](wiki/Design-and-Development-Coordination-Meetings)
+* [User Research](wiki/User Research-Meetings)
 
 ## Collaborators
 
