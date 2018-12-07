@@ -5,4 +5,10 @@
 * Jon Gunderson
 
 ## Agenda
-* 
+* Regular Schedule for Usability Testing
+* Recruiting subjects
+  * Trying to build a pool of people interested in participating
+* User research
+* Usability testing
+  
+
