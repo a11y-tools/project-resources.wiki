@@ -10,7 +10,18 @@
 1. Recruiting subjects
     * Web Form signup (Lucy Setup Form)
 1. Usability testing
-    * abc
 1. User research
-    * abc
-  
+
+## Usability Testing 
+* Testing
+  * New introduction
+  * New interface components
+* Goals
+   * Producing an accessible document
+   * User understands creating an accessible document
+* Changes
+   * Change orientation
+   * Goal of the task is to create an accessible document
+   * Add a "Edit" and "Save" button
+   * Add some window dressing to make it part of the website
+   * 
