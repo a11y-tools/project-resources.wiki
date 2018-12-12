@@ -5,14 +5,14 @@
 * Dena Strong
 
 ## Notes
-* Regular Schedule for Usability Testing
+1. Regular Schedule for Usability Testing
   * Wed, 19th @ 2:00pm, online
  
-* Recruiting subjects
+1. Recruiting subjects
   * Web Form signup (Lucy Setup Form)
 
-* Usability testing
+1. Usability testing
   * 
 
-* User research
+1. User research
   
