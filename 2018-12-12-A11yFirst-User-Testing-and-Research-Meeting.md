@@ -20,8 +20,10 @@
    * Producing an accessible document
    * User understands creating an accessible document
 * Changes
-   * Change orientation by the facilitator
    * Goal of the task is to create an accessible document
+   * Change 2nd step of the introduction to the task by the facilitator
+        * Are they familiar with WYSISWYG
+   * Inclusive authoring is the orientation
    * Add a "Edit" and "Save" button
    * Add page dressing to make it part of a functional website
    * 
