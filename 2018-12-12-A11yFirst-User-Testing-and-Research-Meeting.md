@@ -20,8 +20,8 @@
    * Producing an accessible document
    * User understands creating an accessible document
 * Changes
-   * Change orientation
+   * Change orientation by the facilitator
    * Goal of the task is to create an accessible document
    * Add a "Edit" and "Save" button
-   * Add some window dressing to make it part of the website
+   * Add page dressing to make it part of a functional website
    * 
