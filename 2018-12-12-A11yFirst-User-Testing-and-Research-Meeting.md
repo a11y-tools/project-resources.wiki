@@ -6,13 +6,10 @@
 
 ## Notes
 1. Regular Schedule for Usability Testing
-  * Wed, 19th @ 2:00pm, online
- 
+    * Wed, 19th @ 2:00pm, online
 1. Recruiting subjects
-  * Web Form signup (Lucy Setup Form)
-
+    * Web Form signup (Lucy Setup Form)
 1. Usability testing
-  * 
-
+    * abc
 1. User research
   
