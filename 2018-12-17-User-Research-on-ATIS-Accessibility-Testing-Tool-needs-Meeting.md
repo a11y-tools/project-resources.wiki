@@ -12,6 +12,10 @@
 ## Survey
 [ https://surveys.illinois.edu/sec/456085]
 
+### Introduction
+
+The following survey is designed to help AITS improve the accessibility of the products and services we provide to the students, faculty and staff at Illinois.   The survey is anonymous, but you do have an option to provide contact information for followup questions or to indicate your interest in helping with or participating in accessibility events at AITS.  The survey will provide information on your perspective on the current processes used by people at AITS to create accessible resources.  This information will be used to help identify where tools and training can help AITS produce more accessible materials.   If you have any questions about this survey, please contact Mark McCarthy.  Thank you for your partiicpation and the time you take to complete this survey.
+
 ### Changes
 1. What is your role in application development?
     * Software Developer
