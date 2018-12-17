@@ -45,4 +45,6 @@
     * ARIA widget roles, properties and states
 1. What is your level of knowledge for the following web technologies (Add):
     * The experience of people with disabilities using web technologies (e.g. screen readers, magnifiers, keyboard usage)
-
+1. Last question (Checkbox that requires an e-mail address):
+    * Interested in helping with accessibility training at AITS.
+    * Can we contact you for follow up on your response
