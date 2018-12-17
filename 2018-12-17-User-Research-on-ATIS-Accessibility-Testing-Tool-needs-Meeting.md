@@ -32,3 +32,14 @@
     * Apple Accessibility Inspector
     * Other: ___________
   
+1. How do these tools help you identify and fix accessibility issues?
+    * Use of landmarks and headings
+    * Color contrast
+    * Links
+    * Form control labeling
+    * Instructions and error feedback
+    * Validation of ARIA markup
+    * Validation of HTML markup
+    * Other: _____
+
+
