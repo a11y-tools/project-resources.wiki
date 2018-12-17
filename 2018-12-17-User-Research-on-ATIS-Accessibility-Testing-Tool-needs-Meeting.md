@@ -41,5 +41,7 @@
     * Validation of ARIA markup
     * Validation of HTML markup
     * Other: _____
-
+1. What is your level of knowledge of accessibility for the following:
+    * ARIA widget roles, properties and states
+    * The experience of people with disabilities using web technologies (e.g. screen readers, magnifiers, keyboard usage)
 
