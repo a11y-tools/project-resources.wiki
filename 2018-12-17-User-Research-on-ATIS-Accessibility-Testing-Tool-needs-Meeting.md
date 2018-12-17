@@ -13,12 +13,22 @@
 [ https://surveys.illinois.edu/sec/456085]
 
 ### Changes
-* What is your role in application development?
+1. What is your role in application development?
     * Software Developer
     * Designers
     * Project Manager
     * Other
-* 2. What browser extensions and DOM inspector features are you using for accessibility inspection and testing?
-     * Chrome lighthouse (
-    * WebAIM Wave 
-    * Deque aXe
+1. What browser extensions and DOM inspector features are you using for accessibility inspection and testing?
+    * Chrome lighthouse (Part of Audit option in DOM Inspector)
+    * Firefox Accessibility Inspector (menu option in DOM Inspector, available in version 63+)
+    * WebAIM Wave (Firefox and Chrome add-ons)
+    * Deque aXe (Firefox and Chrome DOM extension)
+    * AInspector WCAG for Firefox
+    * Accessibility Bookmarklets
+    * Other: ____________
+1. Operating System Accessibility Inspectors
+    * accProbe (Windows)
+    * Microsoft Inspect (Windows)
+    * Apple Accessibility Inspector
+    * Other: ___________
+  
