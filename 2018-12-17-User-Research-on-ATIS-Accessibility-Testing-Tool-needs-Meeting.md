@@ -18,7 +18,7 @@
     * Designers
     * Project Manager
     * Other
-1. What browser extensions and DOM inspector features are you using for accessibility inspection and testing?
+1. What browser extensions and DOM inspector features are you using for accessibility inspection and testing (choose all that apply)?
     * Chrome lighthouse (Part of Audit option in DOM Inspector)
     * Firefox Accessibility Inspector (menu option in DOM Inspector, available in version 63+)
     * WebAIM Wave (Firefox and Chrome add-ons)
@@ -26,7 +26,7 @@
     * AInspector WCAG for Firefox
     * Accessibility Bookmarklets
     * Other: ____________
-1. Operating System Accessibility Inspectors
+1. Operating System Accessibility Inspectors (choose all that apply)
     * accProbe (Windows)
     * Microsoft Inspect (Windows)
     * Apple Accessibility Inspector
