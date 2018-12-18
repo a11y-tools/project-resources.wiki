@@ -11,3 +11,6 @@
 ## A11yFirst Drupal Module Development
 * Creating a module with a set of plug-ins we will be providing
 * Figure out how to manage CSS changes made in a11yFirst skin, is there a way without replacing the default skin to add our style needs
+* Meet with John and Ingred
+
+## 
