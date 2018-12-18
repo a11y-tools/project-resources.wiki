@@ -2,7 +2,7 @@
 
 
 ### December
-* [Wed 18 December 2018 A11yFirst User Testing and Research Meeting](2018-12-18-A11yFirst-User-Testing-and-Research-Meeting)
+* [Tue 18 December 2018 A11yFirst User Testing and Research Meeting](2018-12-18-A11yFirst-User-Testing-and-Research-Meeting)
 * [Wed 12 December 2018 A11yFirst User Testing and Research Meeting](2018-12-12-A11yFirst-User-Testing-and-Research-Meeting)
 * [Tue 11 December 2018 Design and Development Coordination Meeting](2018-12-11-Design-and-Development-Meeting)
 * [Fri 7 December 2018 A11yFirst User Testing and Research Meeting](2018-12-07-A11yFirst-User-Testing-and-Research-Meeting)
