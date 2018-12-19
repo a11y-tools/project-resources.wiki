@@ -4,5 +4,5 @@
 * Jon Gunderson
 
 ## Agenda
-* Review scripts
-* 
+* Review user testing scripts for changes
+* Changes to testing pages
