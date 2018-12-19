@@ -4,5 +4,7 @@
 * Jon Gunderson
 
 ## Agenda
-* Review user testing scripts for changes
+* Changes to Usability Testing Scripts
 * Changes to testing pages
+
+## Changes to Usability Testing Scripts
