@@ -1,4 +1,5 @@
 ## 2019
+* [Tue 7 January 2019 User Research on ATIS Accessibility Testing Tool needs Meeting](2019-01-07-User-Research-on-ATIS-Accessibility-Testing-Tool-needs-Meeting)
 * [Tue 3 January 2019 User Research on ATIS Accessibility Testing Tool needs Meeting](2019-01-03-User-Research-on-ATIS-Accessibility-Testing-Tool-needs-Meeting)
 
 ## 2018
