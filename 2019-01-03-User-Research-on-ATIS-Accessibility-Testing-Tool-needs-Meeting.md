@@ -8,6 +8,7 @@
 * Review survey
 
 ## IRB Update
+* Eileen will ping IRB for a response again
 
 ## Survey
 [Draft Survey](https://surveys.illinois.edu/sec/456085)
