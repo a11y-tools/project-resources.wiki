@@ -11,3 +11,7 @@
 
 ## Survey
 [Draft Survey](https://surveys.illinois.edu/sec/456085)
+
+* Eileen will update survey based on feedback from today's meeting
+* Have a meeting on Monday to review changes.
+ 
