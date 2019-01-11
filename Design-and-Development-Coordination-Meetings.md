@@ -1,6 +1,7 @@
 ## 2019
 
 ### January
+* [Wed 11 December 2019 Design and Development Coordination Meeting](2019-01-11-Design-and-Development-Meeting)
 * [Wed 9 December 2019 A11yFirst User Testing and Research Meeting](2019-01-09-A11yFirst-User-Testing-and-Research-Meeting)
 * [Wed 9 December 2019 Design and Development Coordination Meeting](2019-01-09-Design-and-Development-Meeting)
 
