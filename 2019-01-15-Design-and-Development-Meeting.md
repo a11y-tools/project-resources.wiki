@@ -5,5 +5,5 @@
 ## Agenda
 * Issue with Drupal images
 * Chrome extension development
-   * Test extension
+   * Test extensions
 * AInspector WCAG for Firefox
