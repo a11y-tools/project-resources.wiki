@@ -18,4 +18,5 @@
   * Highlight headings on page (e.g. visual highlighting and scrollto features)
   * Dialog box to show grid and other image
 
-##
+## Drupal A11yFirst
+* working on figuring out how dialog is processed
