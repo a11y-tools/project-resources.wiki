@@ -1,6 +1,7 @@
 ## 2019
 
 ### January
+* [Fri 18 January 2019 A11yFirst User Testing and Research Meeting](2019-01-18-A11yFirst-User-Testing-and-Research-Meeting)
 * [Thu 17 January 2019 Drupal Configuration and Module Development](2019-01-17-Drupal-Configuration-and-Module-Development)
 * [Tue 15 January 2019 Design and Development Coordination Meeting](2019-01-15-Design-and-Development-Meeting)
 * [Wed 11 January 2019 Design and Development Coordination Meeting](2019-01-11-Design-and-Development-Meeting)
