@@ -11,7 +11,7 @@
 | Feature  | Status | Notes | Next Steps |
 |---|---|---|---|
 | A11yFirst Help | done | Editorial review of documentation | Submit to CKEditor |
-| Heading/Paragraph  | done  | Conditional support for help link  | done  | Submit to CKEditor |
+| Heading/Paragraph  | done  | Conditional support for help link  | Submit to CKEditor |
 | Styles Combo  | done  |  Conditional support for help link  |  Submit to CKEditor |
 | A11yLink  | done   | Conditional support for help link | Submit to CKEditor |
 | A11yImage  | design/testing  | Review current design goals | ?? |
