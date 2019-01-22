@@ -8,7 +8,7 @@
 ## A11yFirst Goals
 
 | Feature  | CKEditor Status | CKEditor Notes | Drupal Status  | Drupal Notes  | Next Steps |
-|---|---|---|---|---|
+|---|---|---|---|---|---|
 | A11yFirst Help | done | Editorial review of documentation | done | Editorial review of documentation | Submit to CKEditor and integrate with A11yFirst Drupal Module |
 | Heading/Paragraph  | done  | Conditional support for help link  | done  | Conditional support for help link  | Submit to CKEditor and integrate with A11yFirst Drupal Module |
 | Styles Combo  | done  |  Conditional support for help link  | done  | Conditional support for help link  | Submit to CKEditor and integrate with A11yFirst Drupal Module |
