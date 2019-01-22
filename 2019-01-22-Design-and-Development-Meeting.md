@@ -12,7 +12,7 @@
 |---|---|---|---|
 | A11yFirst Help | CSS fixes or A11yFirst Skin | Editorial review of documentation and CSS dependencies | Submit to CKEditor |
 | Heading/Paragraph  | CSS and Menu fixes or A11yFirst Skin | Conditional support for help link  | Submit to CKEditor |
-| Styles Combo  | done  |  Conditional support for help link  |  Submit to CKEditor |
+| Styles Combo  | CSS and Menu fixes or A11yFirst Skin  |  Conditional support for help link  |  Submit to CKEditor |
 | A11yLink  | CSS fixes or A11yFirst Skin   | Conditional support for help link | Submit to CKEditor |
 | A11yImage  | design/testing  | Review current design goals | ?? |
 
