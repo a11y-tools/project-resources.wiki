@@ -30,7 +30,8 @@
 * Remove the "Informative" vs. "Decorative" radio buttons
 * If "Alternative Text" is left empty, display confirm dialog
 * Do all of the validation testing we're currently doing
-Long Description:
+
+#### Long Description
 * Label is a question: "Is there a long description of this image in the document?"
 * Select from the following answers:
   * "No"
