@@ -8,7 +8,7 @@
 ## A11yFirst Goals
 
 ### CKEditor Plugins
-| Feature  | Status | Notes | 
+| Feature  | Status | Notes | Next Steps |
 |---|---|---|---|
 | A11yFirst Help | done | Editorial review of documentation | Submit to CKEditor |
 | Heading/Paragraph  | done  | Conditional support for help link  | done  | Submit to CKEditor |
