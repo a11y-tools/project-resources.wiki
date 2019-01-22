@@ -24,3 +24,11 @@
 | Styles Combo  | done | same as previous table  | Add to A11yFirst Drupal Module |
 | Drupal A11yLink  | test in Drupal 8  | If it works just include in Module | Add to A11yFirst Drupal Module |
 | Drupal A11yImage  | design and integration issues | Other modules support inserting images and many configuration issues, some don't even prompt for image properties (needs more work) | ?? |
+
+### Image Plugin Design Modifications
+* Label is a question: "Is there a long description of this image in the document?"
+* Select from the following answers:
+  * "No"
+  * "Yes, before the image"
+  * "Yes, after the image"
+  * "Yes, before and after the image"
