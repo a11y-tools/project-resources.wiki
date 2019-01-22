@@ -22,5 +22,5 @@
 | A11yFirst Help | done | same as previous table | Add to A11yFirst Drupal Module |
 | Heading/Paragraph  | done | same as previous table  | Add to A11yFirst Drupal Module |
 | Styles Combo  | done | same as previous table  | Add to A11yFirst Drupal Module |
-| Drupal A11yLink  | design and integration issues  | ?? |
-| Drupal A11yImage  | design and integration issues | ?? |
+| Drupal A11yLink  | design and integration issues  | Link text is not part of Drupal link dialog | ?? |
+| Drupal A11yImage  | design and integration issues | Other modules support inserting images and many configuration issues | ?? |
