@@ -10,7 +10,7 @@
 ### CKEditor Plugins
 | Feature  | Status | Notes | Next Steps |
 |---|---|---|---|
-| A11yFirst Help | done | Editorial review of documentation | Submit to CKEditor |
+| A11yFirst Help | done | Editorial review of documentation and CSS dependencies | Submit to CKEditor |
 | Heading/Paragraph  | done  | Conditional support for help link  | Submit to CKEditor |
 | Styles Combo  | done  |  Conditional support for help link  |  Submit to CKEditor |
 | A11yLink  | done   | Conditional support for help link | Submit to CKEditor |
