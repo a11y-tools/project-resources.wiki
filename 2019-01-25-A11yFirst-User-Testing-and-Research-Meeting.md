@@ -25,3 +25,4 @@
 
 ## Human Subject Approval
 * Need to submit a new human subjects to IRB
+* Dena will review the Human subjects requirements from IRB
