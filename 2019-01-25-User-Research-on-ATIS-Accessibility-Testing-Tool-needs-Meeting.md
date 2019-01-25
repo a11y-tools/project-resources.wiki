@@ -9,4 +9,5 @@
 * User research activities
 
 ## AITS Survey
-* 
+* Jon will revise introduction and questions renaming
+* Title: Web Accessibility Tools Survey
