@@ -1,4 +1,4 @@
-## A11y Tools
+## Web Accessibility Tools
 
 Open source tools to help designers, developers, quality assurance and accessibility testers evaluate and inspect the accessibility of web based resources.
 
