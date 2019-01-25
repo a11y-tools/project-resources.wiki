@@ -1,6 +1,8 @@
 ## 2019
 
 ### January
+* [Fri 30 January 2019 A11yFirst User Testing and Research Meeting](2019-01-30-A11yFirst-User-Testing-and-Research-Meeting)
+* [Tue 29 January 2019 Design and Development Coordination Meeting](2019-01-29-Design-and-Development-Meeting)
 * [Fri 25 January 2019 A11yFirst User Testing and Research Meeting](2019-01-25-A11yFirst-User-Testing-and-Research-Meeting)
 * [Tue 22 January 2019 Design and Development Coordination Meeting](2019-01-22-Design-and-Development-Meeting)
 * [Fri 18 January 2019 A11yFirst User Testing and Research Meeting](2019-01-18-A11yFirst-User-Testing-and-Research-Meeting)
