@@ -15,4 +15,9 @@
     1. Implementation of the alternative text
     1. Action to indicate the alt text is empty
     1. How do we design and test the long description feature, what are we designing
-    1. 
+* Next steps
+    * Order of validation, validate the URL first
+    * Add checkbox to allow text alternative to be empty
+    * Update validation logic to use warning dialog for empty alt text
+    * Update messaging
+ 
