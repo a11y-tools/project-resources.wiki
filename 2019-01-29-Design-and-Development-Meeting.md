@@ -11,4 +11,8 @@
 * [nhoyt/copy-link](https://github.com/nhoyt/copy-link)
 
 ## a11yimage plugins
-* 
+* Summary of issues
+    1. Implementation of the alternative text
+    1. Action to indicate the alt text is empty
+    1. How do we design and test the long description feature, what are we designing
+    1. 
