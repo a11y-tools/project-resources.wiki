@@ -7,3 +7,5 @@
 * a11yimage plugin
 * A11yFirst usability test pages
 
+## Copy Link
+* [nhoyt/copy-link](https://github.com/nhoyt/copy-link)
