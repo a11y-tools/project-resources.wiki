@@ -22,3 +22,13 @@
 * Not necessary to simulate the file browser
 * Include Edit/Save buttons
 * Bootstrap references will use CDNs
+
+## Steps to next Usability Test
+* We gift cards (Jon) will check DRES ($10 cards, Espresso Royal)
+    * UIN numbers
+    * NetIDs 
+    * Names
+    * ID number of the card
+    * US citizens
+* Review protocol changes
+* 
