@@ -7,5 +7,5 @@
 
 ## Agenda
 * Review updated survey
-    * 
+    * [Current survey](https://surveys.illinois.edu/sec/456085)
 * Discuss user research event
