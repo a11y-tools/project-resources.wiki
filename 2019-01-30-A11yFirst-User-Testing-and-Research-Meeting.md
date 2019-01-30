@@ -20,6 +20,11 @@
 * Can we add an option to the protocol to include explicit instructions that the image is a complex image and see if people add a long description, as an alternative to the current protocol
 * How much can the interface handle in terms of people understanding long descriptions
 
+## Interface Issues
+* Adding a link to help
+* Adding a help section with image examples
+
+
 ## Usability test environment
 * Not necessary to simulate the file browser
 * Include Edit/Save buttons
