@@ -25,11 +25,13 @@
 * Bootstrap references will use CDNs
 
 ## Steps to next Usability Test
+* Jon get back to potential subject about when we will be testing
 * We gift cards (Jon) will check DRES ($10 cards, Espresso Royal)
     * UIN numbers
     * NetIDs 
     * Names
     * ID number of the card
     * US citizens
-* Review protocol changes
+* Dena and Lucy review and make any edits to current protocols by Friday
+* Nick and Jon review protocol changes by early next week
 * 
