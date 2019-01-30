@@ -10,3 +10,15 @@
 * Protocol for usability testing
 * Next steps in user testing and user research
 
+## a11yfirst dialog design
+* Dena and Lucy like the changes
+
+## Usability Test Questions
+* Jon proposed testing their ability to document the location of the long description
+* Nick wants to test there ability to identify a complex image
+* People want want to use the current protocol to test the updated interface
+
+## Usability test environment
+* Not necessary to simulate the file browser
+* Include Edit/Save buttons
+* Bootstrap references will use CDNs
