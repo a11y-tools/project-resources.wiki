@@ -18,6 +18,7 @@
 * Nick wants to test there ability to identify a complex image
 * People want want to use the current protocol to test the updated interface
 * Can we add an option to the protocol to include explicit instructions that the image is a complex image and see if people add a long description, as an alternative to the current protocol
+* How much can the interface handle in terms of people understanding long descriptions
 
 ## Usability test environment
 * Not necessary to simulate the file browser
