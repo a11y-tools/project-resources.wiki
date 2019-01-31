@@ -14,11 +14,11 @@
 
 ### A11yFirst Drupal integration
 * Meeting on Tuesday
-* YAML files don't work: need to be fixed (Jon)
-  * The files describe dependencies
-  * Timeline: Launch new website on March 1st
-  * Have design from Surface 51 that they will implement
-* Packaging and submitting Drupal module to websites so that Composer can used for installation (Jon)
+  * YAML files don't work: need to be fixed (Jon)
+    * The files describe dependencies
+    * Timeline: Launch new website on March 1st
+    * Have design from Surface 51 that they will implement
+  * Packaging and submitting Drupal module to websites so that Composer can used for installation (Jon)
 * Meeting with Acquia on Friday 3:00 pm to learn about A11yFirst
 
 ### Chrome Extension
