@@ -14,5 +14,8 @@
 
 ### A11yFirst Drupal integration
 * Meeting on Tuesday
+* YAML files don't work: need to be fixed
+* Packaging and submitting Drupal module to websites so that Composer can used for installation
 
 ### Chrome Extension
+* Ideas about complimentary landmark and skip-to link
