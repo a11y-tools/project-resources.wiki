@@ -18,7 +18,7 @@
 
 ### A11yFirst Help
 * Image help: description examples
-* 
+* Nick: rewrite/reorganize with sections: 'Alternative text' and 'Adjacent long description'
 
 ### A11yFirst Drupal integration
 * Meeting on Tuesday
