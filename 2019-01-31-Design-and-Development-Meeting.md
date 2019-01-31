@@ -23,5 +23,14 @@
     * Also modules can be submitted at packages.org (more generally for PHP)
 * Meeting with Acquia on Friday 3:00 pm to learn about A11yFirst
 
+### A11yFirst CKEditor Plug-in Submission Issues
+* Skin changes
+  * For existing classes
+  * Adding new classes
+* `separator.js`  in stylescombo
+   * Additional functionality to existing componenents
+* `override.js` in a11yheading plugin
+  * Changes behavior when the cursor is on a heading
+
 ### Chrome Extension
 * Ideas about complimentary landmark and skip-to link
