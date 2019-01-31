@@ -6,11 +6,15 @@
 
 ### A11yFirst Image
 * Coordination of working on branches
-
-* Next steps
+* Nick
+   * Update messaging
+   * Check validation code 
+   * Better indication the checkbox is grayed out
+* Jon will wait for Nick to finish and we can look at next steps
 
 ### A11yFirst Help
 * Image help: description examples
+* 
 
 ### A11yFirst Drupal integration
 * Meeting on Tuesday
