@@ -19,7 +19,8 @@
   * Timeline: Launch new website on March 1st
   * Have design from Surface 51 that they will implement
   * Packaging and submitting Drupal module to websites so that Composer can used for installation (Jon)
-    * Official Drupal Contributed Modules and also modules at packages.org
+    * Official Drupal Contributed Modules on drupal.org website
+    * Also modules can be submitted at packages.org (more generally for PHP)
 * Meeting with Acquia on Friday 3:00 pm to learn about A11yFirst
 
 ### Chrome Extension
