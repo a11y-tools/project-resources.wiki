@@ -10,7 +10,11 @@
    * Update messaging
    * Check validation code 
    * Better indication the checkbox is grayed out
+   * Add link to help after long description select box: 'Describing images for the blind'
 * Jon will wait for Nick to finish and we can look at next steps
+
+### A11yFirst Link plugin
+* Change 'Help' button to a link to help: 'The importance of accessible display text'
 
 ### A11yFirst Help
 * Image help: description examples
