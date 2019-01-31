@@ -35,6 +35,7 @@
    * Additional functionality to existing componenents
 * `override.js` in a11yheading plugin
   * Changes behavior when the cursor is on a heading
+* Nick will summarize the issues on an A11yFirst wiki page
 
 ### Chrome Extension
 * Ideas about complimentary landmark and skip-to link
