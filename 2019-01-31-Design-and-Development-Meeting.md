@@ -12,4 +12,7 @@
 ### A11yFirst Help
 * Image help: description examples
 
+### A11yFirst Drupal integration
+* Meeting on Tuesday
+
 ### Chrome Extension
