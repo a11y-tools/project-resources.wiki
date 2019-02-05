@@ -16,3 +16,4 @@
   * Normalize the alternative text for validation only
   * At commit use string.trim() for source and alternative text
   * Use built-in empty string function for testing source
+* Nick will update QA testing wiki page for new design
