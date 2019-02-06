@@ -11,4 +11,4 @@
 * Building test pages
 
 ## Review changes to a11yimage
-* (https://raw.githack.com/a11yfirst/plugins-dev/feature/a11yimage/custom/index.html)
+* https://raw.githack.com/a11yfirst/plugins-dev/feature/a11yimage/custom/index.html
