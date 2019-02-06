@@ -12,3 +12,5 @@
 
 ## Review changes to a11yimage
 * https://raw.githack.com/a11yfirst/plugins-dev/feature/a11yimage/custom/index.html
+* Added checkbox the image does not need
+* Added the link to the help text
