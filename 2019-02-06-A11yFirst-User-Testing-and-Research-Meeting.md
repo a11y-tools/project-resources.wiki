@@ -18,3 +18,5 @@
   * Add something about checkbox related to image not needing alt. text in help
   * Add example of a telephone conversation to help 
 
+## Human Subjects
+* https://uofi.app.box.com/notes/337874840602?s=6mjfv8hewvke1oud0tkoarvuu8pjoqfo
