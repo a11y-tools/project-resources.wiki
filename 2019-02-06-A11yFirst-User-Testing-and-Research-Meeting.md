@@ -5,7 +5,7 @@
 * Jon Gunderson
 
 ## Agenda
-* review lastest changes to a11yimage
+* Review latest changes to a11yimage
 * Human subjects
 * Usability testing protocol revisions
 * Building test pages
