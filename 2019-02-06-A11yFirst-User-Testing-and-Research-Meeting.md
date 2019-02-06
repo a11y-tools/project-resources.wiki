@@ -20,3 +20,8 @@
 
 ## Human Subjects
 * https://uofi.app.box.com/notes/337874840602?s=6mjfv8hewvke1oud0tkoarvuu8pjoqfo
+* Jon Check on form we need to fill out and the send to Dena
+* 14 people signed up
+
+## Changes in Usability Protocols
+* https://uofi.app.box.com/notes/290404070034?s=420201rpnm4sifieof01wuyreybioac8 
