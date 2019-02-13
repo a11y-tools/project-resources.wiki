@@ -10,6 +10,7 @@
 * Updated the image help to include section related to "Exception for alternative text section"
 
 ### Human Subjects
+* https://oprs.research.illinois.edu/sites/oprs.research.illinois.edu/files/upload/irb_decisiontree1.pdf
 
 ### Scheduling usability testing
 
