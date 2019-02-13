@@ -5,6 +5,7 @@
 * Jon Gunderson
 
 ## Agenda
+* Plugin updates
 * Human Subjects
 * Scheduling usability testing
 * Test pages
