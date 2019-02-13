@@ -4,8 +4,13 @@
 * Lucy Chang
 * Jon Gunderson
 
-## Agenda
-* Plugin updates
-* Human Subjects
-* Scheduling usability testing
-* Test pages
+## Notes
+### Plugin updates
+* https://raw.githack.com/a11yfirst/plugins-dev/a11yfirst/custom/index.html
+* Updated the image help to include 
+
+### Human Subjects
+
+### Scheduling usability testing
+
+### Test pages
