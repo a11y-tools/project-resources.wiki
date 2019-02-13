@@ -7,7 +7,7 @@
 ## Notes
 ### Plugin updates
 * https://raw.githack.com/a11yfirst/plugins-dev/a11yfirst/custom/index.html
-* Updated the image help to include 
+* Updated the image help to include section related to "Exception for alternative text section"
 
 ### Human Subjects
 
