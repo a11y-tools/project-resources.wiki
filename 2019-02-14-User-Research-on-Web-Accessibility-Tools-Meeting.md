@@ -11,5 +11,6 @@
 ## User Research Activity
 * Book: "Understanding Your Users", (Second Edition) Courage and Baxter, etal.
 * Jon will order two copies of this book for Nick and Mark
-* What are the goals
-    * 
+* Who are the consumers: Jon and Nick for designing new accessibility tools
+* What are the goals of the research activities
+    * To gain an understanding of accessibility 
