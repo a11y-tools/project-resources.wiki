@@ -8,6 +8,7 @@
 ## `a11yheading/plugin.js` changes (Nick)
 * Add conditional code to load the "override.js" script on versions older than 4.11 
 * Update "override.js" to use latest code 
+* Change the format_tags to use the same default logic as headings
 
 ## a11yfirst plugin configuration options
 * a11yheading: paragraph formats
