@@ -14,3 +14,6 @@
 * lang property: list of languages correspond to `lang/en*`
 * a11yimage: `editor.config.a11yimage_prefillDimensions` 
  
+## `a11yfirst-help.js` 
+* Consider moving `buttonStyleNormal` CSS on line 11 to CSS 
+* `buttonStyleExtraMarginTop` CSS on line 12 would just have the margin change or maybe could have a class 
