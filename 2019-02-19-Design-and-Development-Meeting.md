@@ -9,4 +9,8 @@
 * Add conditional code to load the "override.js" script on versions older than 4.11 
 * Update "override.js" to use latest code 
 
-## 
+## a11yfirst plugin configuration options
+* a11yheading: paragraph formats
+* lang property: list of languages correspond to `lang/en*`
+* a11yimage: `editor.config.a11yimage_prefillDimensions` 
+ 
