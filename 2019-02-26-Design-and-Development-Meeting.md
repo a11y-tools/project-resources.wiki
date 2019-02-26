@@ -16,4 +16,5 @@
 * Look at submission process to CKEditor for next week (Nick)
 
 ## Usability Testing Pages
-* 
+* Integrating `usability` into `custom` folder (Nick)
+
