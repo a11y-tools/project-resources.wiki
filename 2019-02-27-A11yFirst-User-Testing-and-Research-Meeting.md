@@ -23,5 +23,5 @@
 
 ## Updating protocol
 * Meet next Wednesday @ 2:00pm to protocol
-* Gift cards (Jon)
+* Gift cards (Jon) $10 cards
 
