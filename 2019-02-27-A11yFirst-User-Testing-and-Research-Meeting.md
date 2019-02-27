@@ -21,4 +21,7 @@
 * Lucy will coordinate with Yohta
 * Eileen will be helping on most of the testing
 
-## 
+## Updating protocol
+* Meet next Wednesday @ 2:00pm to protocol
+* Gift cards (Jon)
+
