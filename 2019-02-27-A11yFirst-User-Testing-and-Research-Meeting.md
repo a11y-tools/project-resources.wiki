@@ -17,4 +17,8 @@
    * (https://uofi.app.box.com/file/374025274018)
 
 ## Recruiting
-* 
+* 5 people signed up
+* Lucy will coordinate with Yohta
+* Eileen will be helping on most of the testing
+
+## 
