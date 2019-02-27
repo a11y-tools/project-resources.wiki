@@ -12,5 +12,9 @@
 * Nick has updated the styling
 * link: (https://a11yfirst.gitlab.io/custom/usability/)
 * Need to update test page titles and maybe images for each test (Nick will make changes)
+* Need to add some content to both test pages:
+   * (https://uofi.app.box.com/file/337869408259)
+   * (https://uofi.app.box.com/file/374025274018)
 
-## 
+## Recruiting
+* 
