@@ -18,6 +18,20 @@
 2. What are people's current methods, procedures and tools for a11y evaluation and remediation
 3. How do people document and share a11y evaluation information
 
+## Research Questions
+### Research Questions ###
+1. What types of a11y evaluation results need to be reported?
+     * What a11y requirements are required for your organization
+     * What priority do people give each a11y requirement
+     * Do people have additional a11y requirements above the organization requirements
+2. What procedures do people use for a11y evaluation?
+3. What tools do people use for a11y evaluation?
+4. Reporting Contexts
+    1. To whom do people need to report a11y evaluation results?
+    1. What is the types of reports are based on the context to be created and how should they be organized?
+5. What are the pain or frustration points for doing a11y evaluation?
+6. What are the organizational requirements for documenting accessibility?
+
 ## Status for Survey Results
 * Sent to AITS
 * 4 people have responded, 2 of which provided their email address
