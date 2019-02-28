@@ -14,12 +14,11 @@
 * If we agree on a focus (this one or another one), we should then select the top three goals from last meeting that support our focus, and then determine our research questions 
 
 ## Top Three Goals
-1. What are people's top priorities for a11y evaluation
-2. What are people's current methods, procedures and tools for a11y evaluation and remediation
+1. How do people prioritize accessibility evaluation
+2. How do we bridge the gap in people's current methods, procedures and tools for accessibility evaluation and remediation
 3. How do people document and share a11y evaluation information
 
 ## Research Questions
-### Research Questions ###
 1. What types of a11y evaluation results need to be reported?
      * What a11y requirements are required for your organization
      * What priority do people give each a11y requirement
