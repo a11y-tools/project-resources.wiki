@@ -34,3 +34,7 @@
 ## Status for Survey Results
 * Sent to AITS
 * 4 people have responded, 2 of which provided their email address
+
+## Next Steps
+* Collect more survey results; possible follow-up with tool-specific questions
+* Think about research questions: are there any gaps/missing questions that would support our three goals?
