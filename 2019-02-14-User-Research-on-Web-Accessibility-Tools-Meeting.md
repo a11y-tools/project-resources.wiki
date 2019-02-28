@@ -26,7 +26,7 @@ To gain an understanding of
 1. What types of a11y evaluation results need to be reported?
      * What a11y requirements are required for your organization
      * What priority do people give each a11y requirement
-     * Do people have additional a11y requirements about the organization requirements
+     * Do people have additional a11y requirements above the organization requirements
 2. What procedures do people use for a11y evaluation?
 3. What tools do people use for a11y evaluation?
 4. Reporting Contexts
