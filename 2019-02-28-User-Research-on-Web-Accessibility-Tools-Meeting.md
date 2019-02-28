@@ -27,7 +27,7 @@
 3. What tools do people use for a11y evaluation?
 4. Reporting Contexts
     1. To whom do people need to report a11y evaluation results?
-    1. What is the types of reports are based on the context to be created and how should they be organized?
+    1. What types of reports are needed, based on the various reporting contexts, and how should they be organized?
 5. What are the pain or frustration points for doing a11y evaluation?
 6. What are the organizational requirements for documenting accessibility?
 
