@@ -17,3 +17,7 @@
 1. What are people's top priorities for a11y evaluation
 2. What are people's current methods, procedures and tools for a11y evaluation and remediation
 3. How do people document and share a11y evaluation information
+
+## Status for Survey Results
+* Sent to AITS
+* 4 people have responded, 2 of which provided their email address
