@@ -7,7 +7,7 @@ Nick
 ## Agenda
 * Try to focus our goals and research questions based on what we achieved at the last meeting
 
-## Possible Focus
+## Focus
 * Determine which software tools for accessibility evaluation we could build and how we could improve our existing tools
 
 ## Suggestion from Mark on how to move forward:
