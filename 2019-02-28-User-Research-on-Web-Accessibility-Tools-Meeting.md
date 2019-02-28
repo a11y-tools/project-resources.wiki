@@ -28,7 +28,7 @@
 4. Reporting Contexts
     1. To whom do people need to report a11y evaluation results?
     1. What types of reports are needed, based on the various reporting contexts, and how should they be organized?
-5. What are the pain or frustration points for doing a11y evaluation?
+5. What are the pain points, frustration points or gaps in doing a11y evaluation?
 6. What are the organizational requirements for documenting accessibility?
 
 ## Status for Survey Results
