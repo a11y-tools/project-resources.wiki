@@ -1,8 +1,8 @@
 ## Present
-Mark
-Eileen
-Jon
-Nick
+* Mark McCarthy
+* Eileen Lopez
+* Jon Gunderson
+* Nick Hoyt
 
 ## Agenda
 * Try to focus our goals and research questions based on what we achieved at the last meeting
