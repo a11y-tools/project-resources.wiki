@@ -11,6 +11,6 @@ how do we test the subject's ability to:
    the image dialog, or indicate that alternative text is not needed by selecting
    the appropriate checkbox?
 
-2. When applicable, identify the existence of a long description in the document,
-   and to correctly indicate the location of the description by selecting the
-   appropriate option in the image dialog.
+2. Identify, for a complex image, the existence of a long description in the
+   document, and to correctly indicate the location of the description by selecting
+   the appropriate option in the image dialog.
