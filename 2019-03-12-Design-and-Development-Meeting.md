@@ -12,4 +12,8 @@
         * a11yheading and format
         * a11yimage and image or image2
         * a11ystylescombo and stylescombo
+   * What does a11yfirst plugins do when there are conflicting plugins
+   * When there is conflict what should we do:
+       * Alert box warning the user/admin
+       * Disable our plugins
 * Research CKEditor file browser
