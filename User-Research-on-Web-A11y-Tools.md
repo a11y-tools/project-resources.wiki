@@ -1,13 +1,10 @@
 ## Focus
 * Determine which software tools for accessibility evaluation we could build and how we could improve our existing tools
 
-## Suggestion from Mark on how to move forward:
-* If we agree on a focus (this one or another one), we should then select the top three goals from last meeting that support our focus, and then determine our research questions 
-
 ## Top Three Goals
-1. How do people prioritize accessibility evaluation
-2. How do we bridge the gap in people's current methods, procedures and tools for accessibility evaluation and remediation
-3. How do people document and share a11y evaluation information
+1. How do people prioritize accessibility the various a11y requirements
+2. How do we determine the gaps (i.e. with respect to efficiency and fidelity) present in the tools currently used in supporting people's methods and procedures for accessibility evaluation and remediation
+3. How do people document and share a11y evaluation and remediation information
 
 ## Research Questions
 1. What types of a11y evaluation results need to be reported?
