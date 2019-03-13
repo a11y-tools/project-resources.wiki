@@ -12,4 +12,6 @@
 * Jon will send out to Web masters list tonight or tomorrow morning
 
 ## Next Steps in User Research
-* 
+* Setup meeting for two weeks, check with Eileen
+* Send out survey
+
