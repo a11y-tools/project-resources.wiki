@@ -5,7 +5,7 @@
 ## Agenda
 * Presentations
     * GAAD event presentations, May 16th
-    * A11yFirst Web Masters Workshop, Aptil 17th
+    * A11yFirst Web Masters Workshop, April 17th
     * IT Pro Forum, June 6th and 7th
 * Miscellaneous
     * submit approved job description
