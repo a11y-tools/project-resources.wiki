@@ -9,6 +9,10 @@
     * Next Steps
 
 ## Image Dialog
+* Discussed changes to checkbox behavior and messaging feedback on OK.
+* Disabling the the alt text and long description widgets will remain.
+* On OK, if the checkbox is checked, will detect whether ALT had been entered, and if so warn user it will be deleted.
+* The warning if there is ALT will also include a statement that the long description will be set to none
 
 
 ## Usability Testing
