@@ -14,9 +14,12 @@
 * On OK, if the checkbox is checked, will detect whether ALT had been entered, and if so warn user it will be deleted.
 * The warning if there is ALT will also include a statement that the long description will be set to none
 
-
 ## Usability Testing
-* Inserting a image of users choice
+* Need to check on scheduling, probably none this week
+* Schedule 4 more subjects
+* Need to talk to Lucy and Eileen about her availability after the end of the semester
+* in the future maybe refine the current task of asking users to insert an image of their choice
+
 
 
 
