@@ -19,6 +19,10 @@
 * Schedule 4 more subjects
 * Need to talk to Lucy and Eileen about her availability after the end of the semester
 * in the future maybe refine the current task of asking users to insert an image of their choice
+* We should be asking the user to save the document and review the saved content
+
+## Next Steps
+* No impediment to submitting a11yheading, a11ystylescombo, a11ylink and a11yhelp
 
 
 
