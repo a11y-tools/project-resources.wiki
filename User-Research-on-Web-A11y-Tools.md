@@ -19,9 +19,9 @@
 1. What are the organizational requirements for documenting accessibility?
 
 ### Methodology and Tools
-1. What procedures do people use for a11y evaluation?
-     * POSSIBLE ACTIVITY: In-depth interview
 1. What tools do people use for a11y evaluation?
      * SURVEY
+1. What procedures do people use for a11y evaluation?
+     * POSSIBLE ACTIVITY: In-depth interview
 1. What are the pain points, frustration points or gaps in doing a11y evaluation?
      * POSSIBLE ACTIVITY: In-depth interview
