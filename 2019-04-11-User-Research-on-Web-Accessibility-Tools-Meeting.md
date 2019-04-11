@@ -9,4 +9,4 @@
 * LIS intern need for the project
 
 ## Techniques to Answer Research Questions
-* [Research Questions]9https://github.com/a11y-tools/project-resources/wiki/User-Research-on-Web-A11y-Tools)
+* [Research Questions](https://github.com/a11y-tools/project-resources/wiki/User-Research-on-Web-A11y-Tools)
