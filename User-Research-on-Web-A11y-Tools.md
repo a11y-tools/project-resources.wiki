@@ -18,6 +18,10 @@
     1. What types of reports are needed, based on the various reporting contexts, and how should they be organized?
 1. What are the organizational requirements for documenting accessibility?
 
+### Web Accessibility Standards and Accessible Design
+1. What do users understand about Web accessibility standards
+1. How do current tools support the understanding of accessibility standards
+
 ### Methodology and Tools
 1. What tools do people use for a11y evaluation?
      * SURVEY
