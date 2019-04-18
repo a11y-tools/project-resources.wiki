@@ -6,9 +6,9 @@
 * Links
 * Form Controls
 * ARIA Widgets
-* Keyboard
 * Color Contrast
 * Graphics (SVG, img & figure, figcaption elements)
+* Keyboard
 * Audio / Video
 * Tables & Grids
 * Lists
