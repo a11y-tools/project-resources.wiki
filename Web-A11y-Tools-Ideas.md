@@ -11,6 +11,7 @@
 * ARIA Widgets
 * Tables & Grids
 * Lists
+* Keyboard
 
 Envisioned as a combination of our Bookmarklets and AInspector WCAG:
 
