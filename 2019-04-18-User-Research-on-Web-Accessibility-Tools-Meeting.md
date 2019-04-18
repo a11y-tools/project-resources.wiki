@@ -9,4 +9,7 @@
 * Research questions
   * Identify some activities
 
+## Reporting in AInspector WCAG
+* Export tables of results to a file
+
 
