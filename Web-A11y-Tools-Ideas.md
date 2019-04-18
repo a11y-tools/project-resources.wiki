@@ -20,4 +20,4 @@ Envisioned as a combination of our Bookmarklets and AInspector WCAG:
 ## Enhancements for AInspector WCAG
 
 * A way to export evaluation results reports / data
-* Maybe this should be a feature of the above tools as well
+  * Maybe this should be a feature of the above tools as well
