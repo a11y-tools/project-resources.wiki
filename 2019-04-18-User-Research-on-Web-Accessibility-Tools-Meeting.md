@@ -11,5 +11,10 @@
 
 ## Reporting in AInspector WCAG
 * Export tables of results to a file
+* Document format
+  * HTML
+  * DOCX
+  * CSV
+
 
 
