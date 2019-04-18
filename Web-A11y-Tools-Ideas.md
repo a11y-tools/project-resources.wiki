@@ -8,3 +8,4 @@
 * Graphics (images)
 * Audio / Video
 * ARIA Widgets
+* Tables & Grids
