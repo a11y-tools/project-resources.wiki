@@ -1,6 +1,4 @@
-## Ideas for Web A11y Tools
-
-### Tools to help support the badging program
+## Tools to help support the badging program
 
 * Structure: Headings, Landmarks & Page Titles (plus iframes)
 * Links
@@ -19,6 +17,6 @@ Envisioned as a combination of our Bookmarklets and AInspector WCAG:
 * Provide rule-based evaluation
 * Listing of ARIA properties, acc. name & description, et al.
 
-### Enhancements for AInspector WCAG
+## Enhancements for AInspector WCAG
 
 * A way to export evaluation results data
