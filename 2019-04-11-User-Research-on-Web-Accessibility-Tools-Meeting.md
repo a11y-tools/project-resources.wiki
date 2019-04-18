@@ -4,7 +4,7 @@
 * Jon Gunderson
 
 ## Agenda
-* Review survey submission (Mark MCCarthy)
+* Review survey submission (Mark McCarthy)
 * Discuss research techniques for research questions
 * LIS intern need for the project
 
