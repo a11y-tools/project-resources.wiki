@@ -18,3 +18,7 @@ Envisioned as a combination of our Bookmarklets and AInspector WCAG:
 * Some type of visualization: highlight individual elements on page
 * Provide rule-based evaluation
 * Listing of ARIA properties, acc. name & description, et al.
+
+### Enhancements for AInspector WCAG
+
+* A way to export evaluation results data
