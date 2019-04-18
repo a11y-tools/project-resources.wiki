@@ -5,13 +5,13 @@
 * Structure: Headings, Landmarks & Page Titles (plus iframes)
 * Links
 * Form Controls
+* ARIA Widgets
+* Keyboard
 * Color Contrast
 * Graphics (SVG, img & figure, figcaption elements)
 * Audio / Video
-* ARIA Widgets
 * Tables & Grids
 * Lists
-* Keyboard
 
 Envisioned as a combination of our Bookmarklets and AInspector WCAG:
 
