@@ -3,7 +3,8 @@
 ### Tools to help support the badging program
 
 * Structure: Headings, Landmarks & Page Titles (plus iframes)
-* Standard HTML interaction elements: Links and Form Controls
+* Links
+* Form Controls
 * Color Contrast
 * Graphics (SVG, img & figure, figcaption elements)
 * Audio / Video
