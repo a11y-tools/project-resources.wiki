@@ -6,7 +6,7 @@
 * ARIA Widgets
 * Color Contrast
 * Graphics (SVG, img & figure, figcaption elements)
-* Keyboard (Mark ref. chrome-lens extension)
+* Keyboard (Mark ref. [ChromeLens](http://chromelens.xyz/) extension)
 * Audio / Video
 * Tables & Grids
 * Lists
