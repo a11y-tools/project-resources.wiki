@@ -9,7 +9,7 @@
 * Drupal 8 meeting with Wim and Lauri today @ 11:00am
 
 ## Jon Travel Schedule
-* Out of office on May 28th, 29th, 30th and May 1st
+* Out of office on May 29th, 30th, May 1st and May 2nd
 
 
 ## Web Masters A11yFirst presentation
