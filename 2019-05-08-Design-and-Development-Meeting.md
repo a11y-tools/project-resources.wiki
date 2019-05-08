@@ -10,12 +10,13 @@
   * Something that references the collection plugins 
   
 ### Documentation 
-  * Author: A11yFirst Project
-  * Names:
-      * A11yFirst Heading/Paragraph
-      * A11yFirst Character Style
-      * A11yFirst Image
-      * A11yFirst Link
-      * A11yFirst Help
-  * Source code link to distribution source code
+* Author: A11yFirst Project
+* Names:
+  * A11yFirst Heading/Paragraph
+  * A11yFirst Character Style
+  * A11yFirst Image
+  * A11yFirst Link
+  * A11yFirst Help
+* Source code link to distribution source code
+* Link to distribution issues tracker 
   
