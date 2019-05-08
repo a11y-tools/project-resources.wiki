@@ -20,4 +20,5 @@
   * A11yFirst Help
 * Source code link to distribution source code
 * Link to distribution issues tracker 
+* Add documentation to the `distribution/custom` read me to add installation information
   
