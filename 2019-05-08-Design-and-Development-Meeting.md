@@ -7,5 +7,5 @@
 * Submitting the plugins to CKEditor
   * What to call the plugins
   * Branding issues
-  * Something that references the plugins 
+  * Something that references the collection plugins 
   
