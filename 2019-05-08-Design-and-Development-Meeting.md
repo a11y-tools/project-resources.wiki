@@ -8,7 +8,7 @@
   * What to call the plugins
   * Branding issues
   * Something that references the collection plugins 
-* config.js with A11yFirst Toolbar
+* `config.js` with A11yFirst Toolbar
   
 ### Documentation 
 * Author: A11yFirst Project
