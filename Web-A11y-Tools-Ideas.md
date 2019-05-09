@@ -1,4 +1,8 @@
-## Tools to help support the badging program
+## Design Goals of the Tools
+
+The goal of these tools is to help people understand accessibility of the resources they are building or responsible for determining the accessibility features.  The contrast with other accessibility tools that are primarily designed to identify and fix accessibility bugs.   The tools will also help people understand the use of web standards.
+
+## Types of Tools
 
 * Structure: Headings, Landmarks & Page Titles (plus iframes)
 * Links
