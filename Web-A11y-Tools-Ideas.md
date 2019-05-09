@@ -8,7 +8,7 @@ The goal of these tools is to help people understand accessibility of the resour
    * Accessible Name (and how computed)
    * Accessible Description (and how computed)
    * Important properties
-* Combine the visualization features of Accessibility Bookmarklets with the evaluation feedback
+* Combine the visualization features of Accessibility Bookmarklets with the evaluation feedback of AInspector Sidebar
 
 ## Types of Tools
 
