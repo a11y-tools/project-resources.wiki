@@ -2,7 +2,7 @@
 
 The goal of these tools is to help people understand accessibility of the resources they are building or responsible for determining the accessibility features.  The contrast with other accessibility tools that are primarily designed to identify and fix accessibility bugs.   The tools will also help people understand the use of web standards.
 
-### Some of the New ideas for the tools
+### Some of the ideas for the tools
 * Provide information on:
    * Role
    * Accessible Name (and how computed)
