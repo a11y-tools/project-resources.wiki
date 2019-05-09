@@ -11,6 +11,7 @@ The goal of these tools is to help people understand accessibility of the resour
 * Combine the visualization features of Accessibility Bookmarklets with the evaluation feedback of AInspector Sidebar
 * Reporting and sharing accessibility evaluation information on a web page
 * Tools looking a subsets of accessibility requirements
+* Tools that can be used by people who are new to accessibility and experienced, and people with both a low level of technical knowledge and more advanced technical knowledge (NOTE: not necessarily the same tools for all these groups) 
 
 ## Types of Tools
 
