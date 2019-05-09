@@ -9,6 +9,7 @@ The goal of these tools is to help people understand accessibility of the resour
    * Accessible Description (and how computed)
    * Important HTML and ARIA properties
 * Combine the visualization features of Accessibility Bookmarklets with the evaluation feedback of AInspector Sidebar
+* Reporting and sharing accessibility information on a web page
 
 ## Types of Tools
 
