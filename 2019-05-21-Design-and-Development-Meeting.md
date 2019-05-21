@@ -35,6 +35,9 @@
       * Include people introducing themselves and what unit they work in, maybe ask them the accessibility tool they use the most.
    * Make sure we get the names and contact (email) from people participating
    
+## Problem with a11yfirst heading plugin
+* In the headings plugin the highest level heading that is enabled is dependent on the level of the next heading in the document.  For example when the insert cursor is between an H3 and H4 heading, the allowed headings are only H3 and H4, H2 would not be available (as it would seem to be if you are not looking ahead to the next heading).
+* Nick will look into modifying the plugin to fix this bug
    
 ## To dos
 * Add Nick Hoyt as author to AInspector WCAG addon website
