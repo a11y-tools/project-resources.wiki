@@ -27,7 +27,15 @@
   * Questions??
 
 * Tools birds-of-feather session is a opportunity to discuss the next generation of tools with a group of technical people on campus.  We need to develop a set of discussion questions and coordinate the asking of the questions.   Ask Lucy to scribe the session and maybe record the session.
-
+   * Identify a set of discussion questions
+   * Organize the response to each question to sample a sub group of all the participants (e.g. split group into two groups)
+   * Brief introductions to the session (10 minutes)
+      * History of tools development and the goals for the next generation tool
+      * What is the next 45 minutes about
+      * Include people introducing themselves and what unit they work in, maybe ask them the accessibility tool they use the most.
+   * Make sure we get the names and contact (email) from people participating
+   
+   
 ## To dos
 * Add Nick Hoyt as author to AInspector WCAG addon website
 
