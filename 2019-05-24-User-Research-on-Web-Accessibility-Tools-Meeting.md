@@ -18,7 +18,9 @@
         * How do you currently share it?
         * Why are you sharing the information?
     * How do you check for keyboard navigation?
+    * How do you understand the requirement for keyboard only interaction?
     * How important is it that you understand how people with disabilities experience this web page?
     * If it is important, how do your current tools help you understand this experience?
-    * 
+    * How confident are you in covering all the accessibility requirements
+    * What testing do you do beyond automated testing?
  
