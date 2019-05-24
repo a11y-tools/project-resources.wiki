@@ -16,6 +16,7 @@
     * How do people report or share accessibility information?
         * Who do you need to share accessibility information?
         * How do you currently share it?
+        * Why are you sharing the information?
     * How do you check for keyboard navigation?
     * How important is it that you understand how people with disabilities experience this web page?
     * If it is important, how do your current tools help you understand this experience?
