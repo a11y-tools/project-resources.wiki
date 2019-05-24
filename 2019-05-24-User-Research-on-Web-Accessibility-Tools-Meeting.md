@@ -11,6 +11,8 @@
 ## IT Pro Forum
 * [Session Description]([https://www.itproforum.illinois.edu/sessions#201906-14])
 * Possible Discussion Questions
-    1. What's missing?
-    2. How do people report or share accessibility information? 
+    1. What's missing?  
+        Think back to when you were using a tool and you were frustrated with understanding results, missing information, documenting results, sharing results 
+    1. How do people report or share accessibility information?
+    1.  
  
