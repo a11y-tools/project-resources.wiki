@@ -16,4 +16,6 @@
 * Build test pages:
   * QA page with all the gap situations to test validity of algorithms
   * A user testing page with heading gaps and issues and ask people to fix the heading levels and report on any issues they have.   Can include the asking them to verify using the checker.
+* Consider making  look ahead a configurable option (default would be true) by the user.
+
 
