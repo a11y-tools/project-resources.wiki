@@ -1,4 +1,4 @@
-## Agenda
+## Session Activities
 * Goal for Session (Jon, 4 minutes)
 * Introductions (Jon, 8 minutes)
   * Name
@@ -8,7 +8,7 @@
 * Discussion Questions 
 
 
-## Possible Questions
+## Possible Discussion Questions
 
 | Question        | Nick           | Mark   |   Jon |
 | ------------- |:-------------:| -----:| -----:|
