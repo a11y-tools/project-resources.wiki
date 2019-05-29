@@ -5,6 +5,8 @@
   * Where are they from
   * What they do
   * What tools do you use the most
+* Discussion Questions 
+
 
 ## Possible Questions
 
