@@ -7,7 +7,7 @@ Open source tools to help designers, developers, quality assurance and accessibi
 * [User Research Meetings](wiki/User-Research-Meetings)
 
 ## Activities
-* []()
+* [2019 June IT Pro Forum Session: Exploring the Next Generation Web Accessibility Evaluation and Inspection Tools](https://github.com/a11y-tools/project-resources/wiki/2019-June-IT-Pro-Forum-Session:-Exploring-the-Next-Generation-Web-Accessibility-Evaluation-and-Inspection-Tools)
 
 ## Collaborators
 
