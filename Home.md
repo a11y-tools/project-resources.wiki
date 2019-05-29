@@ -6,6 +6,9 @@ Open source tools to help designers, developers, quality assurance and accessibi
 * [Design and Development Coordination Meetings](wiki/Design-and-Development-Coordination-Meetings)
 * [User Research Meetings](wiki/User-Research-Meetings)
 
+## Activities
+* []()
+
 ## Collaborators
 
 ### University of Illinois
