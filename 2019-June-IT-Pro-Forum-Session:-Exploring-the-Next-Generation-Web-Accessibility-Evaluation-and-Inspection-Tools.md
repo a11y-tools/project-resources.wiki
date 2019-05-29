@@ -10,8 +10,7 @@
 
 | Question        | Nick           | Mark   |   Jon |
 | ------------- |:-------------:| -----:| -----:|
-| What's missing? | X | | 
-| Think back to when you were using a tool and you were frustrated with understanding results, missing information, documenting results, sharing results | | | 
+| What's missing? <br/>  Think back to when you were using a tool and you were frustrated with understanding results, missing information, documenting results, sharing results | X | | 
 | How do people report or share accessibility information? | | | 
 | Who do you need to share accessibility information? | | | 
 | How do you currently share it? | | | 
