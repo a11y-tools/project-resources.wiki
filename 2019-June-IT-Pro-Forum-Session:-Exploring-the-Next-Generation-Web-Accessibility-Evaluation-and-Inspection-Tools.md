@@ -12,10 +12,8 @@
 | ------------- |:-------------:| -----:| -----:|
 | What's missing? <br/>  Think back to when you were using a tool and you were frustrated with understanding results, missing information, documenting results, sharing results | X | | 
 | How do people report or share accessibility information? <ul><li>Who do you need to share accessibility information?</li><li>How do you currently share it?</li><li>Why are you sharing the information?</li></ul> | | | 
-| How do you check for keyboard navigation? | | | 
-| How do you understand the requirement for keyboard only interaction? | | | 
-| How important is it that you understand how people with disabilities experience this web page? | | | 
-| If it is important, how do your current tools help you understand this experience? | | | 
+| How do you check for keyboard navigation? <br/> How do you understand the requirement for keyboard only interaction? | | | 
+| How important is it that you understand how people with disabilities experience this web page? <br/> If it is important, how do your current tools help you understand this experience? | | | 
 | How confident are you in covering all the accessibility requirements? | X | | 
 | What testing do you do beyond automated testing? | X | | 
 | In what situations do you test with a screen reader? | | | 
