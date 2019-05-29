@@ -1,8 +1,10 @@
 ## Agenda
-* Goal for Session (Jon, 5 minutes)
-* Introductions (Jon, 5 minutes)
+* Goal for Session (Jon, 4 minutes)
+* Introductions (Jon, 8 minutes)
+  * Name
   * Where are they from
-  * What tools do they use
+  * What they do
+  * What tools do you use the most
 
 ## Possible Questions
 * What's missing?
