@@ -10,7 +10,7 @@
 
 | Question        | Nick           | Mark   |   Jon |
 | ------------- |:-------------:| -----:| -----:|
-| What's missing? | | | 
+| What's missing? | X | | 
 | Think back to when you were using a tool and you were frustrated with understanding results, missing information, documenting results, sharing results | | | 
 | How do people report or share accessibility information? | | | 
 | Who do you need to share accessibility information? | | | 
@@ -20,7 +20,7 @@
 | How do you understand the requirement for keyboard only interaction? | | | 
 | How important is it that you understand how people with disabilities experience this web page? | | | 
 | If it is important, how do your current tools help you understand this experience? | | | 
-| How confident are you in covering all the accessibility requirements? | | | 
-| What testing do you do beyond automated testing? | | | 
+| How confident are you in covering all the accessibility requirements? | X | | 
+| What testing do you do beyond automated testing? | X | | 
 | In what situations do you test with a screen reader? | | | 
 | How important is it to look at accessibility trends, see progress when everything can't be done at once? | | | 
