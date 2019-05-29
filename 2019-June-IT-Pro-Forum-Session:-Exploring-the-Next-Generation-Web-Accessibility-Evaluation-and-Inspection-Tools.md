@@ -11,7 +11,7 @@
 | Question        | Nick           | Mark   |   Jon |
 | ------------- |:-------------:| -----:| -----:|
 | What's missing? <br/>  Think back to when you were using a tool and you were frustrated with understanding results, missing information, documenting results, sharing results | X | | 
-| How do people report or share accessibility information? * Who do you need to share accessibility information? * How do you currently share it? * Why are you sharing the information? | | | 
+| How do people report or share accessibility information? <ul><li>Who do you need to share accessibility information?</li><li>How do you currently share it?</li><li>Why are you sharing the information?</li></ul> | | | 
 | How do you check for keyboard navigation? | | | 
 | How do you understand the requirement for keyboard only interaction? | | | 
 | How important is it that you understand how people with disabilities experience this web page? | | | 
