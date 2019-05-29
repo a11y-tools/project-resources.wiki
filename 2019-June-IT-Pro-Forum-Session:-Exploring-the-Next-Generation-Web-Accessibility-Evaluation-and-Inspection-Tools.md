@@ -1,6 +1,6 @@
 ## Agenda
-* Goal for Session (5 minutes)
-* Introductions (10 minutes)
+* Goal for Session (Jon, 5 minutes)
+* Introductions (Jon, 5 minutes)
 
 ## Possible Questions
 * What's missing?
