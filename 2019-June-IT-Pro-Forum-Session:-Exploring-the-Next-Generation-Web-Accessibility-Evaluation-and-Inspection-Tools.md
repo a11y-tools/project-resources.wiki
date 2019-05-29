@@ -1,6 +1,8 @@
 ## Agenda
 * Goal for Session (Jon, 5 minutes)
 * Introductions (Jon, 5 minutes)
+  * Where are they from
+  * What tools do they use
 
 ## Possible Questions
 * What's missing?
