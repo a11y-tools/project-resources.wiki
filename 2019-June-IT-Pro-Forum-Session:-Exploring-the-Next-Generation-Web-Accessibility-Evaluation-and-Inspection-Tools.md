@@ -13,7 +13,7 @@
 
 ## To Dos
 * Mark will make a form for followup comments
-* Jon will make slides
+* Jon will make slides form the table
 
 
 
