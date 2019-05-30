@@ -9,6 +9,7 @@
 
 
 ## Possible Discussion Questions
+1. What is missing
 
 | Question        | Nick           | Mark   |   Jon |
 | ------------- |:-------------:| -----:| -----:|
