@@ -11,6 +11,11 @@
   1. How confident are you in covering all the accessibility requirements? (Jon)
   1. What testing do you do beyond automated testing? (Nick)
 
+## To Dos
+* Mark will make a form for followup comments
+* Jon will make slides
+
+
 
 ## Possible Discussion Questions
 | Priority | Question      | Nick           | Mark   |   Jon |
