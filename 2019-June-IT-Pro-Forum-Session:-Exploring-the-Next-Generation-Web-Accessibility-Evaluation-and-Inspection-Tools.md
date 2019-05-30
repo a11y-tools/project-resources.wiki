@@ -5,7 +5,11 @@
   * Where are they from
   * What they do
   * What tools do you use the most
-* Discussion Questions 
+* Discussion Questions (8 minutes each)
+  1. What's missing? (Nick)
+  1. How do people report or share accessibility information? (Mark)
+  1. How confident are you in covering all the accessibility requirements? (Jon)
+  1. What testing do you do beyond automated testing? (Nick)
 
 
 ## Possible Discussion Questions
