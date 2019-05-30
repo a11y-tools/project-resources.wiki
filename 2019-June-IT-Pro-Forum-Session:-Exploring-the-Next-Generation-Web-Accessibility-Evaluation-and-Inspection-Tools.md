@@ -11,12 +11,12 @@
 ## Possible Discussion Questions
 1. What is missing
 
-| Question        | Nick           | Mark   |   Jon |
-| ------------- |:-------------:| -----:| -----:|
-| What's missing? <br/>  Think back to when you were using a tool and you were frustrated with understanding results, missing information, documenting results, sharing results | X | X | X |
-| How do people report or share accessibility information? <ul><li>Who do you need to share accessibility information?</li><li>How do you currently share it?</li><li>Why are you sharing the information?</li></ul> | | X | X |
-| How do you check for keyboard navigation? <br/> How do you understand the requirement for keyboard only interaction? | | | |
-| How important is it that you understand how people with disabilities experience this web page? <br/> If it is important, how do your current tools help you understand this experience? | |  |  X |
-| How confident are you in covering all the accessibility requirements? <ul><li>Knowledge of accessibility requirements</li><li>Information provided by automated tools</li></ul>| X | X | | 
-| What testing do you do beyond automated testing? <ul><li>Which accessibility requirements</li><li>In what situations do you test with a screen reader or other AT?</li></ul> | X | | |
-| How important is it to look at accessibility trends, see progress when everything can't be done at once? | | | |
+| Priority | Question        | Nick           | Mark   |   Jon |
+| -------- | -------------   |:--------------:| ----- :| -----:|
+| 1. | What's missing? <br/>  Think back to when you were using a tool and you were frustrated with understanding results, missing information, documenting results, sharing results | X | X | X |
+| 2, 3 | How do people report or share accessibility information? <ul><li>Who do you need to share accessibility information?</li><li>How do you currently share it?</li><li>Why are you sharing the information?</li></ul> | | X | X |
+| | How do you check for keyboard navigation? <br/> How do you understand the requirement for keyboard only interaction? | | | |
+| | How important is it that you understand how people with disabilities experience this web page? <br/> If it is important, how do your current tools help you understand this experience? | |  |  X |
+| 2, 3 | How confident are you in covering all the accessibility requirements? <ul><li>Knowledge of accessibility requirements</li><li>Information provided by automated tools</li></ul>| X | X | | 
+| 4. | What testing do you do beyond automated testing? <ul><li>Which accessibility requirements</li><li>In what situations do you test with a screen reader or other AT?</li></ul> | X | | |
+| | How important is it to look at accessibility trends, see progress when everything can't be done at once? | | | |
