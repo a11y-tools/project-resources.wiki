@@ -15,7 +15,7 @@
 ## Possible Discussion Questions
 | Priority | Question      | Nick           | Mark   |   Jon |
 | ---------- | --------------- |:--------------:|:-----:|:-----:|
-| 1. | What's missing? <br/>  Think back to when you were using a tool and you were frustrated with understanding results, missing information, documenting results, sharing results | X | X | X |
+| 1. | What's missing? <br/>  Think back to when you were using a tool and you were frustrated with understanding results, missing information, or documenting and sharing results... | X | X | X |
 | 2. | How do people report or share accessibility information? <ul><li>Who do you need to share accessibility information?</li><li>How do you currently share it?</li><li>Why are you sharing the information?</li></ul> |  | X | X |
 | | How do you check for keyboard navigation? <br/> How do you understand the requirement for keyboard only interaction? | | | |
 | | How important is it that you understand how people with disabilities experience this web page? <br/> If it is important, how do your current tools help you understand this experience? |  |  |  X |
