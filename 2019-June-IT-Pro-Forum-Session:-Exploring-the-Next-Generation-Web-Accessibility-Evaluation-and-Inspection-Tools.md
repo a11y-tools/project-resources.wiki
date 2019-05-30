@@ -20,5 +20,6 @@
 | | How do you check for keyboard navigation? <br/> How do you understand the requirement for keyboard only interaction? | | | |
 | | How important is it that you understand how people with disabilities experience this web page? <br/> If it is important, how do your current tools help you understand this experience? |  |  |  X |
 | 3. | How confident are you in covering all the accessibility requirements? <ul><li>Knowledge of accessibility requirements</li><li>Information provided by automated tools</li></ul>| X | X |  | 
-| 4. | What testing do you do beyond automated testing? <ul><li>Which accessibility requirements</li><li>In what situations do you test with a screen reader or other AT?</li></ul> | X |   |   |
+| 4. | What testing do you do beyond automated testing? <ul><li>Which accessibility requirements</li></ul> | X |   |   |
+| | In what situations do you test with a screen reader or other AT? | | | |
 | | How important is it to look at accessibility evaluation results as they compare within a given time frame, in order to see whether progress is being made? | | | |
