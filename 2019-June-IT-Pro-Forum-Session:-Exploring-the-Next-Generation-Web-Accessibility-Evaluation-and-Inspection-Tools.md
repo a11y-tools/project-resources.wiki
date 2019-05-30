@@ -2,7 +2,7 @@
 * Goal for Session (Jon, 4 minutes)
   * That we have previously developed evaluation tools AInspector Sidebar, FAE and Accessibility Bookmarklets
   * We are starting to work on the next generation of open source tools and are looking for user requirements
-  * This session is one way we are collecting information on users wants and needs for accessibility tools
+  * This session is one way we are collecting information on users' wants and needs for accessibility tools
   * There are no right or wrong answers, we mainly want to know what you need to support your accessibility efforts
   * We are passing around a signup sheet, please add your name and indicate if you are interested in other events related to the tool development
 * Introductions (Jon, 8 minutes)
