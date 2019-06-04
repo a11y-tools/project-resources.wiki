@@ -14,5 +14,5 @@
 * Jon make slides for the next generation tools BOF session
 
 ## Annual Review
-* Setup a meeting for June 12th
+* Setup a telephone meeting for June 12th at 10:00am
  
