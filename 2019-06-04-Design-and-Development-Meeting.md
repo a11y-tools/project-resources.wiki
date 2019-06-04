@@ -8,3 +8,11 @@
 * Annual review 
 * A11yFirst Heading Plugin QA and usability testing
 * A11yFirst Plugin descriptions
+
+## Review preparation for IT Pro Forum
+* Jon update A11yFirst slides
+* Jon make slides for the next generation tools BOF session
+
+## Annual Review
+* Setup a meeting for June 12th
+ 
