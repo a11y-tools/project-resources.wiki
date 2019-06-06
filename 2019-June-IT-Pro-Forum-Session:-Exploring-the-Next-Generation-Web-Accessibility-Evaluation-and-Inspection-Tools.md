@@ -47,6 +47,10 @@
 
 ### Lucy
 * Translating information for specific clients, coders vs. managers
-n
 
 ### Jon
+* Manual testing, understanding 
+* Limit testing to content area
+   * Selecting content to be analyzed
+* Code snippets
+
