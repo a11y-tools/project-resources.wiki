@@ -34,3 +34,19 @@
 | 4. | What types of testing do you do beyond automated testing? <ul><li>Which accessibility requirements</li></ul> | X |   |   |
 | | In what situations do you test with a screen reader or other AT? | | | |
 | | How important is it to look at accessibility evaluation results as they compare within a given time frame, in order to see whether progress is being made? | | | |
+
+## Observations
+### Mark
+* Exporting is important
+* Educating people on WCAG requirements, condensed information on fixing
+
+### Nick
+* Design challenge of visualization versus evaluation
+* What are the different languages
+  * Summary versus element reports in AInspector
+
+### Lucy
+* Translating information for specific clients, coders vs. managers
+n
+
+### Jon
