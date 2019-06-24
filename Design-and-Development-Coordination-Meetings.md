@@ -1,7 +1,7 @@
 ## 2019
 
 ### June
-* [Tue 24 June 2019 Design and Development Coordination Meeting](2019-06-24-Design-and-Development-Meeting)
+* [Tue 25 June 2019 Design and Development Coordination Meeting](2019-06-25-Design-and-Development-Meeting)
 * [Tue 4 June 2019 Design and Development Coordination Meeting](2019-06-04-Design-and-Development-Meeting)
 
 ### May
