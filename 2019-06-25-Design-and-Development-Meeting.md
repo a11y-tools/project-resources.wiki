@@ -16,6 +16,10 @@
 * A11yHeading
   * Verify through QA testing the new algorithm is what we want
   * Question: Do we need additional usability testing?
+  * Validation Testing
+    * Give people a situation
+    * Nick: Mark McCarthy, Rober Slater, Dena Strong
+    * Jon: Christy, Lori, Lucy
 * A11yImage: Usability Testing
   * Three sessions that we need to review
   * Schedule a meeting with Lucy and Yohta
