@@ -32,7 +32,17 @@
     * a11ylink
     * a11yimage
     * nothing started for a11yfirsthelp
+* Submitting plugins to CKEditor in mid August at the earliest
 
+## Next steps for the browser extension design and development
+* Looking at current tools
+  * Andi (
+  * WAVE (Browser)
+  * aXe (DOM Inspector)
+  * Paciello Group ARC Toolkit (DOM Inspector)
+  * Firefox has accessibility API inspector
+  * Chrome Accessibility API inspector
+* Get one or two interns
 
 
 
