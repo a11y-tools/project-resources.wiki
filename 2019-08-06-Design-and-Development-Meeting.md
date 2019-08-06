@@ -6,4 +6,4 @@
 * A11yFirst session at Illinois Web 
 
 ## Notes
-* [GitHub - nhoyt/copy-link](https://github.com/nhoyt/copy-link)
+* [copy-link extension](https://github.com/nhoyt/copy-link)
