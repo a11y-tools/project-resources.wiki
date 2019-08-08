@@ -11,3 +11,4 @@
 * [Alternative Text Computation](https://github.com/WhatSock/w3c-alternative-text-computation)
 
 ## A11yFirst Project
+* Code is ready for submission
