@@ -1,6 +1,6 @@
 ## 2019
 ### August
-* [Tue 8 August 2019 Design and Development Coordination Meeting](2019-08-08-Design-and-Development-Meeting)
+* [Thu 8 August 2019 Design and Development Coordination Meeting](2019-08-08-Design-and-Development-Meeting)
 * [Tue 6 August 2019 Design and Development Coordination Meeting](2019-08-06-Design-and-Development-Meeting)
 
 ### July
