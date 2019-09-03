@@ -8,7 +8,7 @@
 
 ## Review A11yFirst plugin descriptions
 * [Heading / Paragraph](https://github.com/a11yfirst/plugins-dev/tree/documentation/a11yheading/plugins/a11yheading)
-* Character Style
+* [Character Style](https://github.com/a11yfirst/plugins-dev/tree/documentation/a11ystylescombo/plugins/a11ystylescombo)
 * A11y Link
 * A11y Image
 * A11yFirst Help
