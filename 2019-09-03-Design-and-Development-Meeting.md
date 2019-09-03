@@ -11,4 +11,4 @@
 * [Character Style](https://github.com/a11yfirst/plugins-dev/tree/documentation/a11ystylescombo/plugins/a11ystylescombo)
 * [A11y Link](https://github.com/a11yfirst/plugins-dev/tree/documentation/a11ylink/plugins/a11ylink)
 * [A11y Image](https://github.com/a11yfirst/plugins-dev/tree/documentation/a11yimage/plugins/a11yimage)
-* A11yFirst Help
+* [A11yFirst Help](https://github.com/a11yfirst/plugins-dev/tree/documentation/a11yfirsthelp/plugins/a11yfirsthelp)
