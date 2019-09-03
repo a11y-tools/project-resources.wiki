@@ -1,0 +1,14 @@
+## Agenda
+* Nick Hoyt
+* Jon Gunderson
+
+## Agenda
+* Review A11yFirst plugin descriptions
+* Updates on add-on development
+
+## Review A11yFirst plugin descriptions
+* [Heading / Paragraph](https://github.com/a11yfirst/plugins-dev/tree/documentation/a11yheading/plugins/a11yheading)
+* Character Style
+* A11y Link
+* A11y Image
+* A11yFirst Help
