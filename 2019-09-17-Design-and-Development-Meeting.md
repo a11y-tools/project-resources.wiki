@@ -11,7 +11,12 @@
 * Using CKEditor BUilder
 
 ### A11yFirst and Drupal 8
-* Alka Mishra a graduate student in Management Information Science
+* Alka Mishra
+    * Graduate student in Management Information Science
+    * Undergraduate degree in CS
+    * Work on A11yFirst Drupal module development
+    * Help with integration of A11yFirst Drupal Module on campus
 * Using [CPanel](https://web.illinois.edu) to create a [A11yFirst documentation website](http://a11yfirsteditor.web.illinois.edu/) using Drupal 8 (e.g. a11yfirsteditor.illinois.edu)
-* Using [CPanel](https://web.illinois.edu) to create a [A11yFirst development and testing website](http://a11yfirst-dev.web.illinois.edu/) for A11yFirst Module for Drupal 8 
+* Using [CPanel](https://web.illinois.edu) to create a [A11yFirst development and testing website](http://a11yfirstdev.web.illinois.edu/) for A11yFirst Module for Drupal 8 
 * Michael Cervone of the College of AHS will help administer the website (e.g. updating Drupal, domain changes,..)
+* Meeting with Dick Detzner next 
