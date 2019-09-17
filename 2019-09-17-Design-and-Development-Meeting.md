@@ -12,6 +12,6 @@
 
 ### A11yFirst and Drupal 8
 * Alka Mishra a graduate student in Management Information Science
-* Using CPanel to create a documentation website using Drupal 8
-* Using CPanel to create a development and testing website for A11yFirst Module for Drupal 8
+* Using [CPanel](https://web.illinois.edu) to create a [A11yFirst documentation website](http://a11yfirsteditor.web.illinois.edu/) using Drupal 8 (e.g. a11yfirsteditor.illinois.edu)
+* Using [CPanel](https://web.illinois.edu) to create a [A11yFirst development and testing website](http://a11yfirst-dev.web.illinois.edu/) for A11yFirst Module for Drupal 8 
 * Michael Cervone of the College of AHS will help administer the website (e.g. updating Drupal, domain changes,..)
