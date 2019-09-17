@@ -2,7 +2,10 @@
 * Nick Hoyt
 * Jon Gunderson
 
-## Notes
+## Agenda
+
+### A11yFirst Updates
+* What the user experience when loading/configuring plugins
 
 ### A11yFirst documentation
 * Features
@@ -20,3 +23,9 @@
 * Using [CPanel](https://web.illinois.edu) to create a [A11yFirst development and testing website](http://a11yfirstdev.web.illinois.edu/) for A11yFirst Module for Drupal 8 
 * Michael Cervone of the College of AHS will help administer the website (e.g. updating Drupal, domain changes,..)
 * Meeting with Dick Detzner next 
+
+## Notes
+
+### A11yFirst Strategy
+* File browser integration in Enhanced Image (most popular CKEditor plugin) and link plugins
+* 
