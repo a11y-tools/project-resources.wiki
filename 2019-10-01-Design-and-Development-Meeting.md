@@ -19,8 +19,10 @@
 * Links
   * Display editing/text accessibility
 * Would you like feedback on interaction issues we discover?
+* Can we get some help with a11yimage plugin for CKEditor 4 and Drupal 8?
 
 ## A11yImage 
-* 
+* Will ask Wim and Marek if they could provide some guidance on next steps
+
 
 
