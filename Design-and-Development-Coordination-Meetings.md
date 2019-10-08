@@ -1,6 +1,7 @@
 ## 2019
 
 ### October
+* [Tue 8 October 2019 Design and Development Coordination Meeting](2019-10-08-Design-and-Development-Meeting)
 * [Tue 1 October 2019 Design and Development Coordination Meeting](2019-10-01-Design-and-Development-Meeting)
 
 
