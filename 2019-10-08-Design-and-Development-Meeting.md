@@ -3,9 +3,17 @@
 * Jon Gunderson
 
 ## Agenda
-* Followup on CKEditor meeting
+* Followup on CKEditor 5 meeting
 * Next steps with A11yFirst 
 * Next steps with browser tools
 
-## Follow on CKEditor meeting
-* 
+## Next steps with CKEditor 4 and A11yFirst
+* Wim and Lauri about image and link plugins
+* Logo on Drupal website
+  * Remove "University of Illinois"
+  * Move "Supporting Accessible Authoring" to bottom
+  * Move "A11yFirst <for CKEditor>" slightly upward and make text slightly smaller
+  * Background options:
+    * Remove gradient and use darkest shade for the entire background
+    * Need a version for a lighter page background (inversion of initial design) background is dark and text is white.
+
