@@ -18,3 +18,5 @@
     * Remove gradient and use darkest shade for the entire background
     * Need a version for a lighter page background (inversion of initial design) background is dark and text is white.
 * Meet with Jemma and Darien on Thursday at 9:00am
+
+
