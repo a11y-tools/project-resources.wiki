@@ -12,3 +12,8 @@
   * Using Indentity API of Drupal 8, you can add tags, versions, folders...
      * Similar for other popular image management things
      * The down side is the dialog 
+
+## Current Ways to Add Images
+* Slide Field (Part of editing page)
+* File browser (CKeditor): Used to upload any images and other types of files to the server (using Entity API)
+  * Browse to the file or image and select the file and it is inserted as an entity
