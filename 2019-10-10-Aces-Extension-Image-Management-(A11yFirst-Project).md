@@ -22,7 +22,7 @@
 
 ## Resources identified by Darien used for File Browser Installation and Configuration
 
-*File Browser requires the imagesLoaded library. [Download the newest release of imagesLoaded][https://github.com/desandro/imagesloaded releases and place it in /libraries]
+*File Browser requires the imagesLoaded library. [Download the newest release of imagesLoaded](https://github.com/desandro/imagesloaded releases and place it in /libraries)
 * File Browser requires the Masonry library. [Download the newest release of Masonry library](https://github.com/desandro/masonry/releases and place it in /libraries)
 * [media_bulk_upload](https://ftp.drupal.org/files/projects/media_bulk_upload-8.x-1.0-alpha24.tar.gz)
 * [file_browser](https://ftp.drupal.org/files/projects/file_browser-8.x-1.1.tar.gz)
