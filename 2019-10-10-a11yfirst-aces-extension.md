@@ -17,3 +17,5 @@
 * Slide Field (Part of editing page)
 * File browser (CKeditor): Used to upload any images and other types of files to the server (using Entity API)
   * Browse to the file or image and select the file and it is inserted as an entity
+  * There are some Drupal 8 modules and Javascript libraries to configure using CKEditor file browser
+
