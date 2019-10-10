@@ -45,8 +45,8 @@ drush -y pm-enable media_bulk_upload file_browser entity_embed entity_browser em
 ```
 
 ### Other Actions
-Add File Browser to text filter(s)
-Remove Image button from text filter(s) (?)
+* Add File Browser to text filter(s)
+* Remove Image button from text filter(s) (?)
 
 
 ## Next Steps
