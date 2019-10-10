@@ -1,7 +1,7 @@
 ## 2019
 
 ### October
-* [Tue 10 October 2019 Meeting with ACES Extension on A11yFirst](2019-10-10-a11yfirst-aces-extension)
+* [Tue 10 October 2019 ACES Extension Image Management for A11yFirst Project](https://github.com/a11y-tools/project-resources/wiki/2019-10-10-Aces-Extension-Image-Management-(A11yFirst-Project))
 * [Tue 8 October 2019 Design and Development Coordination Meeting](2019-10-08-Design-and-Development-Meeting)
 * [Tue 1 October 2019 Design and Development Coordination Meeting](2019-10-01-Design-and-Development-Meeting)
 
