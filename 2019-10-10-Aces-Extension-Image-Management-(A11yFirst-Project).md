@@ -1,8 +1,8 @@
 ## Present
 * Darien Large
 * Jemma Ku
-* Alka
-* Jon
+* Alka Mishra
+* Jon Gunderson
 
 ## Notes
 * No known issues with current A11yFirst plugins, problems reported from users are non-A11yFirst issues, some users want more training on accessibility features of editor
