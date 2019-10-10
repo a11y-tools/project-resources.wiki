@@ -50,4 +50,4 @@ Remove Image button from text filter(s) (?)
 
 
 ## Next Steps
-
+* Alka will try to setup the "file browser" configuration on our development server
