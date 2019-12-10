@@ -1,5 +1,8 @@
 ## 2019
 
+### December
+* [Tue 10 December 2019 Design and Development Coordination Meeting](2019-12-10-Design-and-Development-Meeting)
+
 ### November
 * [Tue 12 November 2019 Design and Development Coordination Meeting](2019-11-12-Design-and-Development-Meeting)
 * [Tue 5 November 2019 Design and Development Coordination Meeting](2019-11-05-Design-and-Development-Meeting)
