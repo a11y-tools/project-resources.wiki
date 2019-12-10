@@ -14,3 +14,5 @@
 
 ## FAE
 * Updating to Python 3.6.x and Django 2.2.x
+
+## Addons
