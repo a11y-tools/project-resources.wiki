@@ -3,3 +3,6 @@
 * Jon Gunderson
 
 ## Agenda
+* Plugs-in development
+
+
