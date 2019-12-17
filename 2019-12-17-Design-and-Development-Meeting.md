@@ -3,6 +3,6 @@
 * Jon Gunderson
 
 ## Agenda
-* Plugs-in development
+* Plugs-in development, Chrome versus Firefox
 
 
