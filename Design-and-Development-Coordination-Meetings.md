@@ -1,7 +1,7 @@
 ## 2020
 
 ### January
-* [Tue 6 January 2020 Design and Development Coordination Meeting](2020-01-06-Design-and-Development-Meeting)
+* [Tue 7 January 2020 Design and Development Coordination Meeting](2020-01-07-Design-and-Development-Meeting)
 
 ## 2019
 
