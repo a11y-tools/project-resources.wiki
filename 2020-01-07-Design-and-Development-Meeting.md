@@ -12,9 +12,16 @@
 
 * Update on FAE update 
    * Update to Django 2.2 and Python 3.6
-   * Exporting reports to CVS, Word and PDF
+       * Look at user stats for deleting user
+           * Number of reports
+           * Date of last report
+   * Exporting reports to CSV, Word and PDF
+        * User research
 * A11yFirst Project status
-   * Working on Django integration issues for Image
+   * Working on Drupal integration issues for Image
+   * Documentation and demo site update
+   * Possible other options:
+        * Porting to TinyMCE
 * Browser extension development
 * Strategic development planning meeting
 
