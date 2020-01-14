@@ -15,5 +15,7 @@
   * Need to use Safe boot (on or minimal) in windows as Administrator
   * Two main things and possibility three things
 * Browser extension development
-  * 
+  * Setup OCmal on Linux
+  * Working on porting structure addon to Chrome using Brave browser
 * Strategic software design and development planning meeting
+  * Meet the first week of February 
