@@ -2,7 +2,7 @@
 * Nicholas Hoyt
 * Jon Gunderson
 
-## Agenda
+## Agenda/Note
 * Accessible IT Group meeting moved to Januaury 24th
 * FAE updates this week on Friday
    * Moving to a new server and transferring database
