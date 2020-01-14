@@ -1,6 +1,6 @@
 [Home](https://github.com/a11y-tools/project-resources/wiki/)
 
-[Design and Development Meetings](https://github.com/a11y-tools/project-resources/wiki/Design-and-Development-Coordination-Meetings)
+[Design and Development Coordination Meetings](https://github.com/a11y-tools/project-resources/wiki/Design-and-Development-Coordination-Meetings)
 
 [All Meetings](https://github.com/a11y-tools/project-resources/wiki/#meetings)
 
