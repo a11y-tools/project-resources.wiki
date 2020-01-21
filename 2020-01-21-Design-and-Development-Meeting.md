@@ -8,6 +8,8 @@
   * fae1-django
   * fae1-ocaml
 * AITG website
+  * Discuss at AITG meting on Friday
 * FAE Update
+   * Complete most by Friday and fixed the credit card processing on Saturday
 * FAE Report Exporting
 * Browser extension development
