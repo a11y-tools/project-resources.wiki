@@ -10,5 +10,6 @@
   * Export as CSV (Beta version)
   * Export as DOCX is to complicated
   * Copy to clipboard essential part of report (for pasting into Word or other apps)
+  * Explore options to use Open Document Format (ODF)
 * Update on browser extension development
 * Other topics
