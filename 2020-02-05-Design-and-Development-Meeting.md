@@ -13,4 +13,3 @@
   * Explore options to use Open Document Format (ODF)
 * Update on browser extension development
 * Other topics
-[GPP | Tristan Miller](https://logological.org/gpp)
