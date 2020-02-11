@@ -11,7 +11,7 @@
 * Keyboard shortcut to open
 * Use letter keys to navigate list of headings
 * Activation moves focus to page
-* Highlightling follows selection
+* Highlighting follows selection
 
 ### Suite of Tools
 * Integration library 
