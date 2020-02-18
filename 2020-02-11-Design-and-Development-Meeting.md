@@ -10,8 +10,10 @@
 ### List of heading plug-in
 * Keyboard shortcut to open
 * Use letter keys to navigate list of headings
-* Activation moves focus to page
-* Highlighting follows selection
+* A way to move focus to the selected heading on the page
+* List selection modes:
+   * Highlighting heading on page automatically follows selection changes
+   * No highlighting of selected heading on page until user action  
 
 ### Suite of Tools
 * Integration library 
