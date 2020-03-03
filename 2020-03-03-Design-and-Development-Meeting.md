@@ -13,5 +13,6 @@
 * WCAG 2.1 new requirements
 
 ## Browser Extensions
-* 
+* Message: "Use F6 to move focus to the page.  When heading is highlighted it will receive focus."
+
 
