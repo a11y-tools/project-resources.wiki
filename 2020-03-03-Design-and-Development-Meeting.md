@@ -14,5 +14,6 @@
 
 ## Browser Extensions
 * Message: "Use F6 to move focus to the page.  When heading is highlighted it will receive focus."
+* Need to consider a high contrast setting, since the sidebar does not seem to inherit high contrast setting from the browser.
 
 
