@@ -3,3 +3,5 @@
 * Jon Gunderson
 
 ## Agenda
+* Browser extensions
+* 
