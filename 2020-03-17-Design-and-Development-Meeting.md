@@ -25,3 +25,4 @@ Add-ons that already exist that have similar functionality:
 Analysis of features in other extensions
 * Our extension is an actual Firefox Sidebar, which stays open and updates automatically.
 * Other extensions are inserting iframe elements, either before the body (HeadingsMap) or as first child within body (Outline Sidebar)
+* Keyboard support is lacking to various degrees.
