@@ -12,9 +12,8 @@
 
 * Page Outline / Page Outliner
 * Headings Outline / Headings Outliner
-* Headings Navigator
 * Structure / Page Structure
-* Structure Navigator / Structure Viewer
+* Structure Viewer
 * Do we include 'a11y'?
 
 ### Add-ons that already exist that have similar functionality:
