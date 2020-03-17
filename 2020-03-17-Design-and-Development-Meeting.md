@@ -16,6 +16,7 @@ Possible names for structure/headings add-on:
 Add-ons that already exist that have similar functionality:
 (search: 'page outline')
 
+* HeadingsMap (3,654)
 * Outline Sidebar (177)
 * Smart TOC (23)
 * a11y-outline (272)
