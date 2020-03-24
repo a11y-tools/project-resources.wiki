@@ -7,4 +7,9 @@
 * AITG website design and development
 * Addon development
 
-https://blog.documentnode.io/when-markdown-meets-tables
+## A11yFirst Security
+* Explored the error and the changes needed
+
+
+## Other information
+* https://blog.documentnode.io/when-markdown-meets-tables
