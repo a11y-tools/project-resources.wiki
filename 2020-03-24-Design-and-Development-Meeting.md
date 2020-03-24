@@ -8,8 +8,9 @@
 * Addon development
 
 ## A11yFirst Security Issue
-* Explored the error and the changes needed
+* Explored the security issue and the changes needed
 * Nick will explore doing a maintenance build and testing
+
 
 
 ## Other information
