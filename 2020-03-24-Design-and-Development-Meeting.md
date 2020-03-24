@@ -14,7 +14,9 @@
   * Include information about the plugins and link to CKEditor Addons
 
 ## AITG Website design and development
-* 
+* Verify categories 
+* Identify top level and second level navigation
+* Nick will work on some wire frames using Sketch
 
 
 
