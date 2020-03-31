@@ -4,7 +4,7 @@
 
 ## Agenda
 * AITG website redesign
-* A11yFirst Drupal Module Issue
+* A11yFirst Security Issue
 * Update on AOM (Jon)
 * Browser addons
 
@@ -12,3 +12,5 @@
 * Reflection of ARIA properties
 * Safari and Chrome have an implementation
 * Firefox does not have a public implementation
+
+## A11yFirst Security Issue
