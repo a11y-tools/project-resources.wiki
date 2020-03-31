@@ -16,3 +16,6 @@
 ## A11yFirst Security Issue
 * Nick has investigated: the problem appears to be in the CKEditor Drupal module for Drupal 7 and not in the CKEditor code itself, which is what A11yFirst is based upon. 
 * Nick will send out an email explaining this.
+
+## AITG Website Redesign
+* Nick will try to have some draft wireframes by Friday that show two or more possibilities for site navigation menus.
