@@ -19,3 +19,6 @@
 
 ## AITG Website Redesign
 * Nick will try to have some draft wireframes by Friday that show two or more possibilities for site navigation menus.
+
+## Browser addons
+* See last weeks notes
