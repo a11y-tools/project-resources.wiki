@@ -14,4 +14,5 @@
 * Firefox does not have a public implementation
 
 ## A11yFirst Security Issue
-* It
+* Nick has investigated: the problem appears to be in the CKEditor Drupal module for Drupal 7 and not in the CKEditor code itself, which is what A11yFirst is based upon. 
+* Nick will send out an email explaining this.
