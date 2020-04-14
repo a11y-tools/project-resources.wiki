@@ -7,4 +7,6 @@
 * AITG website design
 * Browser addon development
 
+## A11yFirst update
 
+[Security Updates · a11yfirst/project-resources Wiki](https://github.com/a11yfirst/project-resources/wiki/Security-Updates)
