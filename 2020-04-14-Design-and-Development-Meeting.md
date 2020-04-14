@@ -16,3 +16,6 @@
 
 ### AITG website design
 * Will have simple wireframes, for our meeting on Friday, of a horizontal menu and vertical sidebar menu based on our discussions over the past few weeks.
+
+### Browser addon development
+* Structure addon: adding landmarks to the outline: what to do when a heading is at the top level, and it "contains" one or more landmarks?
