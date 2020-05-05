@@ -9,3 +9,5 @@
 ## AITG website redesign
 * Discuss menu wireframe
 * Next steps
+   * Discuss the information architecture implied by the menu structure
+   * Where do we need submenus vs. landing pages
