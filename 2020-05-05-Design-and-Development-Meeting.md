@@ -14,3 +14,8 @@
 
 ## Browser extensions
 * Separate extensions for headings and landmarks, to mimic what screenreaders do
+* There may be some bits of information we can provide that indicate the relationships
+  between headings and landmarks (e.g., which landmark is this heading in, or show me 
+  all the headings in the main landmark).
+* Separate view just for article elements?
+
