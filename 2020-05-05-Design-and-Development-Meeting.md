@@ -11,3 +11,6 @@
 * Next steps
    * Discuss the information architecture implied by the menu structure
    * Where do we need submenus vs. landing pages
+
+## Browser extensions
+* Separate extensions for headings and landmarks, to mimic what screenreaders do
