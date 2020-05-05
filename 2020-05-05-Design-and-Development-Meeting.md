@@ -3,4 +3,5 @@
 * Jon Gunderson
 
 ## Agenda
-* 
+* AITG website redesign
+* Browser extensions
