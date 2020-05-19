@@ -3,5 +3,5 @@
 * Jon Gunderson
 
 ## Agenda
-* AITG website
+* DRES AITG website
 * Browser extensions
