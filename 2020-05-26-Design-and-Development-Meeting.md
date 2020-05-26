@@ -22,4 +22,6 @@
 * Grey out everything on the page except for headings
 * Show all of the h2-level headings, or h3, etc.
 * Show only the headings where there are gaps (not properly nested)
-
+* Manual checking for headings, e.g., density, or whether they are properly descriptive
+  can be accomplished more efficiently with visualization as opposed to coming up with
+  sophisticated heuristics.
