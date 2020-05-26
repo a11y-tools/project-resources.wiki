@@ -15,5 +15,6 @@
   and for each heading, what are the problems.
 * In AInspector WCAG, the connection with the page is missing, and there is so much
   information provided that it can be overwhelming.
+* Important: visualization and manual checking.
 
 
