@@ -10,3 +10,10 @@
 * In order to determine a design direction, it may be advantageous to begin
   to develop lower-level facilities, such as JavaScript libraries that examine
   the DOM and apply tests and evaluation rules to the results.
+* AInspector WCAG is rules-based, categories by element types
+* Next generation: list of elements from DOM in a particular category, e.g., headings
+  and for each heading, what are the problems.
+* In AInspector WCAG, the connection with the page is missing, and there is so much
+  information provided that it can be overwhelming.
+
+
