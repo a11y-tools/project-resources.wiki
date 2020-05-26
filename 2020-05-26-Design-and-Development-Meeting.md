@@ -16,5 +16,10 @@
 * In AInspector WCAG, the connection with the page is missing, and there is so much
   information provided that it can be overwhelming.
 * Important: visualization and manual checking.
+* These tools should help people understand accessibility.
 
+### Example Features for Headings tool
+* Grey out everything on the page except for headings
+* Show all of the h2-level headings, or h3, etc.
+* Show only the headings where there are gaps (not properly nested)
 
