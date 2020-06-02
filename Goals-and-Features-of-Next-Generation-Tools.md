@@ -1,0 +1,23 @@
+## Goals
+* Help users understand accessibility and WCAG 2.x requirements
+* Support users in focusing on the accessibility issues most important to them
+* Support users in completing manual checks
+* Export evaluation results for reporting
+* Support the use of HTML and ARIA 1.2 accessibility features and best practices
+
+## Ideas
+* Combine the evaluation features of AInspector WCAG and the visualization features of the Accessibility Bookmarklets
+* Rule category based tools
+
+## Potential Categories
+* Headings
+* Landmarks
+* Links
+* Form controls
+* Lists
+* Color contrast
+* Language
+* ARIA Widgets
+* ARIA live regions
+
+
