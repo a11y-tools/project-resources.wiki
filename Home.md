@@ -9,6 +9,10 @@ Open source tools to help designers, developers, quality assurance and accessibi
 ## Activities
 * [2019 June IT Pro Forum Session: Exploring the Next Generation Web Accessibility Evaluation and Inspection Tools](https://github.com/a11y-tools/project-resources/wiki/2019-June-IT-Pro-Forum-Session:-Exploring-the-Next-Generation-Web-Accessibility-Evaluation-and-Inspection-Tools)
 
+## Next Generation Tools
+
+* [Goals and Features of Next Generation Tools](wiki/Goals-and-Features-of-Next-Generation-Tools)
+
 ## Collaborators
 
 ### University of Illinois
