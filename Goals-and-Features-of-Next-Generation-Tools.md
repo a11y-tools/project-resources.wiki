@@ -4,7 +4,7 @@
 * Support users in completing manual checks
 * Export evaluation results for reporting
 * Support the use of HTML, SVG and ARIA 1.2 accessibility features and best practices
-* Helping developers understand the Accessibility Object Model (AOM) defined in ARIA 1.2
+* Help developers understand the Accessibility Object Model (AOM) defined in ARIA 1.2
 
 ## Ideas
 * Combine the evaluation features of AInspector WCAG and the visualization features of the Accessibility Bookmarklets
