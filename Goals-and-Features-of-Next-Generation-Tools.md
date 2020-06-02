@@ -1,5 +1,5 @@
 ## Goals
-* Help users understand accessibility and WCAG 2.x requirements
+* Help users understand the accessibility requirements of WCAG 2.x
 * Support users in focusing on the accessibility issues most important to them
 * Support users in completing manual checks
 * Export evaluation results for reporting
