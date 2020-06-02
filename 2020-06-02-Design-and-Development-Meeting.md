@@ -10,4 +10,4 @@
 
 
 ## Next Generation Tools
-* [Goals and Features of Next Generation Tools](wiki/Goals-and-Features-of-Next-Generation-Tools)
+* [Goals and Features of Next Generation Tools](https://github.com/a11y-tools/project-resources/wiki/Goals-and-Features-of-Next-Generation-Tools)
