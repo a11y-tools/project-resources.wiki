@@ -10,6 +10,7 @@
 * Rule category based tools
    * Visualizations of the state of accessibility
    * List of elements for a particular category
+* People seem to really like the accessibility bookmarklets in part because they are able to interact with the page itself, which they find engaging
 
 ## Potential Categories
 * Headings
