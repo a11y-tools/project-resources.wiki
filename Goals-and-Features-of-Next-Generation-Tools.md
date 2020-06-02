@@ -8,6 +8,8 @@
 ## Ideas
 * Combine the evaluation features of AInspector WCAG and the visualization features of the Accessibility Bookmarklets
 * Rule category based tools
+   * Visualizations of the state of accessibility
+   * List of elements for a particular category
 
 ## Potential Categories
 * Headings
