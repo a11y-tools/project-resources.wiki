@@ -4,6 +4,8 @@
 
 [All Meetings](https://github.com/a11y-tools/project-resources/wiki/#meetings)
 
+[Goals and Features of Next Generation Tools](https://github.com/a11y-tools/project-resources/wiki/Goals-and-Features-of-Next-Generation-Tools)
+
 [Element Examples](https://github.com/a11y-tools/project-resources/wiki/Element-Example-Evaluations)
 
 [A11yFirst Getting Started Video](https://github.com/a11y-tools/project-resources/wiki/A11yFirst-Getting-Started-Video)
