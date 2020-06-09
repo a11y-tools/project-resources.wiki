@@ -3,6 +3,7 @@
 * Jon Gunderson
 
 ## Agenda
+* Annual report
 * DRES AITG website
 * SKipTo.js update
 * Next generation browser extensions
