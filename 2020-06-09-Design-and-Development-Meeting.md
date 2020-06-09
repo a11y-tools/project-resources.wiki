@@ -8,7 +8,12 @@
 * SkipTo.js update
 * Next generation browser extensions
 
+## Annual report
+Due on Friday, June 19th
+
 ## DRES AITG website
+* Editing tools, that are being developed, linking plain text files of markdown.
+* Need distraction free editors
 
 ## SkipTo.js update
 
