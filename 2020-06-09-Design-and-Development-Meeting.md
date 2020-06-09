@@ -5,7 +5,7 @@
 ## Agenda
 * Annual report
 * DRES AITG website
-* SKipTo.js update
+* SkipTo.js update
 * Next generation browser extensions
 
 ## DRES AITG website
