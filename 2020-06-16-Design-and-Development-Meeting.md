@@ -8,3 +8,6 @@
 * SkipTo.js development
 * DRES AITG website
 * Next generation browser extensions
+
+## Notes
+* Nick's vacation schedule (sent an e-mail)
