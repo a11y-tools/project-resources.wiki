@@ -21,7 +21,8 @@
 * Integration of UI color schemes (see illinois.edu and ahs.illinois.edu) along with 'block I' logo, ILLINOIS on each page, etc.
 
 * Tools & Libraries (proposal for updates to menu items)
-  * FAE
+  * Overview
+  * Functional Accessibility Evaluator
   * AInspector WCAG
   * Accessibility Bookmarklets
   * A11yFirst Project
