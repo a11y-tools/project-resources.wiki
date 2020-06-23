@@ -10,7 +10,12 @@
 
 ## Annual Review
 * June 30th
+* Discuss areas new areas of interests 
 * Nick will send an updated annual report to include AITG website work
 
 ## SkipTo
+* 
+* Nick is working on palcement
+
+## AITG Website
 * 
