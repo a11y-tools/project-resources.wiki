@@ -11,6 +11,7 @@
 * There is a dev site for plugin development and testing
 * Working on adding skipto
 * According sidebar for links
-  * one section at a time
+* Look at rearranging current menu items to the top menu and reducing items in sidebar menu
+
 
 
