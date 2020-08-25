@@ -9,7 +9,7 @@
   * Move documentation for AInspector WCAG to AIG Website?
 * Next generation tools strategy
   * Browser support
-  * Feature strategy
+  * Features
 
   
   
