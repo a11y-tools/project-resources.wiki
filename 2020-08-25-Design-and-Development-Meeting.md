@@ -26,6 +26,8 @@
   * What do people expect?
   * Services, contact and about links
   * College and other related links
+* Adding a top of page link in lower left hand corner of the screen
+
   
   
   
