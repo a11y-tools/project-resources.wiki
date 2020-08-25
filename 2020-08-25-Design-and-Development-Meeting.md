@@ -15,4 +15,8 @@
 ## AITG Website
 * Banner menu
   * Line up left margin with the sidebar menu indentation, ideally all three should line up (Block-I, top menu and sidebar menu)
+  * Use color palette tool to find colors for the text on the website
+  * Likes the orange color for the title
+  
+
   
