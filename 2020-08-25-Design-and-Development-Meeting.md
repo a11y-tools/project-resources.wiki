@@ -17,6 +17,9 @@
   * Line up left margin with the sidebar menu indentation, ideally all three should line up (Block-I, top menu and sidebar menu)
   * Use color palette tool to find colors for the text on the website
   * Likes the orange color for the title
+  * Contrast of the the pull down submenu
+  * We can get the sub menu and make it a landing page
+  
   
 
   
