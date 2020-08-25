@@ -32,7 +32,9 @@
 ## Tools and Library Content
 * Explorer creating standalone WordPress sites for tool documentation (e.g. A11yFirst, AInspector WCAG and future tools)
 
-## Next Generation
+## Next Generation Tools
+* Lot of changes at Mozilla
+* What will these new tools features need
   
   
   
