@@ -1,5 +1,8 @@
 ## 2020
 
+### August 
+* [Tue 25 August 2020 Design and Development Coordination Meeting](2020-08-25-Design-and-Development-Meeting)
+
 ### July 
 * [Tue 28 July 2020 Design and Development Coordination Meeting](2020-07-28-Design-and-Development-Meeting)
 
