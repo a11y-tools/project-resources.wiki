@@ -9,7 +9,7 @@
   * Move documentation for AInspector WCAG to AIG Website?
 * Next generation tools strategy
   * Browser support
-  * Features
+  * [Goals and Features](https://github.com/a11y-tools/project-resources/wiki/Goals-and-Features-of-Next-Generation-Tools)
 
   
   
