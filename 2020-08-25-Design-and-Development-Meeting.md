@@ -19,6 +19,7 @@
   * Likes the orange color for the title
   * Contrast of the the pull down submenu
   * We can get the sub menu and make it a landing page
+  * Move search to the top navigation bar
 * Sidebar menu
   * Indicating current page
   * Reflow issues in general with tab focus and hover that needs to be fixed
@@ -28,6 +29,7 @@
   * College and other related links
 * Adding a top of page link in lower left hand corner of the screen
 
+## Tools and Library Content
   
   
   
