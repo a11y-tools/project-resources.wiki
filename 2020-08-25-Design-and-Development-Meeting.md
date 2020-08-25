@@ -11,5 +11,8 @@
   * Browser support
   * [Goals and Features](https://github.com/a11y-tools/project-resources/wiki/Goals-and-Features-of-Next-Generation-Tools)
 
-  
+
+## AITG Website
+* Banner menu
+  * Line up left margin with the sidebar menu indentation, ideally all three should line up (Block-I, top menu and sidebar menu)
   
