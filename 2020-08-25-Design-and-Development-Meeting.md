@@ -22,6 +22,11 @@
 * Sidebar menu
   * Indicating current page
   * Reflow issues in general with tab focus and hover that needs to be fixed
+* Footer 
+  * What do people expect?
+  * Services, contact and about links
+  * College and other related links
+  
   
   
 
