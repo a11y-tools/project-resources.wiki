@@ -13,4 +13,5 @@
   * dimensions: padding, margins, banner component heights
   * fonts
   * three-column layout for footer
+* Jon will look at creating a custom theme in development website
 
