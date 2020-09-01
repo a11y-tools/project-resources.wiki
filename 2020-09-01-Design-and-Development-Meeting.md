@@ -12,5 +12,5 @@
   * colors
   * dimensions: padding, margins, banner component heights
   * fonts
-
+  * three-column layout for footer
 
