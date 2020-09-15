@@ -9,5 +9,9 @@
 3. Browser tools
 
 ## Website Development
+* Discussion of focus and hover styling
+* Discussion of responsive design using media queries and the New York Times
+* Adding a hamburger menu
+* Guardrail line in the main content
 
  
