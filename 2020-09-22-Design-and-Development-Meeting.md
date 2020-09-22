@@ -16,6 +16,8 @@
 
 ### Open Issues for Design
 * Focus and hover styling of pull down menus
+* Layout and list formatting of pull down menus
 * Do we need a sandtrail
 * A menu of links in this section, with the current link highlighted
+* Styling of search results page
 
