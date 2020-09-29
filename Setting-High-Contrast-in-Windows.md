@@ -3,8 +3,8 @@
 * Open the start menu
 * Select the settings menu option
 <details>
-<summary>Screenshot of Ease of Access</summary>
-<img alt="Screenshot of settings options with arrow pointing to ease of access options" src="https://github.com/a11y-tools/project-resources/blob/master/images/windows-ease-of-access-hc.png" width="75%"/>
+<summary>Screenshot of Settings</summary>
+<img alt="Screenshot of settings options with arrow pointing to ease of access options" src="https://github.com/a11y-tools/project-resources/blob/master/images/windows-settings-ease-of-access.png" width="75%"/>
 </details>
 
 ## Step 2: Select Ease of Access from Settings
