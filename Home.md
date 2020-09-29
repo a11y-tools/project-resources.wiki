@@ -5,8 +5,8 @@ Open source tools to help designers, developers, quality assurance and accessibi
 ## High Contrast Support
 * [Setting High Contrast in Windows](wiki/Setting-High-Contrast-in-Windows)
 * [Setting High Contrast in MacOS](wiki/Setting-High-Contrast-in-MacOS)
-* [Using CSS Border Property in high contrast mode]
-* [Using CSS Outline Property in high contrast mode]
+* [Using CSS Border Property in high contrast mode](wiki/[Using-CSS-Border-Property-in-high-contrast-mode)
+* [Using CSS Outline Property in high contrast mode](wiki/Using-CSS-Outline-Property-in-high-contrast-mode)
 
 
 ## Meetings
