@@ -10,6 +10,7 @@
 ## Step 2: Select "Ease of Access" from Settings
 
 * On the left side menu select the high contrast option
+* The right pane will update to show high contrast options
 
 <details>
 <summary>Screenshot of Ease of Access</summary>
@@ -23,11 +24,17 @@
 
 <details>
 <summary>Screenshot of High Contrast Settings</summary>
-<img alt="Screenshot of ease of high contrast settings" src="https://github.com/a11y-tools/project-resources/blob/master/images/windows-hc.png" width="75%"/>
+<img alt="Screenshot of high contrast settings with arrow pointing at switch" src="https://github.com/a11y-tools/project-resources/blob/master/images/windows-hc.png" width="75%"/>
 </details>
 
 ## Step 4: Switch between high contrast white and high contrast black themes
 
+* Use the "Choose a theme" select box to switch between high contrast themes
+
+<details>
+<summary>Screenshot of High Contrast Themes</summary>
+<img alt="Screenshot of ease of high contrast settings with arrow pointing at select box to change themes" src="https://github.com/a11y-tools/project-resources/blob/master/images/windows-hc-theme.png" width="75%"/>
+</details>
  
 
 
