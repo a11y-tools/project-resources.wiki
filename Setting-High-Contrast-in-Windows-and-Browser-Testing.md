@@ -4,7 +4,7 @@
 * Select the settings menu option
 <details>
 <summary>Screenshot of Settings</summary>
-<img alt="Screenshot of settings options with arrow pointing to ease of access options" src="https://github.com/a11y-tools/project-resources/blob/master/images/windows-settings-ease-of-access.png" width="75%"/>
+<img alt="Screenshot of settings options with arrow pointing to ease of access options" src="/images/high-contrast/windows-settings-ease-of-access.png" width="75%"/>
 </details>
 
 ## Step 2: Select "Ease of Access" from Settings
@@ -14,7 +14,7 @@
 
 <details>
 <summary>Screenshot of Ease of Access</summary>
-<img alt="Screenshot of ease of access dialog options with arrow pointing to high contrast" src="https://github.com/a11y-tools/project-resources/blob/master/images/windows-ease-of-access-hc.png" width="75%"/>
+<img alt="Screenshot of ease of access dialog options with arrow pointing to high contrast" src="/images/high-contrast/windows-ease-of-access-hc.png" width="75%"/>
 </details>
 
 ## Step 3: Switch on High Contrast 
@@ -24,7 +24,7 @@
 
 <details>
 <summary>Screenshot of High Contrast Settings</summary>
-<img alt="Screenshot of high contrast settings with arrow pointing at switch" src="https://github.com/a11y-tools/project-resources/blob/master/images/windows-hc.png" width="75%"/>
+<img alt="Screenshot of high contrast settings with arrow pointing at switch" src="/images/high-contrast/windows-hc.png" width="75%"/>
 </details>
 
 ## Step 4: Switch between high contrast white and high contrast black themes
@@ -33,7 +33,7 @@
 
 <details>
 <summary>Screenshot of High Contrast Themes</summary>
-<img alt="Screenshot of ease of high contrast settings with arrow pointing at select box to change themes" src="https://github.com/a11y-tools/project-resources/blob/master/images/windows-hc-theme.png" width="75%"/>
+<img alt="Screenshot of ease of high contrast settings with arrow pointing at select box to change themes" src="/images/high-contrast/windows-hc-theme.png" width="75%"/>
 </details>
  
 ## Step 5: Browser Testing
