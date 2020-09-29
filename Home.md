@@ -3,8 +3,8 @@
 Open source tools to help designers, developers, quality assurance and accessibility testers evaluate and inspect the accessibility of web based resources.
 
 ## High Contrast Support
-* [Setting High Contrast in Windows](wiki/Setting-High-Contrast-in-Windows)
-* [Setting High Contrast in MacOS](wiki/Setting-High-Contrast-in-MacOS)
+* [Setting high contrast in Windows and browser testing](wiki/Setting-High-Contrast-in-Windows)
+* [Setting High Contrast in MacOS and browser testing](wiki/Setting-High-Contrast-in-MacOS)
 * [Using CSS Border Property in high contrast mode](wiki/[Using-CSS-Border-Property-in-high-contrast-mode)
 * [Using CSS Outline Property in high contrast mode](wiki/Using-CSS-Outline-Property-in-high-contrast-mode)
 
