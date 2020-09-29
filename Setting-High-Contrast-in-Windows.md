@@ -18,3 +18,12 @@
 
 ## Step 3: Select High Contrast from Ease of Access
 
+* Find the high contrast switch in the right hand pane of the high contrast settings
+
+<details>
+<summary>Screenshot of High Contrast Settings</summary>
+<img alt="Screenshot of ease of high contrast settings" src="https://github.com/a11y-tools/project-resources/blob/master/images/windows-hc.png" width="75%"/>
+</details>
+
+
+
