@@ -36,11 +36,22 @@
 <img alt="Screenshot of ease of high contrast settings with arrow pointing at select box to change themes" src="https://github.com/a11y-tools/project-resources/blob/master/images/windows-hc-theme.png" width="75%"/>
 </details>
  
-## Step 5: Brower Testing
+## Step 5: Browser Testing
 
 * Test with Firefox and the chromium version of Microsoft Edge (latest)
-  * Firefox has the longest support for operating system settings
-  * The latest versions of Edge supports the "Blink" rendering engine used in the Chrome browser, and Edge supports Windows high contrast settings.  (Note: Chrome support for high contrast will probably be similar to Edge support) 
+  * Firefox has the longest support for operating high contrast settings
+  * The latest versions of Edge that supports the "Blink" rendering engine also used in the Chrome browser, and Edge supports Windows high contrast settings.  (Note: Chrome support for high contrast will probably be similar to Edge support)
+* Testing with browsers
+  * Enable high contrast and select a theme 
+  * Using the keyboard use TAB and other keyboard commands to move focus and ask the following questions:
+    * Can I tell which element has keyboard focus.
+    * Is it visually easy to detect changes in focus.
+    * Can I detect changes in visual styling when I hover over interactive elements
+    * Are links, buttons and more complex widgets boundaries easy to detect, for example a border around buttons, underlines on links.
+ 
+
+
+   
 
 
 
