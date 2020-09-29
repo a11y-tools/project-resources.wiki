@@ -36,6 +36,11 @@
 <img alt="Screenshot of ease of high contrast settings with arrow pointing at select box to change themes" src="https://github.com/a11y-tools/project-resources/blob/master/images/windows-hc-theme.png" width="75%"/>
 </details>
  
+## Step 5: Brower Testing
+
+* Test with Firefox and the chromium version of Microsoft Edge (latest)
+  * Firefox has the longest support for operating system settings
+  * The latest versions of Edge supports the "Blink" rendering engine used in the Chrome browser, and Edge supports Windows high contrast settings.  (Note: Chrome support for high contrast will probably be similar to Edge support) 
 
 
 
