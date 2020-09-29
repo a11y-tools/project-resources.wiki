@@ -1,4 +1,18 @@
+## Step 1: Open Settings
+
+* Open the start menu
+* Select the settings menu option
+
+<summary>Screenshot of Ease of Access</summary>
+<img alt="Screenshot of settings options with arrow pointing to ease of access options" src="https://github.com/a11y-tools/project-resources/blob/master/images/windows-ease-of-access-hc.png" width="75%"/>
+</details>
+
+## Step 2: Select Ease of Access from Settings
+
 <details>
 <summary>Screenshot of Ease of Access Dialog</summary>
 <img alt="Screenshot of ease of access dialog options with arrow pointing to high contrast" src="https://github.com/a11y-tools/project-resources/blob/master/images/windows-ease-of-access-hc.png" width="75%"/>
 </details>
+
+## Step 3: Select High Contrast from Ease of Access
+
