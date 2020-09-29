@@ -4,7 +4,7 @@
 * Select the settings menu option
 <details>
 <summary>Screenshot of Settings</summary>
-<img alt="Screenshot of settings options with arrow pointing to ease of access options" src="/images/high-contrast/windows-settings-ease-of-access.png" width="75%"/>
+<img alt="Screenshot of settings options with arrow pointing to ease of access options" src="images/high-contrast/windows-settings-ease-of-access.png" width="75%"/>
 </details>
 
 ## Step 2: Select "Ease of Access" from Settings
