@@ -1,1 +1,1 @@
-![Screenshot of ease of access dialog options with arrow pointing to high contrast](https://github.com/a11y-tools/project-resources/blob/master/images/windows-ease-of-access-hc.png =200x)
+![Screenshot of ease of access dialog options with arrow pointing to high contrast](https://github.com/a11y-tools/project-resources/blob/master/images/windows-ease-of-access-hc.png){:width="50%"}.
