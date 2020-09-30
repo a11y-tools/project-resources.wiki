@@ -47,14 +47,14 @@ Advantages and Disadvantages of <code>border</code> and <code>outline</code> Pro
 <th scope="row"><code>outline</code></th>
 <td>
   <ul>
-    <li>Item #1</li>
-    <li>Item #2</li>
+    <li>Simplest method, since it does not effect the dimensions of the widget.</li>
+    <li>`outline-offest` can be used to change some spacing.</li>
   </ul>
 </td>
 <td>
   <ul>
-    <li>Item #1</li>
-    <li>Item #2</li>
+    <li>Can be clipped or disappear in some cases in some cases like tables or elements with CSS the causes elements to overlap.</li>
+    <li>Limited ability to style.</li>
   </ul>
 </td>
 </tr>
