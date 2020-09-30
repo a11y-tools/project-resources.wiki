@@ -28,6 +28,7 @@ Some thoughts for designers and developers to think about when defining keyboard
 * Borders or an outline is the primary way to indicate keyboard focus styling, traditionally using the CSS `outline` property.  This is really important for high contrast modes.
 * CSS 'outline` property has limited styling capabilities and its rendering is dependent on values of other CSS properties making it invisible or clipped in some situations.  The outline property is also visible in high contrast modes. 
 * Changing the background color is an important way to make the widget with focus stand-out on a page from other interactive elements.  Just remember that in high contrast mode the background color change will not be visible. 
+* Borders or an outline for focus styling should be at least 1 pixel larger than the default border width of a widget.  Would recommend 2 pixel difference if possible, based on latest WCAG border styling requirements.
 
 ### Using the `border` versus `outline` property for focus styling
 
@@ -53,8 +54,9 @@ Advantages and Disadvantages of <code>border</code> and <code>outline</code> Pro
 </td>
 <td>
   <ul>
-    <li>Can be clipped or disappear in some cases in some cases like tables or elements with CSS the causes elements to overlap.</li>
+    <li>Outline border can be clipped or disappear in some cases like tables or elements with CSS properties that  cause elements to overlap.</li>
     <li>Limited ability to style.</li>
+    <li>NOTE: Often disabled by many reset sylesheets, so must define in author CSS.</li>
   </ul>
 </td>
 </tr>
@@ -63,14 +65,13 @@ Advantages and Disadvantages of <code>border</code> and <code>outline</code> Pro
 <th scope="row"><code>border</code></th>
 <td>
   <ul>
-    <li>Item #1</li>
-    <li>Item #2</li>
+    <li>More consistent rendering between browsers.</li>
+    <li>Can use `border-radius` to create rounded corners, which is useful for some visual themes.</li>
   </ul>
 </td>
 <td>
   <ul>
-    <li>Item #1</li>
-    <li>Item #2</li>
+    <li>Changes in border width requires adjustments in margins or padding to maintain the current size of a widget.</li>
   </ul>
 </td>
 </tr>
