@@ -16,13 +16,13 @@ For more complex widgets link a menu the menu container should also have a 1 pix
 
 ### Keyboard Focus Styling
 
-User keyboard focus styling concerns:
+User concerns:
 
 1. By just looking at the page who easy is it to identify the interactive element with keyboard focus.  If keyboard focus styling is two subtle, it will be hard especially for a person with a visual impairment to find current location of keyboard focus. 
 1. How easy is it to follow changes in keyboard focus (e.g. when the tab key is pressed)
 1. The consistency of focus styling on the page.
 
-Some thoughts for designers and developers to think about when defining keyboard focus styling:
+Design recommendations:
 
 * Focus styling of widgets, form controls and links is only visible when an interactive element has focus.  This maybe obvious, but it may be useful in giving designers permission in pushing visual design rules to make keyboard focus more salient to users.    
 * Borders or an outline is the primary way to indicate keyboard focus styling, traditionally using the CSS `outline` property.  This is really important for high contrast modes.
