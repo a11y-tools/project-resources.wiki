@@ -14,13 +14,16 @@ For more complex widgets link a menu the menu container should also have a 1 pix
 
 ## Focus styling of a ARIA widget
 
-### Basic Principles of Focus Styling
+### Keyboard Focus Styling
 
-People using keyboard navigation want basically two things from keyboard focus styling:
+People using keyboard navigation are concerns related to focus styling:
 
-1. By just looking at a page can they identify the interactive element with keyboard focus.  If keyboard focus stylinh is two subtle, it will be hard especially for a person with a visual impairment to find keyboard focus. 
-1. It is easy to follow keyboard focus changes (e.g. when the tab key is pressed) and focus styling is consistent on the page.
+1. By just looking at the page who easy is it to identify the interactive element with keyboard focus.  If keyboard focus styling is two subtle, it will be hard especially for a person with a visual impairment to find current location of keyboard focus. 
+1. How easy is it to follow changes in keyboard focus (e.g. when the tab key is pressed)
+1. The consistency of focus styling on the page.
 
+Some thoughts for designers and developers to think about when defining keyboard focus styling:
 
-* Focus styling of widgets, form controls and links is only visible when an interactive element has focus
-*  
+* Focus styling of widgets, form controls and links is only visible when an interactive element has focus.  This maybe obvious, but I think it is useful since for the most users will never see or notice keyboard focus styling if they are using the mouse or some other pointing device.  
+* Borders are the default way to indicate keyboard focus styling, traditionally using the CSS `outline` property.
+* CSS 'outline` property has limited styling capabilities and its rendering is dependent on values of other CSS properties making it invisible or clipped in some situations. 
