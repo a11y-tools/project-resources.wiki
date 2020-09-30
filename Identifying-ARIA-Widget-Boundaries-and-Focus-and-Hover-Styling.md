@@ -26,6 +26,7 @@ Some thoughts for designers and developers to think about when defining keyboard
 
 * Focus styling of widgets, form controls and links is only visible when an interactive element has focus.  This maybe obvious, but it may be useful in giving designers permission in pushing visual design rules to make keyboard focus more salient to users.    
 * Borders or an outline is the primary way to indicate keyboard focus styling, traditionally using the CSS `outline` property.  This is really important for high contrast modes.
+* The border or outline color should be different than the background color and meet WCAG color contrast requirements for the text content contrast. 
 * CSS 'outline` property has limited styling capabilities and its rendering is dependent on values of other CSS properties making it invisible or clipped in some situations.  The outline property is also visible in high contrast modes. 
 * Changing the background color is an important way to make the widget with focus stand-out on a page from other interactive elements.  Just remember that in high contrast mode the background color change will not be visible. 
 * Borders or an outline for focus styling [should be at least 1 pixel larger](https://www.w3.org/TR/WCAG22/#focus-appearance-minimum) than the default border width of a widget.  Would recommend 2 pixel difference if possible, based on latest [WCAG 2.2 focus styling requirements](https://www.w3.org/TR/WCAG22/#focus-appearance-enhanced).
@@ -80,5 +81,10 @@ Advantages and Disadvantages of <code>border</code> and <code>outline</code> Pro
 </table>
 
 ## Hover Styling
+
+* There are no WCAG requirements for styling hover for interactive elements. 
+* Hover styling has similar requirements as focus styling, but since the styling will be visible to a lot of users as the move a pointer across a page.  The styling of focus is different since many users do not use keyboard navigation.
+* The border or outline color does not need to be different than the background color if the background color is changing as a part of hover.  This is to make the hover styling a little different from focus styling, but still allow the border change on hover to be seen in high contrast modes.
+
 
 
