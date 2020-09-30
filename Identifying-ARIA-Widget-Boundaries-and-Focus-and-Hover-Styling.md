@@ -28,7 +28,7 @@ Some thoughts for designers and developers to think about when defining keyboard
 * Borders or an outline is the primary way to indicate keyboard focus styling, traditionally using the CSS `outline` property.  This is really important for high contrast modes.
 * CSS 'outline` property has limited styling capabilities and its rendering is dependent on values of other CSS properties making it invisible or clipped in some situations.  The outline property is also visible in high contrast modes. 
 * Changing the background color is an important way to make the widget with focus stand-out on a page from other interactive elements.  Just remember that in high contrast mode the background color change will not be visible. 
-* Borders or an outline for focus styling should be at least 1 pixel larger than the default border width of a widget.  Would recommend 2 pixel difference if possible, based on latest WCAG border styling requirements.
+* Borders or an outline for focus styling [should be at least 1 pixel larger](https://www.w3.org/TR/WCAG22/#focus-appearance-minimum) than the default border width of a widget.  Would recommend 2 pixel difference if possible, based on latest [WCAG 2.2 focus styling requirements]((https://www.w3.org/TR/WCAG22/#focus-appearance-enhanced).
 
 ### Using the `border` versus `outline` property for focus styling
 
