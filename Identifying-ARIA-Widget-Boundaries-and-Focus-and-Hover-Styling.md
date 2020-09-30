@@ -24,9 +24,9 @@ User keyboard focus styling concerns:
 
 Some thoughts for designers and developers to think about when defining keyboard focus styling:
 
-* Focus styling of widgets, form controls and links is only visible when an interactive element has focus.  This maybe obvious, but I may be useful since most users will never see or notice keyboard focus styling if they are using the mouse or some other pointing device.    
-* Borders or an outline is the primary way to indicate keyboard focus styling, traditionally using the CSS `outline` property.
-* CSS 'outline` property has limited styling capabilities and its rendering is dependent on values of other CSS properties making it invisible or clipped in some situations. 
+* Focus styling of widgets, form controls and links is only visible when an interactive element has focus.  This maybe obvious, but it may be useful in giving designers permission in pushing visual design rules to make keyboard focus more salient to users.    
+* Borders or an outline is the primary way to indicate keyboard focus styling, traditionally using the CSS `outline` property.  This is really important for high contrast modes.
+* CSS 'outline` property has limited styling capabilities and its rendering is dependent on values of other CSS properties making it invisible or clipped in some situations.  The outline property is also visible in high contrast modes. 
 * Changing the background color is an important way to make the widget with focus stand-out on a page from other interactive elements.  Just remember that in high contrast mode the background color change will not be visible. 
 
 ### Using the `border` versus `outline` property for focus styling
