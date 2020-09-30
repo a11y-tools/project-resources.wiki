@@ -5,7 +5,7 @@ Open source tools to help designers, developers, quality assurance and accessibi
 ## High Contrast Support
 * [Setting high contrast in Windows and browser testing](wiki/Setting-High-Contrast-in-Windows-and-Browser-Testing)
 * [Setting High Contrast in MacOS and browser testing](wiki/Setting-High-Contrast-in-MacOS)
-* [Identify ARIA Widget Boundaries with CSS Border](wiki/[Identify-ARIA-Widget-Boundaries-with-CSS-Border) (draft)
+* [Identify ARIA Widget Boundaries with CSS Border](wiki/Identify-ARIA-Widget-Boundaries-with-CSS-Border) (draft)
 * [Focus and hover styling of ARIA Widgets](wiki/Focus-and-hover-styling-of-ARIA-Widgets) (draft)
 
 
