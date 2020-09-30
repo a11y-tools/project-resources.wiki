@@ -12,6 +12,12 @@ The difference between defining a border and not defining a border becomes appar
 
 For more complex widgets link a menu the menu container should also have a 1 pixel border and each of the menuitem a 1 pixel border with at least 1 pixel of space between the border so they will not be touching (e.g. making them less distinguishable visually) in high contrast modes. For visual esthetics the border will often have the same color as the background color for the widget, so typically most users would not be able to tell there is a border in the default rendering.  
 
+Examples:
+
+* [Simple Button](https://w3c.github.io/aria-practices/examples/button/button.html)
+* [Menu Button for Links](https://raw.githack.com/w3c/aria-practices/issue1399-menubutton-updates/examples/menu-button/menu-button-links.html)
+* [Menubar](https://w3c.github.io/aria-practices/examples/menubar/menubar-navigation.html)
+ 
 ## Focus styling of a ARIA widget
 
 ### Keyboard Focus Styling
