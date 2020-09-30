@@ -16,7 +16,7 @@ For more complex widgets link a menu the menu container should also have a 1 pix
 
 ### Keyboard Focus Styling
 
-People using keyboard navigation are concerns related to focus styling:
+User keyboard focus styling concerns:
 
 1. By just looking at the page who easy is it to identify the interactive element with keyboard focus.  If keyboard focus styling is two subtle, it will be hard especially for a person with a visual impairment to find current location of keyboard focus. 
 1. How easy is it to follow changes in keyboard focus (e.g. when the tab key is pressed)
