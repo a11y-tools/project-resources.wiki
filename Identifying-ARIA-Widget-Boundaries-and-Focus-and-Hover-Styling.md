@@ -31,4 +31,15 @@ Some thoughts for designers and developers to think about when defining keyboard
 
 ### Using the `border` versus `outline` property for focus styling
 
-|
+<table>
+<caption>Advantages and Disadvantages of Border and Outline</caption>
+<thead>
+<tr>
+<th>Property</th>
+<th>Advantage</th>
+<th>Disadvantage</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
