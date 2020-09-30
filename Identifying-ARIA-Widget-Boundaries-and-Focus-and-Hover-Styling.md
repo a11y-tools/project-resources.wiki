@@ -78,3 +78,7 @@ Advantages and Disadvantages of <code>border</code> and <code>outline</code> Pro
 
 </tbody>
 </table>
+
+## Hover Styling
+
+
