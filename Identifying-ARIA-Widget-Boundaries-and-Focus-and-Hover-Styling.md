@@ -36,6 +36,7 @@ Design recommendations:
 * CSS 'outline` property has limited styling capabilities and its rendering is dependent on values of other CSS properties making it invisible or clipped in some situations.  The outline property is also visible in high contrast modes. 
 * Changing the background color is an important way to make the widget with focus stand-out on a page from other interactive elements.  Just remember that in high contrast mode the background color change will not be visible. 
 * Borders or an outline for focus styling [should be at least 1 pixel larger](https://www.w3.org/TR/WCAG22/#focus-appearance-minimum) than the default border width of a widget.  Would recommend 2 pixel difference if possible, based on latest [WCAG 2.2 focus styling requirements](https://www.w3.org/TR/WCAG22/#focus-appearance-enhanced).
+* The border should also be adjusted for a container widget when one of its child widgets receives focus, see [toolbar example](https://w3c.github.io/aria-practices/examples/toolbar/toolbar.html) or [menubar example](https://w3c.github.io/aria-practices/examples/menubar/menubar-navigation.html). 
 
 ### Using the `border` versus `outline` property for focus styling
 
