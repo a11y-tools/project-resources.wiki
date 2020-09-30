@@ -16,7 +16,7 @@ Examples:
 
 * [Simple Button](https://w3c.github.io/aria-practices/examples/button/button.html)
 * [Menu Button for Links](https://raw.githack.com/w3c/aria-practices/issue1399-menubutton-updates/examples/menu-button/menu-button-links.html)
-* [Menubar](https://w3c.github.io/aria-practices/examples/menubar/menubar-navigation.html)
+* [Menubar for navigation](https://w3c.github.io/aria-practices/examples/menubar/menubar-navigation.html)
  
 ## Focus styling of a ARIA widget
 
