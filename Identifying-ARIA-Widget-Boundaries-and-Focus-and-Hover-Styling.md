@@ -39,6 +39,7 @@ Design recommendations:
 * Borders or an outline for focus styling [should be at least 1 pixel larger](https://www.w3.org/TR/WCAG22/#focus-appearance-minimum) than the default border width of a widget.  Would recommend 2 pixel difference if possible, based on latest [WCAG 2.2 focus styling requirements](https://www.w3.org/TR/WCAG22/#focus-appearance-enhanced).
 * The border should also be adjusted for a container widget when one of its child widgets receives focus, see [toolbar example](https://w3c.github.io/aria-practices/examples/toolbar/toolbar.html) or [menubar example](https://w3c.github.io/aria-practices/examples/menubar/menubar-navigation.html). 
 * Icons can be used to indicate cursor key support, like chevrons or arrows to indicate a pull down menu.
+* Icons styling should also change when the associated element has focus.
 
 ### Using the `border` versus `outline` property for focus styling
 
