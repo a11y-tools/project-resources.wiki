@@ -24,9 +24,10 @@ Examples:
 
 User concerns:
 
-1. By just looking at the page who easy is it to identify the interactive element with keyboard focus.  If keyboard focus styling is two subtle, it will be hard especially for a person with a visual impairment to find current location of keyboard focus. 
+1. By just looking at the page, how easy is it to identify the interactive element with keyboard focus.  If keyboard focus styling is two subtle, it will be hard especially for a person with a visual impairment to find the element with keyboard focus. 
 1. How easy is it to follow changes in keyboard focus (e.g. when the tab key is pressed)
 1. The consistency of focus styling on the page.
+1. Information on keyboard interaction available (e.g. basically are cursor keys supported)
 
 Design recommendations:
 
@@ -37,6 +38,7 @@ Design recommendations:
 * Changing the background color is an important way to make the widget with focus stand-out on a page from other interactive elements.  Just remember that in high contrast mode the background color change will not be visible. 
 * Borders or an outline for focus styling [should be at least 1 pixel larger](https://www.w3.org/TR/WCAG22/#focus-appearance-minimum) than the default border width of a widget.  Would recommend 2 pixel difference if possible, based on latest [WCAG 2.2 focus styling requirements](https://www.w3.org/TR/WCAG22/#focus-appearance-enhanced).
 * The border should also be adjusted for a container widget when one of its child widgets receives focus, see [toolbar example](https://w3c.github.io/aria-practices/examples/toolbar/toolbar.html) or [menubar example](https://w3c.github.io/aria-practices/examples/menubar/menubar-navigation.html). 
+* Icons can be used to indicate cursor key support, like chevrons or arrows to indicate a pull down menu.
 
 ### Using the `border` versus `outline` property for focus styling
 
