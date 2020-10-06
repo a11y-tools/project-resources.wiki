@@ -4,3 +4,5 @@
 
 ## Agenda
 * Review code for banner navigation
+* Review agenda for meeting too
+
