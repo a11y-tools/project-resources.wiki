@@ -1,6 +1,7 @@
 ## 2020
 
 ### October 
+* [Tue 20 October 2020 Design and Development Coordination Meeting](2020-10-13-Design-and-Development-Meeting)
 * [Tue 13 October 2020 Design and Development Coordination Meeting](2020-10-13-Design-and-Development-Meeting)
 * [Tue 6 October 2020 Design and Development Coordination Meeting](2020-10-06-Design-and-Development-Meeting)
 
