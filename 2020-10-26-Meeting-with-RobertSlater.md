@@ -18,10 +18,10 @@
 * CSS is important to for high contrast modes
 
 links:
-Example page with menu:
+* Example page with menu:
 https://accessibleit.disability.illinois.edu/ 
  
-Design resource for AITG group WordPress Theme:
+* Design resource for AITG group WordPress Theme:
 https://github.com/illinois-dres-aitg/aitg-wordpress-design 
  
 
