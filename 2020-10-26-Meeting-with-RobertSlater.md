@@ -9,7 +9,9 @@
 
 ## SkipTo WordPress
 * Use JSON configuration file will be how people configure
-* Robert work on creating 
+* Robert work on creating a WordPress plugin after he gets back from vacation
+
+Link to GitHub repository: https://github.com/paypal/skipto
 
 ## Disclosure Menu 
 * Need at least 3 level of links for campus template
