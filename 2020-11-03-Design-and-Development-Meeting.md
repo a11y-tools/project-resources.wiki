@@ -5,3 +5,8 @@
 ## Agenda
 * Skipto features
 * Accessible IT Group website
+
+## Skipto features
+* Indent heading level information
+* Style the heading level lighter color than the heading text
+
