@@ -13,6 +13,9 @@
 * Nick will update the style sheet to 
 
 ## Web content
-* Update open source licenses for Bookmarklets 
+* Update open source licenses
+  * Contact Landi for Bookmarklets
+  * Jon will update license for AInspector WCAG 
 * Add information about 5 bookmarklets in page
+* Nick will update the next generation tools page
 
