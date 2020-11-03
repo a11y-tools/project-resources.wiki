@@ -1,5 +1,8 @@
 ## 2020
 
+### November 
+* [Tue 3 November 2020 Design and Development Coordination Meeting](2020-11-03-Design-and-Development-Meeting)
+
 ### October 
 * [Tue 27 October 2020 Design and Development Coordination Meeting](2020-10-27-Design-and-Development-Meeting)
 * [Mon 26 October 2020 Meeting with Robert Slater](2020-10-26-Meeting-with-Robert-Slater)
