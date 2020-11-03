@@ -10,7 +10,7 @@
 * Indent heading level information
 * Style the heading level lighter color than the heading text
 * Adjust font size to be more consistent
-* Nick will update the style sheet to include font family and size for button and menutiems:
+* Nick will update the style sheet to include font family and size for button and menuitems:
   * Selector for menuitems: `header .skip-to.aitg [role=menuitem]` 
 
 ## Web content
