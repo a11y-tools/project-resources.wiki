@@ -8,3 +8,5 @@
   * Explore with Hadi next month
   * AHS website
 * Standards information on DRES Accessible IT Group Website
+* [Emacs Quick Reference](https://info.relegant.com/reference/emacs)
+
