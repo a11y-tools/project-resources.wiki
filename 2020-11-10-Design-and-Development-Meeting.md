@@ -3,7 +3,7 @@
 * Jon Gunderson
 
 ## Agenda
-* Tools section of AHS website
+* Tools section of DRES Accessible IT Group website
 * Skipto next steps
   * Explore with Hadi next month
   * AHS website
