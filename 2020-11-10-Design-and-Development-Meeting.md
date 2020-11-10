@@ -1,0 +1,10 @@
+## Present
+* Nicholas Hoyt
+* Jon Gunderson
+
+## Agenda
+* Tools section of AHS website
+* Skipto next steps
+  * Explore with Hadi next month
+  * AHS website
+* Standards information on DRES Accessible IT Group Website
