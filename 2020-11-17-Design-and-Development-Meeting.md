@@ -12,5 +12,6 @@
     * Behavior
     * CSS
     * Javascript
+  * What does 1.0 of the Website look like?
 * A11yFirst for Moodle, WordPress and Drupal
   * What do we want our role to be if these projects do develop? 
