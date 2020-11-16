@@ -4,7 +4,7 @@
 
 ## Agenda
 * AITG Website
-  * Fix for the z-index on the [full calendar page](https://accessibleit.disability.illinois.edu/my-calendar/)
+  * Fix for the z-index issue on the [full calendar page](https://accessibleit.disability.illinois.edu/my-calendar/)
   * Changes to the main menu
     * Removing Standards, Stories and Studies and Contact from the outreach menu
     * Creating new top level menu for Standards
