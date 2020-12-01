@@ -4,6 +4,10 @@
 
 ## Agenda
 * AITG Website
+  * Domains now available to create websites:
+    * skipto.disability.illinois.edu
+    * a11yfirst.disability.illinois.edu
+    * ainspector.disability.illinois.edu
   * Responsive menu development
   * Updating styling for list of presentations events on AITG website
 * SkipTo.js
