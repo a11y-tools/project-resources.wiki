@@ -25,3 +25,7 @@
 * AInspector Webfaction Account
   * Move domains to new websites
   
+* AITG Website: Responsive menu development
+  * hover border clipping
+  * hamburger-menu icon: 'menu' label?
+
