@@ -4,7 +4,7 @@
 
 ## Agenda
 * Webfaction 
-  * Ainspector webfaction 
+  * Ainspector
 * AITG Website
   * Domains now available to create websites:
     * `skipto.disability.illinois.edu`
