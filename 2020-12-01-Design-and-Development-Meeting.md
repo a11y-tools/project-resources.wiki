@@ -20,3 +20,8 @@
      * "Header" instead of "Banner"
      * "Footer" instead of "Contentinfo"
      * "Nav" instead of "Navigation"
+
+## Notes
+* AInspector Webfaction Account
+  * Move domains to new websites
+  
