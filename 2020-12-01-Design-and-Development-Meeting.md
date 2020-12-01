@@ -3,6 +3,8 @@
 * Jon Gunderson
 
 ## Agenda
+* Webfaction 
+  * Ainspector webfaction 
 * AITG Website
   * Domains now available to create websites:
     * `skipto.disability.illinois.edu`
