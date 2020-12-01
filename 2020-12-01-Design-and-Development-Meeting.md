@@ -26,6 +26,7 @@
   * Move domains to new websites
   
 * AITG Website: Responsive menu development
-  * hover border clipping
-  * hamburger-menu icon: 'menu' label?
+  * Nick: hover border clipping
+  * Nick: hamburger-menu icon: 'menu' label?
+  * Jon: will work on sub-menus closing problem
 
