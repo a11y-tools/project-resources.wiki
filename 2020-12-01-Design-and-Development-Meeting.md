@@ -4,5 +4,13 @@
 
 ## Agenda
 * AITG Website
-  * In upcoming events change the use of DT and DD elements to DIV elements
+  * Responsive menu development
   * Updating styling for list of presentations events on AITG website
+* SkipTo.js
+  * Indent nested landmark regions
+  * Use "Nav" or "Navigation" rather than "Menu" for navigation landmarks
+  * Using the associated HTML tag name instead of the landmark role name:
+     * "Aside" instead of "Complementary"
+     * "Header" instead of "Banner"
+     * "Footer" instead of "Contentinfo"
+     * "Nav" instead of "Navigation"
