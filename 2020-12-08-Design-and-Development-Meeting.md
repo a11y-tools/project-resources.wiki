@@ -12,6 +12,7 @@
   * A11yFirst (a11yfirst.disability.illinois.edu)
 
 ## AITG website
+* Latest changes are in the [CHANGELOG](https://github.com/illinois-dres-aitg/aitg-wordpress-design/blob/master/CHANGELOG.md)
 * New styles.css plus:
    1. left-adjust class needs to be added to the ul class=sub-menu for Outreach
    1. new SVG content for search button
