@@ -16,5 +16,6 @@
   * Robert Slater
   * Dick Detzner
   * Mark McCarthy
+* Jon draft announcement and some slides
 
 
