@@ -4,5 +4,5 @@
 
 ## Agenda
 * SVG to JS XSLT script
-* AITG Website
-* Planning
+* SkipTo presentation
+
