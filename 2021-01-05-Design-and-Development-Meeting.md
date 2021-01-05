@@ -15,7 +15,7 @@
 
 ## Notes
 
-## SVG to JS XSLT script
+### SVG to JS XSLT script
 * Create a web page with the current converter for our own use
 * Do a presentation on accessibility features of using SVG
 
