@@ -19,3 +19,9 @@
 * Create a web page with the current converter for our own use
 * Do a presentation on accessibility features of using SVG
 
+### SkipTo Menu Design
+* Remove action menu item when they don't apply
+* Remove action group when neither landmark or heading action applies
+* Remove stickiness of show option
+
+
