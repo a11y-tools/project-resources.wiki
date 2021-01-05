@@ -3,10 +3,11 @@
 * Jon Gunderson
 
 ## Agenda
-* Meeting with Robert Slater
-  * Updating him on Changes to the DisclosureMenu.js script
+* Setup meeting with Robert Slater to:
+  * Updating him on changes to the DisclosureMenu script
   * Implementation of a WordPress Plugin for SkipTo
 * SVG to JS XSLT script
 * SkipTo presentation
   * Invite Dick Detzner, Mark McCarthy and Robert Slater to provide an implementation perspective
-* SkipTo road map
+* Setting up a planning meeting to prioritize activities for the next few months
+
