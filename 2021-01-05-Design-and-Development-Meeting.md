@@ -10,4 +10,5 @@
 * SkipTo presentation
   * Invite Dick Detzner, Mark McCarthy and Robert Slater to provide an implementation perspective
 * Setting up a planning meeting to prioritize activities for the next few months
+* FAE retirement schedule
 
