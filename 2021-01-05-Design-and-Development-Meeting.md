@@ -24,4 +24,11 @@
 * Remove action group when neither landmark or heading action applies
 * Remove stickiness of show option
 
+### SkipTo presentation 
+* Goal of presentation
+  * Recruiting people to try it
+* Nick will talk about the menu design
+* Jon's evolution in thinking about skip to
+ 
+
 
