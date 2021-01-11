@@ -14,7 +14,7 @@ The current and larger problem we now have is that the functionality of SkipTo i
 
 The new purpose and audience, as stated below under Purpose, arises from being able to show all landmarks and headings, which allows developers and designers to get an overview of the structure of the page, and to learn more about the effective use of headings and landmarks for all users.
 
-The two purposes and audience constituencies are not necessarily discrete. In many cases the ability to show all landmarks and/or headings can be useful to the keyboard-only user as well. On the other hand, the law of diminishing returns takes over when there are many landmarks or headings on a page.
+The two purposes and audience constituencies are not necessarily discrete. In many cases the ability to show all landmarks and/or headings can be useful to the keyboard-only user as well. On the other hand, the law of diminishing returns comes into play for keyboard-only users when there are many landmarks or headings on a page.
 
 ## Purpose
 
