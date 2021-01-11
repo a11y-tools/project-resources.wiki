@@ -22,6 +22,7 @@ The purpose of actions is to allow people to learn more about the landmark and h
 * Place one menuitem at the beginning of the list of landmarks and and another at the beginning of the list of headings to toggle between filtered and all.
 * The importance of the toggles being at the beginning is for users to understand the current contents of the lists of landmarks and headings.
 * Show in the group labels for landmarks and headings the number of items, _m_ of _n_ (e.g. "Landmarks (3 of 5)" ).
+  * When all landmarks or headings are shown, rather than use numbers the word "all" could be used instead.
 
 
  
