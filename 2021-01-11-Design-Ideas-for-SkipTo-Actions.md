@@ -32,5 +32,9 @@ The purpose of actions is to allow people to learn more about the landmark and h
 * Is "all" better than "_m_ of _n_" when all items are shown?
 * Is toggle checkbox hidden or disabled when "filter" and "all" items are the same?
 
+## Decision
+* Adding _m_ of _n_ to group labels
+
+
 
  
