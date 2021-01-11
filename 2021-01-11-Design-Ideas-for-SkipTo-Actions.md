@@ -28,5 +28,9 @@ The purpose of actions is to allow people to learn more about the landmark and h
   * When all landmarks or headings are shown, rather than use numbers the word "all" could be used instead.
   * Return to using the labels "all" versus "selected"?
 
+## Questions
+* Is "all" better than "_m_ of _n_" when all items are shown?
+* Is toggle checkbox visible or disabled when "filter" and "all" items are the same. 
+
 
  
