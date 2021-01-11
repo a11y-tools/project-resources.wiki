@@ -6,7 +6,7 @@
 
 The SkipTo script/tool was originally intended to be an assistive technology that allows keyboard users to skip to various parts of a web page, going beyond the functionality of the "Skip to main content" link that preceded it.
 
-An initial problem that arose, once SkipTo began to see greater adoption and usage, is related to the fact that the default SkipTo configuration, which filters landmarks and headings, causes only the most commonly used and useful items to be placed in the menu. This is to avoid the problem of listing too many landmarks or headings when there are an abundance of either on the page.
+An initial problem that arose, once SkipTo began to see greater adoption and usage, is related to the fact that the default SkipTo configuration, which filters landmarks and headings, causes only the most commonly used and useful items to be placed in the menu. One reason for making this the default is to avoid the problem of listing too many landmarks or headings when there are an abundance of either on the page. Another, perhaps more important, reason is to prioritize the filtered list of landmarks, making "Main" the first choice, since it is the most common use case.
 
 In order to make it clearer to the user that the list of landmarks and/or headings was incomplete in many cases, the idea of using "Action" links was implemented, with the labels of the actions being "Show all landmarks/headings" and "Show selected landmarks/headings". Each of those link labels also included the number that would be shown in either case.
 
