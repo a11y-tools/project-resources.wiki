@@ -15,3 +15,9 @@ The current and larger problem we now have is that the functionality of SkipTo i
 ## Purpose
 
 The purpose of actions is to allow people to learn more about the landmark and heading structure of a page.
+
+## Ideas
+
+* Place one menuitem at beginning that toggles between filtered and all for both headings and landmarks
+* Place one menuitem at the beginning for the list of landmarks and list of headings to toggle between filtered and all
+ 
