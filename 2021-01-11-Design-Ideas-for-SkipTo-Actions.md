@@ -31,9 +31,11 @@ The purpose of actions is to allow people to learn more about the landmark and h
 ## Questions
 * Is "all" better than "_m_ of _n_" when all items are shown?
 * Is toggle checkbox hidden or disabled when "filter" and "all" items are the same?
+* Is moving actions to checkboxes inside the the group labels better than having action Group as the incurrent implementation?
 
 ## Decision
 * Adding _m_ of _n_ to group labels
+
 
 
 
