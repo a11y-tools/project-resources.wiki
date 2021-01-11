@@ -19,6 +19,6 @@ The purpose of actions is to allow people to learn more about the landmark and h
 ## Ideas
 
 * Place one menuitem at beginning that toggles between filtered and all for both headings and landmarks
-* Place one menuitem at the beginning of the list of landmarks and and another at the begging of the list of headings to toggle between filtered and all
+* Place one menuitem at the beginning of the list of landmarks and and another at the beginning of the list of headings to toggle between filtered and all
 
  
