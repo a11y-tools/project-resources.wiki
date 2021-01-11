@@ -30,7 +30,7 @@ The purpose of actions is to allow people to learn more about the landmark and h
 
 ## Questions
 * Is "all" better than "_m_ of _n_" when all items are shown?
-* Is toggle checkbox visible or disabled when "filter" and "all" items are the same. 
+* Is toggle checkbox hidden or disabled when "filter" and "all" items are the same. 
 
 
  
