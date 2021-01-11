@@ -12,7 +12,9 @@ In order to make it clearer to the casual user that the list of landmarks and/or
 
 The current and larger problem we now have is that the functionality of SkipTo is bifurcated, with two purposes and two different audiences. The initial purpose and audience, as stated above, was to assist keyboard users (possibly screen reader users) to quickly find and skip to the most important places they would typically want to go to on the page.
 
-The new purpose and audience, as stated below under Purpose, arises from being able to show all landmarks and headings, which allows developers and designers to get an overview of the structure of the page, and to learn more about the effective use of headings and landmarks for all users. The two audience constituencies are not discrete. In many cases the ability to show all landmarks and/or headings can be useful to the keyboard-only user as well.
+The new purpose and audience, as stated below under Purpose, arises from being able to show all landmarks and headings, which allows developers and designers to get an overview of the structure of the page, and to learn more about the effective use of headings and landmarks for all users.
+
+The two purposes and audience constituencies are not necessarily discrete. In many cases the ability to show all landmarks and/or headings can be useful to the keyboard-only user as well. On the other hand, the law of diminishing returns takes over when there are many landmarks or headings on a page.
 
 ## Purpose
 
