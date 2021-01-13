@@ -47,6 +47,8 @@ The purpose of actions is to allow people to learn more about the landmark and h
   * For a domain or sub-domain
 * Provide a CDN for including in pages (Keith Hays)
 
+## Questions
+* Do we keep the '(m of n)' indicator? It does provide information that some users may find useful.
 
 
  
