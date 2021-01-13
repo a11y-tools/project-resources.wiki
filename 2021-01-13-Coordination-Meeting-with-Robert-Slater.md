@@ -33,6 +33,8 @@
   * SVG images are being used inline, thought JS insertion, for better support for color contrast
   * Finishing the responsive of the menu, when window gets narrow enough a hamburger menu appears
 * [GitHub Repository with Disclosure Menu](https://github.com/illinois-dres-aitg/aitg-wordpress-theme/tree/master/js)
+* Actions
+  * Robert will try to get in next version of campus theme
 
 
   
