@@ -18,7 +18,7 @@
 * 3 options:
   1. All in the GUI
   1. All in a configuration file
-  1. Hyrid, most important in GUI and other advanced items in configuration file (only what's not in the GUI)
+  1. Hybrid, most important in GUI and other advanced items in configuration file (only what's not in the GUI)
 * 
 
 ## 
