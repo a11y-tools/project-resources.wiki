@@ -11,7 +11,7 @@
 * Options:
   * Work with PayPal to update the existing Plugin
   * Create a new WordPress plugin space, with possible URL slugs:
-    * skip-to-3
+    * a11y-skip-to-3
     * illinois-skip-to
 
 ## Color configuration simplification
