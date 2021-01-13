@@ -19,7 +19,12 @@
   1. All in the GUI
   1. All in a configuration file
   1. Hybrid, most important in GUI and other advanced items in configuration file (only what's not in the GUI)
-* 
+* Hybrid approach 
+* Removing SkipTo link?
+  * Use CSS selector to identify the "Skip To Main Link" for display: none
+
+ 
+
 
 ## 
 
