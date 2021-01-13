@@ -32,7 +32,7 @@ The purpose of actions is to allow people to learn more about the landmark and h
   * When all landmarks or headings are shown, rather than use numbers the word "all" could be used instead.
   * Return to using the labels "all" versus "selected"?
 
-## Questions
+## Questions for current design
 * Is "all" better than "_m_ of _n_" when all items are shown?
 * Is toggle checkbox hidden or disabled when "filter" and "all" items are the same?
 * Is moving actions to checkboxes inside the the group labels better than having the Actions Group at the end of the menu as in the current implementation?
@@ -47,7 +47,7 @@ The purpose of actions is to allow people to learn more about the landmark and h
   * For a domain or sub-domain
 * Provide a CDN for including in pages (Keith Hays)
 
-## Questions
+## Questions based on new direction
 * Do we keep the '(m of n)' indicator? It does provide information that some users may find useful.
 
 
