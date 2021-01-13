@@ -17,7 +17,7 @@
 ## Color configuration simplification
 * Current Color Options
 
-### Default Configuration
+### Default Theme
 ```
     colorThemes: {
       'default': {
@@ -38,7 +38,7 @@
       },
 ```
 
-### Illinois Configuration
+### Illinois Theme
 
 ```
       'illinois': {
