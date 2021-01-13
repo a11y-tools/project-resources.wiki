@@ -40,6 +40,10 @@ The purpose of actions is to allow people to learn more about the landmark and h
 ## Decision
 * Adding _m_ of _n_ to group labels
 
+## Thoughts from EWH on 12 January
+* Make it an assistive technology, not a developer tool
+* Allow users to configure landmarks and headings listed
+* Provide a CDN for including in pages (Keith Hays)
 
 
 
