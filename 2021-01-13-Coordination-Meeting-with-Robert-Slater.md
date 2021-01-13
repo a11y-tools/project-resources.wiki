@@ -29,6 +29,10 @@
   * Robert will develop a prototype plugin
 
 ## DisclosureMenu
+* New features:
+  * SVG images are being used inline, thought JS insertion, for better support for color contrast
+  * Finishing the responsive of the menu, when window gets narrow enough a hamburger menu appears
+
 
   
 
