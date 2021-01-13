@@ -24,7 +24,7 @@
   * Use CSS selector to identify the "Skip To Main Link" for display: none
 * Need to simplify color selections
 * Next Steps
-  * Nick and I will look at simplified colors
+  * Nick and Jon will look at simplify color configuration 
   * Jon request CDN hosting request
   
 
