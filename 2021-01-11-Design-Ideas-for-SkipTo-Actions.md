@@ -43,6 +43,9 @@ The purpose of actions is to allow people to learn more about the landmark and h
 ## Thoughts from EWH on 12 January
 * Make it an assistive technology, not a developer tool
 * Allow users to configure landmarks and headings listed
+  * For a page
+  * Some maybe a website
+  * Some may effect all websites
 * Provide a CDN for including in pages (Keith Hays)
 
 
