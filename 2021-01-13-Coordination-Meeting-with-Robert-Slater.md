@@ -11,6 +11,15 @@
 * Permission to work on plugin
 * Setting up CDN for SkipTo script (consult@illinois.edu) for the Technology Services Web Team
 * [SKipTo Options](https://github.com/a11y-tools/skipto/blob/master/README.md)
+* Lots of options
+* Maybe have and easy and advanced, using ACF can build user interfaces.
+* Can the advanced be YAML and then converted to JSON?
+* I will work on the graphical user interface version and give it to use to try.
+* 3 options:
+  1. All in the GUI
+  1. All in a configuration file
+  1. Hyrid, most important in GUI and advanced in configuration file
+
 
 ## 
 
