@@ -44,7 +44,7 @@ The purpose of actions is to allow people to learn more about the landmark and h
 * Make it an assistive technology, not a developer tool
 * Allow users to configure landmarks and headings listed using cookies
   * For a page
-  * Some maybe a website
+  * For a domain or sub-domain
 * Provide a CDN for including in pages (Keith Hays)
 
 
