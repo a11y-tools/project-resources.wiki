@@ -26,6 +26,8 @@
 * Next Steps
   * Nick and Jon will look at simplify color configuration 
   * Jon request CDN hosting request
+  * Robert will develop a prototype plugin
+
   
 
  
