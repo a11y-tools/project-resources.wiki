@@ -6,14 +6,22 @@
 * URL slug for the SkipTo WordPress Plugin
 * Color configuration simplification
 
-## URL slug for the SkipTo WordPress Plugin
+## SkipTo WordPress Plugin Name and URL Slug
 * Existing SkipTo WordPress Plugin URL slug: skip-to
 * Options:
   * Work with PayPal to update the existing Plugin
-  * Create a new WordPress plugin space, with possible URL slugs:
-    * skip-to-3
-    * a11y-skip-to-3
-    * illinois-skip-to
+  * Create a new WordPress plugin
+    * Possible Names:
+       * Skip To 3
+       * Skip To 3 to ByPass Blocks
+       * Illinois SkipTo
+       * Others???
+    * Possible URL slugs:
+      * skip-to-3
+      * a11y-skip-to-3
+      * illinois-skip-to
+      * Others???
+  
 
 ## Color configuration simplification
 * Currently 13 color configuration options
