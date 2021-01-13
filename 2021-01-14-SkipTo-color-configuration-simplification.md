@@ -15,11 +15,20 @@
        * Skip To 3
        * Skip To 3 to ByPass Blocks
        * Illinois SkipTo
+       * Skip To Content
        * Others???
     * Possible URL slugs:
       * skip-to-3
       * a11y-skip-to-3
       * illinois-skip-to
+      * skip-to-content
+      * skip-to-content-menu
+      * skip-to-content-links
+      * skip-to-content-links-menu
+      * a11y-skip-to-content
+      * a11y-skip-to-content-menu
+      * a11y-skip-to-content-links
+      * a11y-skip-to-content-links-menu
       * Others???
   
 
