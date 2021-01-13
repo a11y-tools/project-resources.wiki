@@ -8,9 +8,9 @@
 
 ## URL slug for the SkipTo WordPress Plugin
 * Existing SkipTo WordPress Plugin URL slug: skip-to
-* Some potential options:
+* Options:
   * Work with PayPal to update the existing Plugin
-  * Creates a new WordPress plugin, with possible URL slugs:
+  * Create a new WordPress plugin space, with possible URL slugs:
     * skip-to-3
     * illinois-skip-to
 
