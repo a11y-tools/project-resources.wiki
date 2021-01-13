@@ -19,7 +19,6 @@
 
 ### Default Theme
 ```
-    colorThemes: {
       'default': {
         positionLeft: '46%',
         buttonColor: '#1a1a1a',
