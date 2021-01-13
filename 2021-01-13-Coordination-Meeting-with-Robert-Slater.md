@@ -22,7 +22,11 @@
 * Hybrid approach 
 * Removing SkipTo link?
   * Use CSS selector to identify the "Skip To Main Link" for display: none
-* Need to simplify color selector
+* Need to simplify color selections
+* Next Steps
+  * Nick and I will look at simplified colors
+  * Jon request CDN hosting request
+  
 
  
 
