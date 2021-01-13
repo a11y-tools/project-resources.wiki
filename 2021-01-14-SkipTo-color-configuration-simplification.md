@@ -15,7 +15,8 @@
     * illinois-skip-to
 
 ## Color configuration simplification
-* Current Color Options
+* Currently 13 unique color Options
+* Goal is to reduce to 4 or 5 colors 
 
 ### Default Theme
 ```
