@@ -54,6 +54,9 @@ The purpose of actions is to allow people to learn more about the landmark and h
 
 ## Questions based on new direction
 * Do we keep the '(m of n)' indicator? It does provide information that some users may find useful.
+* If we add a user configuration feature (saves cookies), how does that interact with default configuration?
+* Are there config. options that would be better placed directly into the user interface (e.g. 'Show more')
+* Is there a need to limit the number of items in the lists (landmarks and headings)
 
 
  
