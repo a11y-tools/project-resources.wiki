@@ -45,7 +45,12 @@ The purpose of actions is to allow people to learn more about the landmark and h
 * Allow users to configure landmarks and headings listed using cookies
   * For a page
   * For a domain or sub-domain
+* Configuration Option
+  * User selects heading levels and which landmarks to extract the 
+  * Maximum number items
 * Provide a CDN for including in pages (Keith Hays)
+* Automatically finding a list of N items 
+
 
 ## Questions based on new direction
 * Do we keep the '(m of n)' indicator? It does provide information that some users may find useful.
