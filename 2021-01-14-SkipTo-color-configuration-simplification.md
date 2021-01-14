@@ -10,7 +10,7 @@
 * Custom field for placeholder text for search box
   
 ## Moving Code Control from PayPal to Illinois
-* First step ask PayPal their interest in further use and development of  SkipTo
+* First step ask PayPal their interest in further use and development of SkipTo
 * Ask to move repository from a PayPal to an Illinois sponsored repository
 * We plan to setup our own CDN for delivering the script
 
