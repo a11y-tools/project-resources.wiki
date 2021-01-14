@@ -9,6 +9,10 @@
 ## 404 Page custom placeholder
 * Custom field for placeholder text for search box
   
+## Moving Code Control from PayPal to Illinois
+* First step ask PayPal their interest in further interest in SkipTo
+* Ask to move repository from a PayPal to an Illinois sponsored repository
+* We plna to setup our own CDN
 
 ## SkipTo WordPress Plugin Name and URL Slug
 * Existing SkipTo WordPress Plugin URL slug: skip-to
