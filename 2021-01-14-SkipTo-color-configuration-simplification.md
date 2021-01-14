@@ -113,6 +113,6 @@ menuitemFocusBorderColor        #ff552e
 * menuitem focus background color
 
 * focus border color                #ff552e    $illini-orange
-* button text color                 #555555
+* button text color                 #555555    $dark-gray
 * button background color           #dddede    $light-gray
 ```
