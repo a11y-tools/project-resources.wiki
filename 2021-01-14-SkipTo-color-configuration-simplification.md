@@ -108,10 +108,10 @@ menuitemFocusBorderColor        #ff552e
 
 ```
 * default text color            #00132c    $default-text-color
+* button background color       #dddede    $light-gray
 
-* button/menu background color  #dddede    $light-gray
-* menu item focus text color    #eeeeee
 * menu background color         #cad9ef    $industrial-blue-3
+* menu item focus text color    #eeeeee
 
 * focus border color            #ff552e    $illini-orange
 ```
