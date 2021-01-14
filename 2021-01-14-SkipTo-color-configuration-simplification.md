@@ -77,7 +77,7 @@
 },
 ```
 
-### Illinois Theme - Sorted by Color
+### Illinois Theme: Sorted by Color
 
 ```
 buttonColor                     #00132c
