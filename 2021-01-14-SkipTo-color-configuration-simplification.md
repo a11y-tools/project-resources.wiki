@@ -6,6 +6,10 @@
 * URL slug for the SkipTo WordPress Plugin
 * Color configuration simplification
 
+## 404 Page custom placeholder
+* Custom field for placeholder text for search box
+  
+
 ## SkipTo WordPress Plugin Name and URL Slug
 * Existing SkipTo WordPress Plugin URL slug: skip-to
 * Options:
