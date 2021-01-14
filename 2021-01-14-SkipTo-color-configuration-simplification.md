@@ -103,3 +103,11 @@ buttonFocusBorderColor          #ff552e
 menuBorderColor                 #ff552e
 menuitemFocusBorderColor        #ff552e
 ```
+
+### Generic color labels: first draft
+```
+* default text color            #00132c
+* button background color       #dddede
+* menu background color         #cad9ef
+* focus border color            #ff552e
+```
