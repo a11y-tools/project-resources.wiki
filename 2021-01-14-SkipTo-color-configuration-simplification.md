@@ -3,6 +3,7 @@
 * Jon Gunderson
 
 ## Agenda
+* Any thoughts on changes to WordPress template 404 page?
 * URL slug for the SkipTo WordPress Plugin
 * Color configuration simplification
 
