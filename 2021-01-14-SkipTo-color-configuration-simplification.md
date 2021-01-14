@@ -110,7 +110,7 @@ menuitemFocusBorderColor        #ff552e
 * menu text color                   #00132c    $default-text-color
 * menu background color             #cad9ef    $industrial-blue-3
 * menuitem focus text color         #eeeeee
-* menuitem focus background color   #00132c    $default-text-color
+* menuitem focus background color   #00132c    $default-text-color (may want to use $illini-blue)
 
 * focus border color                #ff552e    $illini-orange
 * button text color                 #555555    $dark-gray
