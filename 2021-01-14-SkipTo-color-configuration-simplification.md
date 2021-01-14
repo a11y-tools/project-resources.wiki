@@ -76,3 +76,21 @@
   menuitemFocusBorderColor: '#ff552e',
 },
 ```
+
+### Illinois Theme - Sorted by Color
+
+```
+buttonColor                     #00132c
+buttonFocusColor                #00132c
+menuitemColor                   #00132c
+menuitemFocusBackgroundColor    #00132c
+buttonFocusBackgroundColor      #cad9ef
+menuBackgroundColor             #cad9ef
+menuitemBackgroundColor         #cad9ef
+buttonBackgroundColor           #dddede
+buttonBorderColor               #dddede
+menuitemFocusColor              #eeeeee
+buttonFocusBorderColor          #ff552e
+menuBorderColor                 #ff552e
+menuitemFocusBorderColor        #ff552e
+```
