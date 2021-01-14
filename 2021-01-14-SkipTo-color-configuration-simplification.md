@@ -12,7 +12,7 @@
 ## Moving Code Control from PayPal to Illinois
 * First step ask PayPal their interest in further interest in SkipTo
 * Ask to move repository from a PayPal to an Illinois sponsored repository
-* We plna to setup our own CDN
+* We plan to setup our own CDN for delivering the script
 
 ## SkipTo WordPress Plugin Name and URL Slug
 * Existing SkipTo WordPress Plugin URL slug: skip-to
