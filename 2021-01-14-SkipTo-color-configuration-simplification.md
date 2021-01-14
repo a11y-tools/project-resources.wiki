@@ -13,6 +13,7 @@
 * First step ask PayPal their interest in further use and development of SkipTo
 * Ask to move repository from a PayPal to an Illinois sponsored repository
 * We plan to setup our own CDN for delivering the script
+* PayPal would retain original attribution
 
 ## SkipTo WordPress Plugin Name and URL Slug
 * Existing SkipTo WordPress Plugin URL slug: skip-to
