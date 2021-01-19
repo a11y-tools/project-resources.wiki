@@ -18,9 +18,9 @@
     * Meeting with Prem Nawaz of PayPal on repositories
         * In discussion using Linkedin about setting up a meeting to discuss repository
     * WordPress plug-in
-        * Name and slug of plugin
+        * Try using existing WordPress plugin repository
         * Name: SkipTo
-        * Slug: skipto
+        * Slug: skip-to
     * Process to identify and analyze feature requests for SkipTo
         * Refine the purpose
         * Identifying potential features
