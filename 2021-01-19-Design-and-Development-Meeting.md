@@ -29,6 +29,9 @@
     * Interaction design of SkipTo
         * Research and define user goals
         * Determine whether/how to add user configuration
+    * Next Steps
+        * User configuration
+        * Cookies
 1. DisclsoureMenu Updates
     * Adding visual styling to identify current menu button and current link within a menu
 1. Online utility to convert an SVG image markup to Javascript code to generate the image dynamically
