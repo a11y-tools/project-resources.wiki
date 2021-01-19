@@ -3,7 +3,7 @@
 * Jon Gunderson
 
 ## Agenda
-* SkipTo 
+1. SkipTo 
   * Setting up a CDN for SkipTo
     * Domain name, possible domains: 
       * cdn.disability.illinois.edu
@@ -21,11 +21,11 @@
     * Identifying potential features
     * How to review features for inclusion 
     * Develop a roadmap for development
-* DisclsoureMenu Updates
+1. DisclsoureMenu Updates
   * Adding visual styling to identify current menu button and current link within a menu
-* Online utility to convert an SVG image markup to Javascript code to generate the image dynamically
-* A11yFirst documentation website
-* SkipTo documentation website
+1. Online utility to convert an SVG image markup to Javascript code to generate the image dynamically
+1. A11yFirst documentation website
+1. SkipTo documentation website
    
 
    
