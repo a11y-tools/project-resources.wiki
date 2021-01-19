@@ -19,6 +19,8 @@
         * In discussion using Linkedin about setting up a meeting to discuss repository
     * WordPress plug-in
         * Name and slug of plugin
+        * Name: SkipTo
+        * Slug: skipto
     * Process to identify and analyze feature requests for SkipTo
         * Refine the purpose
         * Identifying potential features
