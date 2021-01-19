@@ -1,6 +1,7 @@
 ## 2021
 
 ### January 
+* [Tue 19 January 2021 Design and Development Coordination Meeting](2021-01-19-Design-and-Development-Meeting)
 * [Thu 14 January 2021 SkipTo color configuration simplification](2021-01-14-SkipTo-color-configuration-simplification)
 * [Wed 13 January 2021 Coordination Meeting with Robert Slater](2021-01-13-Coordination-Meeting-with-Robert-Slater)
 * [Tue 12 January 2021 Design and Development Coordination Meeting](2021-01-12-Design-and-Development-Meeting)
