@@ -9,6 +9,7 @@
             * cdn.disability.illinois.edu (*)
             * cdn.skipto.illinois.edu
             * Others? 
+        * Ask Julieanne about CORS policy
         * Consideration is there any other projects that might benefit from a CDN?
         * Visibility: I assume everywhere
     * Version of SkipTo
