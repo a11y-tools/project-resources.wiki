@@ -17,4 +17,6 @@
     * Landmark Options
         * Which ones
         * Order of landmarks
-    
+    * Heading Options
+        * Which levels
+        * Only in main landmark? or anywhere
