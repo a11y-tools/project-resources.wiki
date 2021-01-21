@@ -24,4 +24,4 @@
 
 ### Browser Extension Version of SkipTo
 * Allow users to configure the selectors for landmarks and headings
-* Add form controls and possibly links as additional option
+* Option for non-structural related menuitems, for example a form control or table
