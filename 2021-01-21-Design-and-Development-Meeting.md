@@ -12,7 +12,8 @@
     * SkipTo documentation website
 
 ## Notes
-* Creating a user interface for WordPress Plugins
+
+### Creating a user interface for WordPress Plugins
     * What shows up in the SkipTo menu
     * Landmark Options
         * Which ones
@@ -20,3 +21,7 @@
     * Heading Options
         * Which levels
         * Only in main landmark? or anywhere
+
+### Browser Extension Version of SkipTo
+* Allow users to configure the selectors for landmarks and headings
+* 
