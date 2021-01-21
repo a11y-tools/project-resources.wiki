@@ -21,6 +21,11 @@
 * Heading Options
     * Which levels
     * Only in main landmark? or anywhere
+* Coding sharing for bookmarklets and extensions 
+* Next Steps
+  * Build user interface for an extension
+  * 
+    * 
 
 ### Browser Extension Version of SkipTo
 * Allow users to configure the selectors for landmarks and headings
