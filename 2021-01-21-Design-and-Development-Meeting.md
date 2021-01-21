@@ -1,0 +1,12 @@
+## Partcipants
+* Nicholas Hoyt
+* Jon Gunderson
+
+## Agenda
+1. SkipTo next steps 
+1. Other Project Priorities
+    * DisclsoureMenu Updates
+        * Adding visual styling to identify current menu button and current link within a menu
+    * Online utility to convert an SVG image markup to Javascript code to generate the image dynamically
+    * A11yFirst documentation website
+    * SkipTo documentation website
