@@ -10,3 +10,11 @@
     * Online utility to convert an SVG image markup to Javascript code to generate the image dynamically
     * A11yFirst documentation website
     * SkipTo documentation website
+
+## Notes
+* Creating a user interface for WordPress Plugins
+    * What shows up in the SkipTo menu
+    * Landmark Options
+        * Which ones
+        * Order of landmarks
+    
