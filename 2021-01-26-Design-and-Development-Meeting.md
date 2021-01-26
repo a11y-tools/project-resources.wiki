@@ -26,3 +26,9 @@
     * Create basic SkipTo extension without configuration options
     * Determine which options should be configurable
 
+## A11yFirst website content/information architecture
+    * Definition of the project
+    * The current status of the project (not active)
+    * Demo of the editor with A11yFirst plugins
+    * Where you can get the code or how to install the plugins into CKEditor
+    * The future of A11yFirst: other editors
