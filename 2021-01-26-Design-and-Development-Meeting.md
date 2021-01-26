@@ -19,8 +19,8 @@
     * Paying attention to focus management
     * Use similar menu structure to SkipTo script: one menu with two headings
     * May want shortcuts for moving directly to Landmarks section or Headings section
-    * When user selects menu item and moves focus to page, if the invoke the SkipTo menu again
-      while on that page, the menu "remember" where they were.
+    * When user selects menu item and moves focus to page, if they invoke the SkipTo menu
+      again while on that page, the menu "remembers" where they were.
 * Next steps
     * Using overlays instead of Firefox sidebar
     * Create basic SkipTo extension without configuration options
