@@ -15,3 +15,5 @@
 * Jon will reach out to Keith
 
 ## Skipto extension
+* Scenarios of micro-interaction
+
