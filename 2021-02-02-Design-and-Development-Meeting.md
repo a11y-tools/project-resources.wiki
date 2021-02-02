@@ -13,6 +13,3 @@
 ## SkipTo Extension Design
 * Issues related Manifest V3 supported by Google
 * Probability stay with Manifest V2 and track what happens with V3
-
-
-
