@@ -17,5 +17,5 @@
 ## SVG to JS converter page for AITG website
 * What we would offer and how we can present it
 * Current XSLT is based on SVG DTD
-* Will put the SVG converter XSLT in a `a11y-tools` repository 
+* Nick will put the SVG converter XSLT in a `a11y-tools` repository 
 
