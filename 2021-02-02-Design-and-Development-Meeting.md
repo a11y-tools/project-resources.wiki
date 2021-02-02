@@ -13,3 +13,9 @@
 ## SkipTo Extension Design
 * Issues related Manifest V3 supported by Google
 * Probability stay with Manifest V2 and track what happens with V3
+
+## SVG to JS converter page for AITG website
+* What we would offer and how we can present it
+* Current XSLT is based on SVG DTD
+* Will put the SVG converter XSLT in a `a11y-tools` repository 
+
