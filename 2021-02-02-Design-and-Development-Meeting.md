@@ -19,3 +19,7 @@
 * Current XSLT is based on SVG DTD
 * Nick will put the SVG converter XSLT in a `a11y-tools` repository 
 
+## WordPress table editing
+* Jon will update the markup for the WCAG page
+* Nick will style the table
+
