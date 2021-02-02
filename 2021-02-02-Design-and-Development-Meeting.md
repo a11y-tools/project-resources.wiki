@@ -11,4 +11,6 @@
 1. SVG to JS converter page for AITG website
 
 ## SkipTo Extension Design
+* Issues related Manifest V3 supported by Google
+
 
