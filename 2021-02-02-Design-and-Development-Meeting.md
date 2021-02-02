@@ -10,3 +10,5 @@
 1. Bookmarklet meeting with Keith Hays on Wednesday
 1. SVG to JS converter page for AITG website
 
+## SkipTo Extension Design
+
