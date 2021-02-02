@@ -8,4 +8,5 @@
 1. WordPress table editing and styling issue for AITG website
 1. SkipTo extension design update
 1. Bookmarklet meeting with Keith Hays on Wednesday
+1. SVG to JS converter page
 
