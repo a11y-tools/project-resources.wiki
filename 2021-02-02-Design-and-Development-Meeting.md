@@ -5,8 +5,8 @@
 ## Agenda
 1. Meeting with Julieanne form Tech Services to learn how to manage the CDN for SkipTo on Thursday at 11:00am
 1. Setup meeting time with Robert Slater on Friday for WordPress Plug-in for SkipTo and DisclosureMenu updates for campus template 
-1. WordPress table editing and styling issue for AITG website
 1. SkipTo extension design update
+1. WordPress table editing and styling issue for AITG website
 1. Bookmarklet meeting with Keith Hays on Wednesday
 1. SVG to JS converter page for AITG website
 
