@@ -8,3 +8,6 @@
 * SkipTo repository
 * Changes to SkipTo.js
 * SkipTo extension design and development
+
+## Update on extension development
+* Discussed "Copy Page Link" extension for Firefox and Chrome
