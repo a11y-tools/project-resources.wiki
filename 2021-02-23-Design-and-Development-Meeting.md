@@ -3,7 +3,7 @@
 * Jon Gunderson
 
 ## Agenda
-* AITG goal planning progress
+* AITG stategic planning progress
 * Blog design and styling for AITG website
 * SkipTo repository
 * Changes to SkipTo.js
