@@ -11,3 +11,5 @@
 
 ## Update on extension development
 * Discussed "Copy Page Link" extension for Firefox and Chrome
+
+## Reviewed tooltip for SkipTo
