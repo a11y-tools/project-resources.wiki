@@ -14,7 +14,11 @@
 ## FAE
 * Setup a meeting to talk about end of life.
 
-## SkipTo Browser extension
-* 
+## SkipTo browser extension
+* Use of data-* attributes (uniquely assigned with each load)
+* As link is clicked, set tabindex=-1 and fire focus on element
+
+## Other browser extensions
+* Discussed possibility of creating Bookmarklets browser extension
 
 
