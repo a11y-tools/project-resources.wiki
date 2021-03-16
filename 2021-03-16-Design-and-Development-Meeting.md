@@ -7,3 +7,8 @@
 * FAE
 * Browser extensions
 
+## SkipTo Organization
+* Create a new repository `script` for developing a modular form of the SkipTo.js script 
+* Leave the fork where it is
+
+
