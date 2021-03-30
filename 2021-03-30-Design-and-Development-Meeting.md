@@ -5,6 +5,7 @@
 ## Agenda
 * Completing Preventing Harassment and Discrimination Training by Friday
 * JooYoung Seo has accepted a faculty position at Illinois in the iSchool
+* AITG blog layout styling
 * Regular evaluation tools meeting
   * Propose first tools meeting on Wednesday, April 7th at 1:00pm Central Time
   * At least monthly or should we meet twice a month?
