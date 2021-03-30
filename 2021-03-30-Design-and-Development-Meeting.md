@@ -12,7 +12,7 @@
   * Potential agenda items
     * SkipTo script
     * SkipTo extension
-    * Future of FAE
+    * Future of FAE and AInspector WCAG
     * Updates to the evaluation library for ARIA 1.2
     * Updates to the evaluation library for WCAG 2.1
     * Updates to the evaluation library to support web components (e.g. "Shadow DOM")
