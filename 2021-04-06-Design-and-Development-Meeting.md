@@ -4,4 +4,4 @@
 
 ## Agenda
 * Update on SkipTo browser extension design and development
-* Proposal for IT Proforum on creating an
+* [Proposal-for-Spring-IT-ProForum] on creating an
