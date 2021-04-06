@@ -18,6 +18,7 @@
 * Equalize Digital
   * Checkers for campus
   * Working on accessibility of Guttenburg
-* 
+* Proposal edited, will try to contact Robert Slater
+
 
   
