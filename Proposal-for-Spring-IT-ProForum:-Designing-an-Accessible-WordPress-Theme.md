@@ -10,7 +10,8 @@ Presentation
 Designing an Accessible WordPress Template
 
 ## Summary (150 words)
-WordPress is a popular Content Management System (CMS) for creating website at the University of Illinois.  This session will talk about how to create an accessible theme for your website, with branding information using the Illinois colors and logos.  
+
+WordPress is a popular Content Management System (CMS) for creating websites at the University of Illinois. This session will describe our experience in creating an accessible theme for the new Accessible IT Group website.  The session will discuss the use of headings and landmarks, the creation of an accessible disclosure menu, adding SkipTo.js for supporting keyboard navigation, keyboard focus styling and adding in third party plugins for managing tables and a calendar.  The disclosure menu and SkipTo.js has been shared for use with the campus template.  The Accessible IT Group website uses the campus CPanel web hosting service.   
 
 ## Details (500 words)
 
