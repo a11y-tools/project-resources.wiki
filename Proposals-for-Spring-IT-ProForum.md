@@ -42,7 +42,7 @@ Participants will learn how to use free and open source tools developed here at 
 ### Details (500 words)
 
 #### Functional Accessibility Evaluator 2.1
-The Functional Accessibility Evaluator (FAE) 2.1 is designed to evaluate the pages of an entire website.  FAE 2.1 uses a server based browser emulator (e.g. HTMLUnit based utility) to generate the same DOM as a desktop browser and the run the OpenAjax Accessibility Evaluation Library on the DOM after “onload” scripting is completed.  FAE 2.1 provides accessibility information on individual pages and summaries across all the pages.   The summaries provide information on how an individual rule or groups of rules (e.g. WCAG Guideline or Rule Category).  It is designed to allow developers and auditors estimate the accessibility of the pages in an entire website to verify implementation of accessibility features or identify areas of the website that need additional work.
+The Functional Accessibility Evaluator (FAE) 2.1 is designed to evaluate the pages of an entire website.  FAE 2.1 uses a server based browser emulator (e.g. HTMLUnit based utility) to generate the same DOM as a desktop browser and the run the OpenAjax Accessibility Evaluation Library on the DOM after “onload” scripting is completed.  FAE 2.1 provides accessibility information on individual pages and summaries across all the pages.   The summaries provide information on how an individual rule or groups of rules (e.g. WCAG Guideline or Rule Category).  It is designed to allow developers and auditors estimate the accessibility of the pages in an entire website to verify implementation of accessibility features or identify areas of the website that need additional work.  The open source web accessibility 
 
 Functional Accessibility Evaluator 2.0
 http://fae.illinois.edu/
@@ -66,5 +66,8 @@ Bookmarklet installation:
 https://accessibility-bookmarklets.org   
 
 ### Learning Outcomes (50 words)
-* Awareness of the W3C Web Content Accessibility Guidelines 2.0 Level A and AA requirements.   
+* Awareness of the W3C Web Content Accessibility Guidelines 2.0 Level A and AA requirements. 
+* How Functional Accessibility Evaluator reports can be used to understand the accessibility of a website.
+* How AInspector WCAG reports can be used to understand the accessibility of a web page.
+* How to use the Accessibility Bookmarklets to help with manual checking for accessibility.   
 * Capabilities of open source tools in auditing and inspecting web accessibility
