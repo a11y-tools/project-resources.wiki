@@ -37,7 +37,7 @@ Presentation
 Open Source Web Accessibility Evaluation Tools
 
 ### Summary (150 words)
-Participants will learn how to use free and open source tools deeloped here at Illinois over the past 16 years to evaluate and understand the accessibility of entire organizations to individual pages based on the requirements of the W3C Web Content Accessibility Guidelines (WCAG) 2.0 Level A and AA requirements.  Participants are encouraged to bring and use their own devices during the presentation to analyze websites and pages of their choice.  The presentation will use the results of participants as a discussion point of how the tools provide information on accessibility and discuss the limits of automated testing.  
+Participants will learn how to use free and open source tools developed here at Illinois over the past 16 years to evaluate and understand the accessibility of entire organizations to individual pages based on the requirements of the W3C Web Content Accessibility Guidelines (WCAG) 2.0 Level A and AA requirements.  Participants are encouraged to bring and use their own devices during the presentation to analyze websites and pages of their choice.  The presentation will use the results of participants as a discussion point of how the tools provide information on accessibility and discuss the limits of automated testing.  
 
 ### Details (500 words)
 
@@ -45,14 +45,11 @@ Participants will learn how to use free and open source tools deeloped here at I
 The Functional Accessibility Evaluator (FAE) 2.1 is designed to evaluate the pages of an entire website.  FAE 2.1 uses a server based browser emulator (e.g. HTMLUnit based utility) to generate the same DOM as a desktop browser and the run the OpenAjax Accessibility Evaluation Library on the DOM after “onload” scripting is completed.  FAE 2.1 provides accessibility information on individual pages and summaries across all the pages.   The summaries provide information on how an individual rule or groups of rules (e.g. WCAG Guideline or Rule Category).  It is designed to allow developers and auditors estimate the accessibility of the pages in an entire website to verify implementation of accessibility features or identify areas of the website that need additional work.
 
 Functional Accessibility Evaluator 2.0
-http://fae20.cita.illinois.edu/
+http://fae.illinois.edu/
 
-#### AInspector Sidebar for Firefox
+#### AInspector WCAG for Firefox
 
-AInspector Sidebar is an add-on to the Firefox browser and allows the live DOM of Firefox to be evaluated for accessibility using the OpenAjax Accessibility Evaluation Library.  This is very important in web applications and application frameworks like Angular.js that dynamically generate HTML content using Javascript.   A top level sidebar view is a summary of rule results, the number of rules that resulted in a violation, warning, manual check or passed based organized by WCAG Guideline or Rule Category (e.g user preference).   Selecting one of the groups (e.g. a specific WCAG Guideline or Rule Category) in the summary view changes the view to the list of rule results associated with the group.  The group view list also can be used to identify the rules that did not apply to the current web page (e.g. a typical page only has 40-50 rules that apply to its content out of over 120 rules in a ruleset).  Selecting a rule result shows the elements (e.g. target resources) in the page that were associated with the rule.  Selecting element level results will highlight the element on the web page, and a button is also available to open the Firefox DOM Inspection tool with the element selected.   The sidebar allows for delayed evaluation to allow users to change the state of content (e.g. opening a mega menu) before the evaluation takes place. 
-
-Get Latest AInspector Build and Documentation
-http://ainspector.github.io  
+AInspector WCAG is an add-on to the Firefox browser and allows the live DOM of Firefox to be evaluated for accessibility using the OpenAjax Accessibility Evaluation Library.  This is very important in web applications and application frameworks like React that dynamically generate HTML content using Javascript.   A top level sidebar view is a summary of rule results, the number of rules that resulted in a violation, warning, manual check or passed based organized by WCAG Guideline or Rule Category (e.g user preference).   Selecting one of the groups (e.g. a specific WCAG Guideline or Rule Category) in the summary view changes the view to the list of rule results associated with the group.  The group view list also can be used to identify the rules that did not apply to the current web page (e.g. a typical page only has 40-50 rules that apply to its content out of over 120 rules in a ruleset).  Selecting a rule result shows the elements (e.g. target resources) in the page that were associated with the rule.  Selecting element level results will highlight the element on the web page.   The sidebar allows for delayed evaluation to allow users to change the state of content (e.g. opening a mega menu) before the evaluation takes place. 
 
 Available from Mozilla Add-on Website 
 https://addons.mozilla.org/en-us/firefox/addon/ainspector-sidebar/ 
@@ -68,10 +65,6 @@ Bookmarklets can be added to any browser to provide visualizations of specific a
 Bookmarklet installation:
 https://accessibility-bookmarklets.org   
 
-
-
 ### Learning Outcomes (50 words)
-* W3C Web Content Accessibility Guidelines 2.1 Level A and AA requirements.   
-* Understand the strengths and weaknesses of automated tools to evaluate accessibility 
-* W3C ARIA Authoring practices for accessible design practices  
+* Awareness of the W3C Web Content Accessibility Guidelines 2.0 Level A and AA requirements.   
 * Capabilities of open source tools in auditing and inspecting web accessibility
