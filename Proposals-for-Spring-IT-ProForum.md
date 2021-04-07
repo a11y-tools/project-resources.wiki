@@ -1,4 +1,4 @@
-## Designing an Accessible WordPress Theme
+## Proposal 1: Designing an Accessible WordPress Theme
 
 ### Format
 Presentation
@@ -24,7 +24,7 @@ WordPress is a popular Content Management System (CMS) for creating websites at 
 * Use of SVG images to support high contrast modes of operating systems.
 * Using `SkipTo.js` to implement bypass blocks with the Illinois theme feature.
 
-## Open Source Web Accessibility Evaluation Tools
+## Proposal 2: Open Source Web Accessibility Evaluation Tools
 
 ### Format
 Presentation
