@@ -4,7 +4,7 @@ Presentation
 ## Presenters
 * Nicholas Hoyt
 * Jon Gunderson
-* Robert Slater (??)
+* Robert Slater
 
 ## Title (12 Words)
 Designing an Accessible WordPress Theme
