@@ -17,7 +17,7 @@ WordPress is a popular Content Management System (CMS) for creating websites at 
 
 ### Details (500 words)
 
-The accessible IT
+The DRES chose WordPress to host information related to the activities and resources of the DRES Accessible IT Group.  The default themes available for WordPress had accessibility issues, so we decided to build our own theme in order to meet our accessibility requirements.   This provided a total control over the most use template files for pages and posts.  Since we   
 
 ### Learning Outcomes (50 words)
 * Use of landmarks and headings.
