@@ -13,7 +13,7 @@ Designing an Accessible WordPress Theme
 
 ### Summary (150 words)
 
-WordPress is a popular Content Management System (CMS) for creating websites at the University of Illinois. This session will describe our experience in creating an accessible WordPress theme for the Accessible IT Group website.  The session will discuss the use of headings and landmarks, the creation of an accessible banner menu, adding SkipTo.js for supporting keyboard navigation, keyboard focus styling and adding in third party plugins for managing tables and a calendar.  The banner menu code, which uses an ARIA disclosure menu pattern, and SkipTo.js has been shared for use with the campus template.  The Accessible IT Group website uses the campus CPanel web hosting service.  We are interested in getting feedback on the design, especially the banner menu for website navigation and SkipTo.js for keyboard support.
+WordPress is a popular Content Management System (CMS) for creating websites at the University of Illinois. This session will describe our experience in creating an accessible WordPress theme for the Accessible IT Group website.  The session will discuss the use of headings and landmarks, the creation of an accessible banner menu, adding SkipTo.js for supporting keyboard navigation, keyboard focus styling and adding in third party plugins for managing tables and a calendar.  The banner menu code, which uses an ARIA disclosure menu pattern, and SkipTo.js has been shared for use with the campus template.  The Accessible IT Group website uses the campus CPanel web hosting service.  We are interested in getting feedback on the design, especially the banner menu for website navigation and SkipTo.js for keyboard support.  
 
 ### Details (500 words)
 
@@ -37,7 +37,7 @@ Presentation
 Open Source Web Accessibility Evaluation Tools
 
 ### Summary (150 words)
-Participants will learn how to use free and open source tools developed here at Illinois over the past 16 years to evaluate and understand the accessibility of entire organizations to individual pages based on the requirements of the W3C Web Content Accessibility Guidelines (WCAG) 2.0 Level A and AA requirements.  Participants are encouraged to bring and use their own devices during the presentation to analyze websites and pages of their choice.  The presentation will use the results of participants as a discussion point of how the tools provide information on accessibility and discuss the limits of automated testing.  
+Participants will learn how to use free and open source tools developed here at Illinois over the past 16 years to evaluate and understand the accessibility of entire organizations to individual pages based on the requirements of the W3C Web Content Accessibility Guidelines (WCAG) 2.0 Level A and AA requirements.  Participants are encouraged to bring and use their own devices during the presentation to analyze websites and pages of their choice.  The presentation will use the results of participants as a discussion point of how the tools provide information on accessibility and discuss the capabilities and limitations of automated testing tools.   The session will demonstrate manual testing for headings and landmarks using the Accessibility Bookmarklets.  Participants will be encouraged to participate in a monthly open source web accessibility user group meeting to ask questions, provide feedback and help plan the next generation of tools.  
 
 ### Details (500 words)
 
