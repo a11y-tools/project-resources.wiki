@@ -30,17 +30,24 @@ The DRES chose WordPress to host a website for information related to the activi
   * Search
   * Navigation: Site Menu
   * Main
-  * Footer
-* On the Post pages have 3 additional landmarks:
+  * Contentinfo
+* On the Post pages have 3 additional landmarks for post navigation:
   * Complementary
   * Navigation: Latest Posts
   * Navigation: Categories
 
 #### Banner Menu and Keyboard Support
-
+* Link and form control focus styling creates a 2px border the current link with focus.
+* The link focus styling is in the CSS, so it is consistent between browsers.
+* The banner menu uses an ARIA disclosure menu pattern to implement keyboard navigation.
+  * SVG images are used to provide an affordance of additional links 
 
 #### Calendar and Table Plug-ins
+* A WordPress plugin is used to manage data tables and feedback to the developer results in fixing an accessibility issue with naming and describing table content.
+* A WordPress plugin is used to support a calendar function, which mostly accessible, the calendar does have some accessibility issues and we are providing feedback to the owner to try to resolve these issues.
 
+#### Accessibility Checker
+* The Accessible IT Group is exploring the use of an accessibility checker from Equalize Digital to help monitor and maintain the accessibility of the website. 
 
 ### Learning Outcomes (50 words)
 * Use of landmarks and headings.
