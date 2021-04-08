@@ -36,11 +36,14 @@ The DRES chose WordPress to host a website for information related to the activi
   * Navigation: Latest Posts
   * Navigation: Categories
 
-#### Banner Menu and Keyboard Support
+#### Keyboard Support Support and Focus Styling
 * Link and form control focus styling creates a 2px border the current link with focus.
 * The link focus styling is in the CSS, so it is consistent between browsers.
+
+#### Banner Menu
 * The banner menu uses an ARIA disclosure menu pattern to implement keyboard navigation.
-  * SVG images are used to provide an affordance of additional links 
+* The menu is responsive at narrow screen widths to high the top level links and use a "Hamburger" menu to show the top level links.
+* SVG images are used to provide an affordance of additional links 
 
 #### Calendar and Table Plug-ins
 * A WordPress plugin is used to manage data tables and feedback to the developer results in fixing an accessibility issue with naming and describing table content.
