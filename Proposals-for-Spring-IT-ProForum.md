@@ -35,6 +35,10 @@ The DRES chose WordPress to host a website for information related to the activi
   * Complementary
   * Navigation: Latest Posts
   * Navigation: Categories
+* H1 heading is used to title the page
+* H2 headings are used for subsections
+* H3 headings are used for subsections and calendar items on the calendar page
+* Headings are also for providing accessible names for tables
 
 #### Keyboard Support Support and Focus Styling
 * Link and form control focus styling creates a 2px border the current link with focus.
