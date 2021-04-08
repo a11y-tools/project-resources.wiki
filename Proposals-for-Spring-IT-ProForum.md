@@ -68,7 +68,7 @@ https://accessibility-bookmarklets.org
 
 ### Learning Outcomes (50 words)
 * Awareness of the W3C Web Content Accessibility Guidelines 2.0 Level A and AA requirements. 
-* How Functional Accessibility Evaluator reports can be used to understand the accessibility of a website.
+* How Functional Accessibility Evaluator (FAE) reports can be used to understand the accessibility of a website.
 * How AInspector WCAG reports can be used to understand the accessibility of a web page.
 * How to use the Accessibility Bookmarklets to help with manual checking for accessibility.   
-* Capabilities of open source tools in auditing and inspecting web accessibility
+* Capabilities and limitations of open source tools in auditing and inspecting web accessibility
