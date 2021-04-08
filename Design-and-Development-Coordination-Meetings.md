@@ -2,7 +2,8 @@
 
 ### April 
 * [Tue 6 April 2021 Design and Development Coordination Meeting](2021-04-06-Design-and-Development-Meeting)
-* [Proposal for Spring IT ProForum](Proposal-for-Spring-IT-ProForum:-Designing-an-Accessible-WordPress-Theme)
+* * [Proposal for Spring IT ProForum](https://github.com/a11y-tools/project-resources/wiki/Proposal-for-Spring-IT-ProForum:-Designing-an-Accessible-WordPress-Theme).
+
 
 ### March 
 * [Tue 30 March 2021 Design and Development Coordination Meeting](2021-03-30-Design-and-Development-Meeting)
