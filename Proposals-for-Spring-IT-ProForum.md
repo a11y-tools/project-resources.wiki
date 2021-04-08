@@ -17,7 +17,30 @@ WordPress is a popular Content Management System (CMS) for creating websites at 
 
 ### Details (500 words)
 
-The DRES chose WordPress to host information related to the activities and resources of the DRES Accessible IT Group.  The default themes available for WordPress had accessibility issues, so we decided to build our own theme in order to meet our accessibility requirements.   This provided a total control over the most use template files for pages and posts.  Since we   
+The DRES chose WordPress to host a website for information related to the activities and resources of the DRES Accessible IT Group.  The default themes available for WordPress had accessibility issues, so we decided to build our own theme in order to meet our accessibility requirements.   This provided a more control over html code for pages and posts.  
+
+#### CSS and Color Contrast
+* SASS is used to modularize styling of block of content on the website and to build our own style.css file for WordPress.
+* We use media queries to adjust styling to common screen widths.
+* Colors for text content were tested to meet the WCAG 2.0 WCAG Level AA and AAA requirements.
+
+#### Landmarks and Headings
+* There are 5 top level landmarks on the main pages:
+  * Banner
+  * Search
+  * Navigation: Site Menu
+  * Main
+  * Footer
+* On the Post pages have 3 additional landmarks:
+  * Complementary
+  * Navigation: Latest Posts
+  * Navigation: Categories
+
+#### Banner Menu and Keyboard Support
+
+
+#### Calendar and Table Plug-ins
+
 
 ### Learning Outcomes (50 words)
 * Use of landmarks and headings.
