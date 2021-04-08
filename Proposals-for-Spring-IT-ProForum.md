@@ -43,11 +43,12 @@ The DRES chose WordPress to host a website for information related to the activi
 #### Keyboard Support Support and Focus Styling
 * Link and form control focus styling creates a 2px border the current link with focus.
 * The link focus styling is in the CSS, so it is consistent between browsers.
+* SkipTo.js is used to support bypass blocks requirement of WCAG 2.1 and provides a menu of selected landmarks and headings on the page.
 
 #### Banner Menu
 * The banner menu uses an ARIA disclosure menu pattern to implement keyboard navigation.
 * The menu is responsive at narrow screen widths to high the top level links and use a "Hamburger" menu to show the top level links.
-* SVG images are used to provide an affordance of additional links 
+* SVG images are used to provide an affordance of additional links.
 
 #### Calendar and Table Plug-ins
 * A WordPress plugin is used to manage data tables and feedback to the developer results in fixing an accessibility issue with naming and describing table content.
@@ -55,6 +56,9 @@ The DRES chose WordPress to host a website for information related to the activi
 
 #### Accessibility Checker
 * The Accessible IT Group is exploring the use of an accessibility checker from Equalize Digital to help monitor and maintain the accessibility of the website. 
+
+#### Campus Template
+* SKipTo.js and banner menu code were contributed to the campus WordPress template.
 
 ### Learning Outcomes (50 words)
 * Use of landmarks and headings.
