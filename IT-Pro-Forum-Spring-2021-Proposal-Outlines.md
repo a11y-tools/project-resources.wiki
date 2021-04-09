@@ -22,7 +22,9 @@ Participants will be encouraged to participate in a monthly open source web acce
 
 The Functional Accessibility Evaluator (FAE) 2.1 is designed to evaluate the pages of an entire website. FAE 2.1 uses a server based browser emulator (e.g. HTMLUnit based utility) to generate the same DOM as a desktop browser and then run the OpenAjax Accessibility Evaluation Library on the DOM after “onload” scripting is completed.
 
-FAE 2.1 provides accessibility information on individual pages and summaries across all of the pages in the website. The summaries provide evaluation results at the individual rule level as well as for various groupings of rules (e.g. WCAG Guideline or Rule Category). It is designed to allow developers and auditors to estimate the accessibility of the pages in an entire website to verify implementation of accessibility features or identify areas of the website that need additional work.
+FAE 2.1 provides accessibility information on individual pages and summaries across all of the pages in the website. The summaries provide evaluation results at the individual rule level as well as for various groupings of rules (e.g. WCAG Guidelines or Rule Categories). These results are not limited to programmatic evaluation of Pass or Fail, but also include Manual Check recommendations and guidance.
+
+It is designed to allow developers and auditors to estimate the accessibility of the pages in an entire website to verify implementation of accessibility features or identify areas of the website that need additional work.
 
 Functional Accessibility Evaluator 2.1: http://fae.illinois.edu/
 
