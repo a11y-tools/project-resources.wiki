@@ -28,6 +28,8 @@ Broadly speaking, FAE is designed to allow developers and auditors to estimate t
 
 Functional Accessibility Evaluator 2.1: http://fae.illinois.edu/
 
+More information about the Open Source Web Accessibility Tools User Group can be found at: https://accessibleit.disability.illinois.edu/open-source-tools-user-group/
+
 #### Introduction
 
 #### Functional Accessibility Evaluator 2.1
