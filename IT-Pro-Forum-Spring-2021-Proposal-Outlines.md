@@ -30,6 +30,8 @@ Functional Accessibility Evaluator 2.1: http://fae.illinois.edu/
 
 More information about the Open Source Web Accessibility Tools User Group can be found at: https://accessibleit.disability.illinois.edu/open-source-tools-user-group/
 
+### Presentation Outline
+
 #### Introduction
 
 #### Functional Accessibility Evaluator 2.1
@@ -49,10 +51,15 @@ Participants are encouraged to bring and use their own laptop computer during th
 
 The session will also demonstrate manual testing for headings and landmarks using the Accessibility Bookmarklets. Participants will be encouraged to participate in a monthly open source web accessibility tools user group meeting to ask questions, provide feedback on current tools and help plan the next generation of tools developed here at Illinois.
 
-### Introduction
+### Details
 
-### AInspector WCAG for Firefox
+### Presentation Outline
 
-### Accessibility Bookmarklets
+#### Introduction
+
+#### AInspector WCAG for Firefox
+
+#### Accessibility Bookmarklets
+
 
 ### Open Source Web Accessibility Tools Group
