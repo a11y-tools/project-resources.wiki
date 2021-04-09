@@ -30,6 +30,12 @@ Functional Accessibility Evaluator 2.1: http://fae.illinois.edu/
 
 More information about the Open Source Web Accessibility Tools User Group can be found at: https://accessibleit.disability.illinois.edu/open-source-tools-user-group/
 
+### Learning Outcomes (50 words)
+
+* Awareness of the W3C Web Content Accessibility Guidelines 2.0 Level A and AA requirements.
+* How Functional Accessibility Evaluator (FAE) reports can be used to understand the accessibility of a website.
+* Capabilities and limitations of open source tools in auditing and inspecting web accessibility
+
 ### Presentation Outline
 
 #### Introduction
@@ -38,10 +44,7 @@ More information about the Open Source Web Accessibility Tools User Group can be
 
 #### Open Source Web Accessibility Tools Group
 
-
-
 ## Using AInspector WCAG and Bookmarklets for Web Page Evaluation
-
 
 ### Summary
 
@@ -73,6 +76,15 @@ Bookmarklets can be added to any browser to provide visualizations of specific a
 * Images
 * Forms
 
+Accessibility Bookmarklets installation: https://accessibility-bookmarklets.org
+
+### Learning Outcomes (50 words)
+
+* Awareness of the W3C Web Content Accessibility Guidelines 2.0 Level A and AA requirements.
+* How AInspector WCAG reports can be used to understand the accessibility of a web page.
+* How to use the Accessibility Bookmarklets to help with manual checking for accessibility.
+* Capabilities and limitations of open source tools in auditing and inspecting web accessibility
+
 ### Presentation Outline
 
 #### Introduction
@@ -81,5 +93,4 @@ Bookmarklets can be added to any browser to provide visualizations of specific a
 
 #### Accessibility Bookmarklets
 
-
-### Open Source Web Accessibility Tools Group
+#### Open Source Web Accessibility Tools Group
