@@ -34,7 +34,7 @@ More information about the Open Source Web Accessibility Tools User Group can be
 
 * Awareness of the W3C Web Content Accessibility Guidelines 2.0 Level A and AA requirements.
 * How Functional Accessibility Evaluator (FAE) reports can be used to understand the accessibility of a website.
-* Capabilities and limitations of open source tools in auditing and inspecting web accessibility
+* Capabilities and limitations of open source tools in auditing and inspecting web accessibility.
 
 ### Presentation Outline
 
@@ -83,7 +83,7 @@ Accessibility Bookmarklets installation: https://accessibility-bookmarklets.org
 * Awareness of the W3C Web Content Accessibility Guidelines 2.0 Level A and AA requirements.
 * How AInspector WCAG reports can be used to understand the accessibility of a web page.
 * How to use the Accessibility Bookmarklets to help with manual checking for accessibility.
-* Capabilities and limitations of open source tools in auditing and inspecting web accessibility
+* Capabilities and limitations of open source tools in auditing and inspecting web accessibility.
 
 ### Presentation Outline
 
