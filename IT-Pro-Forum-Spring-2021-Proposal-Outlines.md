@@ -67,7 +67,7 @@ Available from Mozilla Add-on Website https://addons.mozilla.org/en-us/firefox/a
 
 #### Accessibility Bookmarklets
 
-Bookmarklets can be added to any browser to provide visualizations of specific accessibility information that can helps people understand the functional accessibility of a web page by making hidden accessibility information visible to sighted web developers. Current Bookmarklets include:
+Bookmarklets can be added to any browser to provide visualizations of specific accessibility information that can help people understand the functional accessibility of a web page by making hidden accessibility information visible to sighted web developers. Current Bookmarklets include:
 
 * ARIA Landmarks
 * Headings (H1-H6)
