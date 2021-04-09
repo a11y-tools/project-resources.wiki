@@ -26,7 +26,7 @@ We are interested in getting feedback on the design, especially the banner menu 
 The DRES chose WordPress to host a website for information related to the activities and resources of the DRES Accessible IT Group.  The default themes available for WordPress had accessibility issues, so we decided to build our own theme in order to meet our accessibility requirements.   This provided a more control over html code for pages and posts.  
 
 #### CSS and Color Contrast
-* Sass is used to modularize styling of block of content on the website and to build our own style.css file for WordPress.
+* Sass is used to modularize the styling of blocks of content on the website and to build our own style.css file for the WordPress theme.
 * We use media queries to adjust styling to common screen widths.
 * Colors for text content were tested to meet the WCAG 2.0 WCAG Level AA and AAA requirements.
 
