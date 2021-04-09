@@ -1,4 +1,4 @@
-## Using FAE for Website Evaluation
+## Using FAE for Website Accessibility Evaluation
 
 ### Format
 Presentation
@@ -8,9 +8,15 @@ Presentation
 * Nicholas Hoyt
 
 ### Title (12 Words)
-Using FAE for Website Evaluation
+Using FAE for Website Accessibility Evaluation
 
 ### Summary
+
+Participants will learn how to use free and open source tools, developed here at Illinois over the past 16 years, to evaluate and understand the accessibility of entire websites, based on the requirements of the W3C Web Content Accessibility Guidelines (WCAG) 2.0 Level A and AA requirements.
+
+Participants are encouraged to bring and use their own devices during the presentation to analyze websites of their choice. The presentation will use the results of participants' evaluations to discuss how the tools provide information on accessibility as well as their capabilities and limitations.
+
+Participants will be encouraged to participate in a monthly open source web accessibility tools user group meeting to ask questions, provide feedback and help plan the next generation of tools developed here at Illinois.
 
 ### Details
 
