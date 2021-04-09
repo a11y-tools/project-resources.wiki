@@ -71,3 +71,4 @@ The DRES chose WordPress to host a website for information related to the activi
 * Accessible banner menu design and code.
 * Use of SVG images to support high contrast modes of operating systems.
 * Using `SkipTo.js` to implement bypass blocks with the Illinois theme feature.
+* Working with third-party WordPress plugin developers to improve accessibility.
