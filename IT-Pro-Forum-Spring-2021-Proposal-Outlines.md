@@ -4,9 +4,16 @@
 
 ### Functional Accessibility Evaluator 2.1
 
+### Open Source Web Accessibility Tools Group
+
+
+
+## Using AInspector WCAG and Bookmarklets for Web Page Evaluation
+
+### Introduction
+
 ### AInspector WCAG for Firefox
 
 ### Accessibility Bookmarklets
 
-
-## Using AInspector WCAG and Bookmarklets for Web Page Evaluation
+### Open Source Web Accessibility Tools Group
