@@ -53,6 +53,22 @@ The session will also demonstrate manual testing for headings and landmarks usin
 
 ### Details
 
+#### AInspector WCAG for Firefox
+
+AInspector WCAG is a Firefox extension to evaluate the live DOM using the OpenAjax Accessibility Evaluation Library. It is very important to evaluate the live DOM in web applications and application frameworks like React since DOM can change based on user input or external events without reloading the page. A top level sidebar view is a summary of rule results, the number of rules that resulted in a violation, warning, manual check or passed based organized by WCAG Guideline or Rule Category (e.g user preference). Selecting one of the groups (e.g. a specific WCAG Guideline or Rule Category) in the summary view changes the view to the list of rule results associated with the group. The group view list also can be used to identify the rules that did not apply to the current web page (e.g. a typical page only has 40-50 rules that apply to its content out of over 120 rules in a ruleset). Selecting a rule result shows the elements (e.g. target resources) in the page that were associated with the rule. Selecting element level results will highlight the element on the web page. The sidebar allows for delayed evaluation to allow users to change the state of content (e.g. opening a mega menu) before the evaluation takes place.
+
+Available from Mozilla Add-on Website https://addons.mozilla.org/en-us/firefox/addon/ainspector-wcag/
+
+#### Accessibility Bookmarklets
+
+Bookmarklets can be added to any browser to provide visualizations of specific accessibility information that can helps people understand the functional accessibility of a web page by making hidden accessibility information visible to sighted web developers. Current Bookmarklets include:
+
+* ARIA Landmarks
+* Headings (H1-H6)
+* Lists
+* Images
+* Forms
+
 ### Presentation Outline
 
 #### Introduction
