@@ -19,4 +19,6 @@
   * 
 
 ## Miscellaneous Questions
-* combobox using datalist element: [MDN: datalist Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/datalist)
+* combobox using datalist element
+    * [MDN: datalist Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/datalist)
+    * [ARIA APG combobox examples](https://www.w3.org/TR/wai-aria-practices/examples/combobox/aria1.1pattern/listbox-combo.html)
