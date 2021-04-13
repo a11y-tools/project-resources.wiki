@@ -17,3 +17,6 @@
 * Current limits on what FAE can do
   * URL are not static
   * 
+
+## Miscellaneous Questions
+* combobox using datalist element: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/datalist
