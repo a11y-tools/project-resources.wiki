@@ -19,4 +19,4 @@
   * 
 
 ## Miscellaneous Questions
-* combobox using datalist element: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/datalist
+* combobox using datalist element: [MDN: datalist Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/datalist)
