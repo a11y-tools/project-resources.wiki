@@ -4,7 +4,7 @@
 
 ## Agenda
 * Additions or changes to the agenda.
-* Working remotely
+* Space issue at DRES and long term remote working
 * Attending explore with Hadi today on web components
 * IT Pro Forum proposed accessibility track on second day
 * Agenda for Open Source Web Accessibility Tools meeting on April 14th.
