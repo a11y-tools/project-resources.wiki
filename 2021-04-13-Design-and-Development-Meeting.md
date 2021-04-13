@@ -12,4 +12,6 @@
 * Update on SkipTo browser extension design and development.
 
 ## Open Source Web Accessibility Tools Agenda
+* Looking to the future
+* What tools are people using and what they like about them
 * 
