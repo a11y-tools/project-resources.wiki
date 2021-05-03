@@ -9,5 +9,5 @@
   * Will work on some ARIA Authoring Practices examples
 * Moving OpenAjax library to GitHub
   * Issues with moving history of just part of the SVN repository
-  * Checked out the latest code to [a11y-evaluation-library](https://github.com/ainspector/a11y-evaluation-library/)
+  * [GitHub repository of latest code a11y-evaluation-library](https://github.com/ainspector/a11y-evaluation-library/)
 * Updates to SkipTo extension
