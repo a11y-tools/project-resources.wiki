@@ -5,10 +5,11 @@
 ## Agenda
 * Annual report and scheduling annual review
 * WordPress Breadcrumb plugin for AITG website 
-* Updates to SkipTo extension
+* Updated to SkipTo script
   * `font-family` option
   * `font-size` option
   * Updated documentation
+* Updates to SkipTo extension
 * Next steps for SKipTo extension
   * Adding to Firefox and Chrome extension sites
   * Creating a short 2-3 minute video to demonstrate features
