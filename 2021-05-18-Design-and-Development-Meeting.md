@@ -17,5 +17,5 @@
 
 ## Notes
 * SkipTo script bug with using letter shortcuts
-* Discussed changes to the SkipTo extension, updated color for heading levels
+* Discussed changes to the SkipTo extension, updated color for heading level tags
 
