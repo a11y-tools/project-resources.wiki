@@ -10,7 +10,7 @@
   * `font-size` option
   * Updated documentation
 * Updates to SkipTo extension
-* Next steps for SKipTo extension
+* Next steps for SkipTo extension
   * Adding to Firefox and Chrome extension sites
   * Creating a short 2-3 minute video to demonstrate features
   * Using [SkipTo WordPress Website](https://skipto.disability.illinois.edu/) to start documenting the script and extension, with a consideration for the future web component.
