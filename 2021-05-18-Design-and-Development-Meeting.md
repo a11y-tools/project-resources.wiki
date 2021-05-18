@@ -5,7 +5,7 @@
 ## Agenda
 * Annual report and scheduling annual review
 * WordPress Breadcrumb plugin for AITG website 
-* Updated to SkipTo script
+* Updated to [SkipTo script](https://github.com/a11y-tools/skipto/blob/master/README.md)
   * `font-family` option
   * `font-size` option
   * Updated documentation
