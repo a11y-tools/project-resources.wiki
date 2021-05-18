@@ -18,4 +18,7 @@
 ## Notes
 * SkipTo script bug with using letter shortcuts
 * Discussed changes to the SkipTo extension, updated color for heading level tags
+* Next steps for chrome extension
+  * Setup chrome account
+  * 
 
