@@ -20,5 +20,8 @@
 * Discussed changes to the SkipTo extension, updated color for heading level tags
 * Next steps for chrome extension
   * Setup chrome account
-  * 
+  * Look at creating short video of using the extension
+* Breadcrumbs
+  * Add to dev sit
+  * Use sans-serif font
 
