@@ -7,8 +7,7 @@
 ### Overview
 
 * Markup skeleton
-* Color palette
-* Focus styling
+* Color contrast
 * Disclosure menu
 * Bypass blocks (e.g. Skipto)
 
@@ -25,7 +24,8 @@
 
 * Color palette: [University of Illinois Design | Branding](https://marketing.illinois.edu/brand/design)
 
-From WebAIM: 
+[WebAIM Color Contrast Checker](https://webaim.org/resources/contrastchecker/) 
+
 WCAG 2.0 level AA requires a contrast ratio of at least 4.5:1 for normal text and 3:1 for large text. WCAG 2.1 requires a contrast ratio of at least 3:1 for graphics and user interface components (such as form input borders). WCAG Level AAA requires a contrast ratio of at least 7:1 for normal text and 4.5:1 for large text.
 
 How we meet CCR
