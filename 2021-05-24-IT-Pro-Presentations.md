@@ -30,12 +30,12 @@ WCAG 2.0 level AA requires a contrast ratio of at least 4.5:1 for normal text an
 
 How we meet CCR
 * Defaults
-    * white on blue (14.5 : 1)
-    * calendar: gray background with dark text
-    * footer: move focus to link (light blue background)
+    * white on blue (14.5:1)
+    * calendar: gray background with dark text (15.3:1)
+    * footer: move focus to link (light blue background) (12.99:1)
 
 * Focus styling
-    * illini-orange and illini-blue (4.55 : 1)
+    * illini-orange and illini-blue (4.55:1)
 
 * High contrast support: use of SVG images
     * Search icon
