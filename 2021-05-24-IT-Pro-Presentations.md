@@ -4,6 +4,8 @@
 
 ## Designing an Accessible WordPress Theme
 
+[Draft presentation for IT Pro](https://accessibleit.disability.illinois.edu/presentations/2021-06-itpro-wordpress/index.html)
+
 ### Overview
 
 * Markup skeleton
