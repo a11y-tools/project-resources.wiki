@@ -18,7 +18,7 @@
     * header with banner menu
     * three-column layout
     * main element with H1
-    * sidebar with blog post menu
+    * sidebar (aside) with blog post menu
     * footer (contentinfo links)
 
 ### Color Palette
