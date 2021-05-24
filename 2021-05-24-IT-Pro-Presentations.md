@@ -22,8 +22,7 @@
     * footer (contentinfo) links
 
 ### Color Palette
-
-University of Illinois page: URL
+(https://marketing.illinois.edu/brand/design) [University of Illinois Design | Branding]
 
 * High contrast support: use of SVG images
     * Search icon
