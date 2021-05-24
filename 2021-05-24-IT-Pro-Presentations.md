@@ -29,11 +29,12 @@
     * calendar: gray background with dark text
     * footer: move focus to link (light blue background)
 
+* Focus Styling
+    * illini-orange and illini-blue
+
 * High contrast support: use of SVG images
     * Search icon
     * Menu button arrow icons
-
-### Focus Styling
 
 ### Disclosure Menu
 
