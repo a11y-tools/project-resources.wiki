@@ -34,7 +34,7 @@ How we meet CCR
     * calendar: gray background with dark text
     * footer: move focus to link (light blue background)
 * Focus styling
-    * illini-orange and illini-blue
+    * illini-orange and illini-blue (4.55:1)
 
 * High contrast support: use of SVG images
     * Search icon
