@@ -14,6 +14,12 @@
 
 ### Markup Skeleton
 
+* HTML tags for
+    * header with banner menu
+    * three-column layout
+    * main element with H1
+    * sidebar with blog post menu
+
 ### Color Palette
 
 ### Focus Styling
