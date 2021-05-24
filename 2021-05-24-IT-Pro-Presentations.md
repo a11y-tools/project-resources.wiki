@@ -24,6 +24,11 @@
 ### Color Palette
 [University of Illinois Design | Branding](https://marketing.illinois.edu/brand/design)
 
+* Color contrast
+    * white on blue
+    * calendar: gray background with dark text
+    * footer: move focus to link (light blue background)
+
 * High contrast support: use of SVG images
     * Search icon
     * Menu button arrow icons
