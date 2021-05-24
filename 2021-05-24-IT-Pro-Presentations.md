@@ -19,9 +19,15 @@
     * three-column layout
     * main element with H1
     * sidebar (aside) with blog post menu
-    * footer (contentinfo links)
+    * footer (contentinfo) links
 
 ### Color Palette
+
+University of Illinois page: URL
+
+* High contrast support: use of SVG images
+    * Search icon
+    * Menu button arrow icons
 
 ### Focus Styling
 
