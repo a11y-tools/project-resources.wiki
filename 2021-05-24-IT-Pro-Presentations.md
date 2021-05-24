@@ -21,15 +21,19 @@
     * sidebar (aside) with blog post menu
     * footer (contentinfo) links
 
-### Color Palette
-[University of Illinois Design | Branding](https://marketing.illinois.edu/brand/design)
+### Color Contrast
 
-* Color contrast
+* Color palette: [University of Illinois Design | Branding](https://marketing.illinois.edu/brand/design)
+
+From WebAIM: 
+WCAG 2.0 level AA requires a contrast ratio of at least 4.5:1 for normal text and 3:1 for large text. WCAG 2.1 requires a contrast ratio of at least 3:1 for graphics and user interface components (such as form input borders). WCAG Level AAA requires a contrast ratio of at least 7:1 for normal text and 4.5:1 for large text.
+
+How we meet CCR
+* Defaults
     * white on blue
     * calendar: gray background with dark text
     * footer: move focus to link (light blue background)
-
-* Focus Styling
+* Focus styling
     * illini-orange and illini-blue
 
 * High contrast support: use of SVG images
