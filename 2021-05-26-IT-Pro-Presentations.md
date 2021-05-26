@@ -30,11 +30,20 @@ Text Colors
 #### Accessible SVG Images
 
 1. Applies to *inline* SVG images
-1. `currentColor`: CSS value specified as attribute value of inline SVG
+1. `currentColor` CSS value specified on `stroke` or `fill` attribute of inline SVG image
 
-Under certain conditions (relatively simple SVG graphic with only a few colors — mainly foreground and background, and the image is used an interface component, i.e., something users interact with), using `currentColor` can be advantageous.
+Under certain conditions (relatively simple SVG graphic with only a few colors — mainly foreground and background, and the image is something users interact with), using `currentColor` can be advantageous.
 
-In our case, the search button icon and the `chevron` images used as indicators in menu buttons and links met these requirements.
+In our case, the search button icon and the `chevron` images in menu buttons and menu links met these requirements.
+
+`<svg ...>
+  <title>Search</title>
+  ...
+  <circle stroke="currentColor" ...></circle>
+  ...
+ </svg>`
+
+
 
 When an SVG image is used as a user interface component, if you specify the foreground color (usually 'stroke' or 'fill') as 'currentColor', it will inherit its color value from its nearest ancestor (in our case, the 'button' element).
 
