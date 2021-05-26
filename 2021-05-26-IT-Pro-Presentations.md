@@ -43,7 +43,7 @@ The `currentColor` value means that the color is inherited from its closest ance
   <title>Search</title>
   ...
     <circle stroke="currentColor" ...></circle>
-    <rect fill="currentColor"
+    <rect fill="currentColor" ...></rect>
   ...
  </svg>
 ```
