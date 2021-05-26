@@ -36,6 +36,11 @@ Under certain conditions (relatively simple SVG graphic with only a few colors â
 
 In our case, the search button icon and the `chevron` images in menu buttons meet these requirements. The background color is unspecified for these images (i.e. transparent, picks up the color of its parent).
 
+For example, the SVG search button icon (magnifying glass) is specified as the content of the `button` element, and its colors are:
+* `color: $white`
+* `background-color: $illini-blue`
+
+
 The `currentColor` value means that the foreground color is inherited from `color` value of its closest ancestor (e.g. parent element).
 
 ```
@@ -50,13 +55,3 @@ The `currentColor` value means that the foreground color is inherited from `colo
 For these images, when high contrast mode is used and a color scheme is chosen that inverts the colors on the page, the background color will appear to change as it would with any type of image with a transparent background (e.g. PNG).
 
 However, because the foreground color for these images is specified as `currentColor`, it will inherit the new foreground color of the HCM scheme.
-
-Search button icon (magnifying glass)
-
-'button' element
-* `color: $white`
-* `background-color: $illini-blue`
-
-'svg' image element
-* `circle stroke="currentColor"`
-* `rect fill="currentColor"`
