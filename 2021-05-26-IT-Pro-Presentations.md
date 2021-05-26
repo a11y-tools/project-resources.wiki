@@ -40,9 +40,7 @@ For example, the SVG search button icon (magnifying glass) is specified as the c
 * `color: $white`
 * `background-color: $illini-blue`
 
-
-The `currentColor` value means that the foreground color is inherited from `color` value of its closest ancestor (e.g. parent element).
-
+The relevant parts of the search icon SVG:
 ```
 <svg ...>
   <title>Search</title>
@@ -52,6 +50,9 @@ The `currentColor` value means that the foreground color is inherited from `colo
   ...
  </svg>
 ```
+
+The `currentColor` value means that the foreground color is inherited from `color` value of its closest ancestor (e.g. parent element).
+
 For these images, when high contrast mode is used and a color scheme is chosen that inverts the colors on the page, the background color will appear to change as it would with any type of image with a transparent background (e.g. PNG).
 
 However, because the foreground color for these images is specified as `currentColor`, it will inherit the new foreground color of the HCM scheme.
