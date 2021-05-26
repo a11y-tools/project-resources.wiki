@@ -34,7 +34,9 @@ Text Colors
 
 Under certain conditions (relatively simple SVG graphic with only a few colors — mainly foreground and background, and the image is something users interact with), using `currentColor` can be advantageous.
 
-In our case, the search button icon and the `chevron` images in menu buttons and menu links met these requirements.
+In our case, the search button icon and the `chevron` images in menu buttons and menu links met these requirements. The background color is unspecified for these images (i.e. transparent, picks up the color of its parent).
+
+The `currentColor` value means that the color is inherited from its closest ancestor (e.g. parent element).
 
 ```
 <svg ...>
@@ -44,7 +46,9 @@ In our case, the search button icon and the `chevron` images in menu buttons and
   ...
  </svg>
 ```
+When high contrast mode is used and a color scheme is chosen that inverts the colors on the page, the background color will appear to change as it would with any type of image with a transparent background (e.g. PNG).
 
+Because the foreground color for these images is specified as `currentColor`, it will inherit the new foreground color of the HCM scheme.
 
 
 When an SVG image is used as a user interface component, if you specify the foreground color (usually 'stroke' or 'fill') as 'currentColor', it will inherit its color value from its nearest ancestor (in our case, the 'button' element).
