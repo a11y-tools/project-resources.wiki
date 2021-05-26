@@ -27,10 +27,12 @@ Text Colors
 
 ### SVG and High Contrast Mode
 
-When the foreground (usually 'stroke') color is specified as 'currentColor', the SVG image will inherit the foreground color from its nearest ancestor.
+When the foreground (usually 'stroke' or 'fill') color is specified as 'currentColor', the SVG image will inherit the foreground color from its nearest ancestor.
 
 The utility of doing this pays off in high contrast mode. If the operating systems inverts the colors, for example from white and dark blue background to dark color on white background, the image renders correctly.
 
+Search button icon (magnifying glass)
+
 * `background-color: $illini-blue`
-* `circle fill="currentColor"`
+* `circle stroke="currentColor"`
 * `rect fill="currentColor"`
