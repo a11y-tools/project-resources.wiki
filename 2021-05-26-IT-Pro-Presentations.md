@@ -53,8 +53,8 @@ The relevant parts of the search icon SVG:
 
 The `currentColor` value means that the foreground color is inherited from `color` value of its closest ancestor (e.g. parent element).
 
-The background color is unspecified, effectively making it transparent so that i picks up the color of its parent.
+The background color is unspecified, effectively making it transparent so that it picks up the color of its parent.
 
-For these images, when high contrast mode is used and a color scheme is chosen that inverts the colors on the page, the background color will appear to change as it would with any type of image with a transparent background (e.g. PNG).
+For this image, when high contrast mode is used and a color scheme is chosen that inverts the colors on the page, the background color will appear to change as it would with any type of image with a transparent background (e.g. PNG).
 
-However, because the foreground color for these images is specified as `currentColor`, it will inherit the new foreground color of the HCM scheme.
+However, because the foreground color for these images is specified as `currentColor`, it will inherit the new foreground color of the HCM scheme (unlike its PNG counterpart).
