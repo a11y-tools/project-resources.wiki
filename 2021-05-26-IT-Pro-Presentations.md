@@ -42,13 +42,14 @@ The `currentColor` value means that the color is inherited from its closest ance
 <svg ...>
   <title>Search</title>
   ...
-  <circle stroke="currentColor" ...></circle>
+    <circle stroke="currentColor" ...></circle>
+    <rect fill="currentColor"
   ...
  </svg>
 ```
-When high contrast mode is used and a color scheme is chosen that inverts the colors on the page, the background color of the image will appear to change as it would with any type of image with a transparent background (e.g. PNG).
+For these images, when high contrast mode is used and a color scheme is chosen that inverts the colors on the page, the background color will appear to change as it would with any type of image with a transparent background (e.g. PNG).
 
-Because the foreground color for these images is specified as `currentColor`, it will inherit the new foreground color of the HCM scheme.
+However, because the foreground color for these images is specified as `currentColor`, it will inherit the new foreground color of the HCM scheme.
 
 Search button icon (magnifying glass)
 
