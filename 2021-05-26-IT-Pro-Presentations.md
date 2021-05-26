@@ -11,7 +11,7 @@
 
 ### Color Palette
 
-Using [Color | Design | Brand | Office of Strategic Marketing and Branding | University of Illinois Urbana-Champaign](https://marketing.illinois.edu/brand/design/color)
+Using the color palette specified at [Color | Design | Brand | Office of Strategic Marketing and Branding | University of Illinois Urbana-Champaign](https://marketing.illinois.edu/brand/design/color).
 
 Primary Colors
 * Illini Blue: #13294b
