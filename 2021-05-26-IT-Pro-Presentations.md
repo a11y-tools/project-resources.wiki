@@ -36,12 +36,14 @@ Under certain conditions (relatively simple SVG graphic with only a few colors â
 
 In our case, the search button icon and the `chevron` images in menu buttons and menu links met these requirements.
 
-`<svg ...>
+```
+<svg ...>
   <title>Search</title>
   ...
   <circle stroke="currentColor" ...></circle>
   ...
- </svg>`
+ </svg>
+```
 
 
 
