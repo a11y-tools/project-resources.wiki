@@ -33,6 +33,10 @@ The utility of doing this pays off in high contrast mode. If the operating syste
 
 Search button icon (magnifying glass)
 
+'button' element
+* `color: $white`
 * `background-color: $illini-blue`
+
+'svg' image element
 * `circle stroke="currentColor"`
 * `rect fill="currentColor"`
