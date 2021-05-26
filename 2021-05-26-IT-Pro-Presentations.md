@@ -30,3 +30,7 @@ Text Colors
 When the foreground (usually 'stroke') color is specified as 'currentColor', the SVG image will inherit the foreground color from its nearest ancestor.
 
 The utility of doing this pays off in high contrast mode. If the operating systems inverts the colors, for example from white and dark blue background to dark color on white background, the image renders correctly.
+
+* `background-color: $illini-blue`
+* `circle fill="currentColor"`
+* `rect fill="currentColor"`
