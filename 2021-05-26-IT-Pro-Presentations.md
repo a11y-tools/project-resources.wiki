@@ -29,7 +29,7 @@ Text Colors
 
 #### Accessible SVG Images
 
-When an SVG image is used as a user interface component, if you specify the foreground color (usually 'stroke' or 'fill') as 'currentColor', it will inherit the color value from its nearest ancestor (in our case, the 'button' element).
+When an SVG image is used as a user interface component, if you specify the foreground color (usually 'stroke' or 'fill') as 'currentColor', it will inherit its color value from its nearest ancestor (in our case, the 'button' element).
 
 The utility of doing this pays off in high contrast mode. If the operating systems inverts the colors, for example from 'white foreground on dark background' to 'dark foreground on white background', the SVG image renders correctly.
 
