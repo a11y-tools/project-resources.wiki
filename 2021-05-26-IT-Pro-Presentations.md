@@ -36,7 +36,7 @@ Under certain conditions (relatively simple SVG graphic with only a few colors â
 
 In our case, the search button icon and the `chevron` images in menu buttons meet these requirements. The background color is unspecified for these images (i.e. transparent, picks up the color of its parent).
 
-The `currentColor` value means that the color is inherited from its closest ancestor (e.g. parent element).
+The `currentColor` value means that the foreground color is inherited from `color` value of its closest ancestor (e.g. parent element).
 
 ```
 <svg ...>
