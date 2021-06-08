@@ -9,4 +9,5 @@
   * Ping Christy about Spanish
 * SkipTo updates
   * New icon
+  * Update release notes
 * SkipTo submission
