@@ -5,5 +5,5 @@
 ## Agenda
 * SkipTo translations
 * SkipTo updates
-  * icon
+  * New icon
 * SkipTo submission
