@@ -1,5 +1,8 @@
 ## 2021
 
+### June 
+* [Wed 8 June 2021 IT Pro Presentations](2021-06-08-IT-Pro-Presentations)
+
 ### May 
 * [Wed 26 May 2021 IT Pro Presentations](2021-05-26-IT-Pro-Presentations)
 * [Mon 24 May 2021 IT Pro Presentations](2021-05-24-IT-Pro-Presentations)
