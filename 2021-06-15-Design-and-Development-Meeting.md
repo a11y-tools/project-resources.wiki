@@ -19,4 +19,9 @@
 * Soliciting Skip To extension reviews before extensive announcements.
 * Bread crumb/Sand trail feature for the AITG website.
 
- 
+## Notes
+
+### Ideas for renaming SkipTo
+1. SkipTo Outline
+1. SkipTo Menu
+1. Landmarks and Headings
