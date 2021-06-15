@@ -3,6 +3,7 @@
 * Jon Gunderson
 
 ## Agenda
+* Update on annual review
 * SkipTo translations status:
   * Jemma is working on Korean
   * Ping Hadi about German and Farsi
