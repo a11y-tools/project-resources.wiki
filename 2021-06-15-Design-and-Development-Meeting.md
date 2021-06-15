@@ -26,3 +26,6 @@
 1. SkipTo Menu
 1. Landmarks and Headings
 1. SkipTo Landmarks and Headings
+1. Landmarks and Headings Menu
+1. Landmarks and Headings Outline
+
