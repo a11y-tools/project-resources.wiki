@@ -25,3 +25,4 @@
 1. SkipTo Outline
 1. SkipTo Menu
 1. Landmarks and Headings
+1. SkipTo Landmarks and Headings
