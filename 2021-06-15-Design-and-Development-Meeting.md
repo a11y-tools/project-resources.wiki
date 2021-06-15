@@ -6,7 +6,7 @@
 * SkipTo translations status:
   * Jemma is working on Korean
   * Ping Hadi about German and Farsi
-  * Ping Christy about Spanish
+  * Christy Spanish translation
 * Consideration of a change to the SkipTo shortcut key
   * Possibility of using ALT+2 (for Windows/Linux) and Command+2 for (macOS)
   * Reasons for the change:
