@@ -15,6 +15,7 @@
     1. One less modifier key to press, which would help some people with movement impairments.
     1. The "2" maybe easier to remember for "Skip To", since the "2" is a homophone with "To".
     1. The "Jump To" script for the ARIA Authoring Practices is being changed to use a scripted ALT+0 and Command+0, rather than accesskey for activation.
+* Updating overview to discuss importance to accessibility 
 * Soliciting Skip To extension reviews before extensive announcements
 
  
