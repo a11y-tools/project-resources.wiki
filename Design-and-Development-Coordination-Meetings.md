@@ -1,8 +1,8 @@
 ## 2021
 
 ### June 
-* [Tue 8 june 2021 Design and Development Coordination Meeting](2021-06-08-Design-and-Development-Meeting)
-* [Wed 8 June 2021 IT Pro Presentations](2021-06-08-IT-Pro-Presentations)
+* [Tue 15 June 2021 Design and Development Coordination Meeting](2021-06-15-Design-and-Development-Meeting)
+* [Tue 8 June 2021 Design and Development Coordination Meeting](2021-06-08-Design-and-Development-Meeting)
 
 ### May 
 * [Wed 26 May 2021 IT Pro Presentations](2021-05-26-IT-Pro-Presentations)
