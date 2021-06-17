@@ -13,3 +13,5 @@
 
 * SkipTo Headings
 * SkipTo Headings & Landmarks
+* SkipTo Outline
+* SkipTo Menu
