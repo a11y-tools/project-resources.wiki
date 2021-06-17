@@ -8,3 +8,8 @@
   * Shortcutkey
   * Translations 
 * AITG Breadcrumbs
+
+## Ideas for renaming SkipTo (Round 2)
+
+* SkipTo Headings
+* SkipTo Headings & Landmarks
