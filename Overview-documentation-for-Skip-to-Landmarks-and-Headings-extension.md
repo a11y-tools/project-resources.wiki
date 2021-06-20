@@ -1,7 +1,8 @@
 ## Overview 
 
+The Skip to Landmarks and Headings extends the browser to allow users to efficiently identify and navigate to landmark regions and section headings of a web page.  
+
 ### Keyboard Navigation
-The Skip to Landmarks and Headings extension is a powerful tool to efficiently identify and navigate to landmark regions and section headings of a web page.  The extension provides .  
 
 The extension implements a long standing browser accessibility requirement to implement keyboard navigation to landmark regions and section headings based on the W3C [WCAG Success Criteria 2.4.1 Bypass Blocks](https://www.w3.org/TR/WCAG/#bypass-blocks) requirement and the W3C [UAAG Requirement 9.9 Structured Navigation](https://www.w3.org/TR/UAAG/guidelines.html#tech-nav-structure).    
 
