@@ -4,17 +4,19 @@
 
 ### Keyboard Navigation and WCAG ByPass Blocks
 
-The Skip To extension implements a long standing browser accessibility requirement to implement keyboard navigation to landmark regions and section headings based on the W3C [WCAG Success Criteria 2.4.1 Bypass Blocks](https://www.w3.org/TR/WCAG/#bypass-blocks) requirement and the W3C [UAAG Requirement 9.9 Structured Navigation](https://www.w3.org/TR/UAAG/guidelines.html#tech-nav-structure).   Many people with disabilities cannot use a mouse or touch pad to navigate the content of a web page and primarily rely on the keyboard for operating the browser.  The built-in keyboard support in browsers is limited to the TAB key to navigate to links and form controls.  The Skip To extension adds additional keyboard support to navigate the landmark and heading structure using the keyboard, a major improvement for accessing the non-interactive content of a page.   
+The Skip to extension implements a long standing browser accessibility requirement to implement keyboard navigation to landmark regions and section headings based on the W3C [WCAG Success Criteria 2.4.1 Bypass Blocks](https://www.w3.org/TR/WCAG/#bypass-blocks) requirement and the W3C [UAAG Requirement 9.9 Structured Navigation](https://www.w3.org/TR/UAAG/guidelines.html#tech-nav-structure).   Many people with disabilities cannot use a mouse or touch pad to navigate the content of a web page and primarily rely on the keyboard for operating the browser.  The built-in keyboard support in browsers is limited to the TAB key to navigate to links and form controls.  The Skip To extension adds additional keyboard support to navigate the landmark and heading structure using the keyboard, a major improvement for accessing the non-interactive content of a page.   
 
-### Page Outline
+### Heading Outline
 
-The menu outlines the heading structure of a page for all users view and identify .
-
-Screen readers have built-in functions to separately view the landmark regions and headings on a page, but the Skip To extension provides a unified and filtered list of the most frequently used regions and top level headings.  
+The Skip to menu includes an outline of the heading structure of a page for all users view and use for page navigation.  The outline provides a convenient way for users to view the content of a page without having to scroll through the web page. The outline makes the actual section and sub sections of the page visible, which is often difficult to see when just viewing the graphical rendering of a portion of a web page.  
 
 ### ARIA Landmarks  
 
 Many people are not familiar with [ARIA landmarks](https://w3c.github.io/aria-practices/#aria_landmark), but they are a powerful way to make web pages more accessible by identifying the layout and organization of a page to users of assistive technologies.  Many HTML elements like main, nav, aside, header and footer define landmarks automatically, so it is important for web designers and developers to understand how to use and create landmark regions.  The Skip To extension provides a convenient way for designers and developers see a list of the landmark regions they have defined.    
+
+### Benefits to Screen Reader Users
+
+Screen readers have built-in functions to separately view the landmark regions and headings of a page, but the Skip to extension also provides benefit to them. By providing a unified and filtered list of the most frequently used regions and top level headings, the screen reader user has a much shorter lists of items to read to get to the most important parts of a web page.  
 
 ### Skip To Options
 
