@@ -21,6 +21,6 @@ Screen readers have built-in functions to separately view the landmark regions a
 The Skip To extension options allow the user to configure the number of heading levels used to create the outline.  The benefit of limiting the heading levels is to make the outline shorter and easier to scan for topics of interest.  There is an additional option to limit the list of headings to only headings in the main landmark region.  In well structured pages, the main region contains the most important information on the page, limiting headings to the main region makes it easier to identify topics of interest by filtering out headings in other parts of the page. 
 
 
-### ARIA Landmarks  
+### What are ARIA Landmark Regions?  
 
 Many designers, developers and people browsing the web are not familiar with [ARIA landmark regions](https://w3c.github.io/aria-practices/#aria_landmark), but they are a powerful way to make web pages more accessible by identifying the layout and organization of a page to users of screen readers who cannot see the graphical rendering.  Many HTML elements like main, nav, aside, header and footer define landmark regions automatically, so it is important for web designers and developers to understand how to use and create landmark regions in order to make sure are meaningful and useful to users of screen readers.  The Skip To extension provides a convenient way for designers and developers see a list of the landmark regions they have defined.    
