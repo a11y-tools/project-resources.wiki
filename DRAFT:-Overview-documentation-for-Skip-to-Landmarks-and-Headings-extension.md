@@ -6,7 +6,7 @@
 
 ### Keyboard Navigation and WCAG Bypass Blocks
 
-The Skip To extension implements a long standing browser accessibility requirement to implement keyboard navigation to landmark regions and section headings based on the W3C [WCAG Success Criteria 2.4.1 Bypass Blocks](https://www.w3.org/TR/WCAG/#bypass-blocks) requirement and the W3C [UAAG Requirement 9.9 Structured Navigation](https://www.w3.org/TR/UAAG/guidelines.html#tech-nav-structure).   Many people with disabilities cannot use a mouse or touch pad to navigate the content of a web page and they typically rely on only using the keyboard for operating the browser.  The built-in keyboard support in browsers is limited to the TAB key to navigate to links and form controls.  The Skip to extension adds additional keyboard support to navigate the landmark and heading structure using the keyboard, a major improvement for accessing the non-interactive content of a page.   
+The Skip To extension implements a long standing browser accessibility requirement to implement keyboard navigation to landmark regions and section headings based on the W3C [WCAG Success Criteria 2.4.1 Bypass Blocks](https://www.w3.org/TR/WCAG/#bypass-blocks) requirement and the W3C [UAAG Requirement 9.9 Structured Navigation](https://www.w3.org/TR/UAAG/guidelines.html#tech-nav-structure).   Many people with disabilities cannot use a mouse or touch pad to navigate the content of a web page and they typically rely on only using the keyboard for operating the browser.  The built-in keyboard support in browsers is limited to the TAB key to navigate to links and form controls.  The Skip To extension adds additional keyboard support to navigate the landmark and heading structure using the keyboard, a major improvement for accessing the non-interactive content of a page.   
 
 ### Heading Outline
 
@@ -14,7 +14,7 @@ The Skip To menu includes an outline of the heading structure of a page for all 
 
 ### Benefits to Screen Reader Users
 
-Screen readers have built-in functions to separately view the landmark regions and headings of a page, but the Skip to extension also provides benefit to them. By providing a unified and filtered list of the most frequently used regions and top level headings, the screen reader user has a much shorter lists of items to read to get to the most important parts of a web page.  
+Screen readers have built-in functions to separately view the landmark regions and headings of a page, but the Skip To extension also provides benefit to them. By providing a unified and filtered list of the most frequently used regions and top level headings, the screen reader user has a much shorter lists of items to read to get to the most important parts of a web page.  
 
 ### Skip To Options
 
