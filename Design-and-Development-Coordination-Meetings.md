@@ -1,5 +1,8 @@
 ## 2021
 
+### July 
+* [Tue 13 July 2021 Design and Development Coordination Meeting](2021-07-13-Design-and-Development-Meeting)
+
 ### June 
 * [Tue 22 June 2021 Design and Development Coordination Meeting](2021-06-2-Design-and-Development-Meeting)
 * [Thu 17 June 2021 Design and Development Coordination Meeting](2021-06-17-Design-and-Development-Meeting)
