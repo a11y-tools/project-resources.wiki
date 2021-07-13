@@ -3,5 +3,6 @@
 * Jon Gunderson
 
 ## Agenda
+* Strategic planning
 * SkipTo Extension next steps
 * Documentation
