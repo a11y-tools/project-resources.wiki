@@ -19,3 +19,11 @@
     * [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/skipto/)
   * [Extension repository wiki](https://github.com/skipto/extension/wiki)
 * Strategic planning
+
+## Notes
+
+### SkipTo Extension
+
+* Design Updates
+    * By default, Landmarks will include 'contentinfo' (footer), such that the complete list of landmarks included *by default* would be (in this order): 'main', 'search', 'navigation', 'contentinfo'
+    * The options page would add a checkbox for including a fifth landmark in the list, namely 'complementary', which when present would be placed after 'navigation' and before 'contentinfo'.
