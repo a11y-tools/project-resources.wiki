@@ -22,7 +22,7 @@
 
 ## Notes
 
-### SkipTo Extension Updates
+### SkipTo Extension Design Updates
 
 * By default, Landmarks will include 'contentinfo' (footer), such that the complete list of landmarks included *by default* would be (in this order): 'main', 'search', 'navigation', 'contentinfo'.
 * The Preferences page would add an option for including a fifth landmark in the list, namely 'complementary', which, when present, would be placed after 'navigation' and before 'contentinfo'.
