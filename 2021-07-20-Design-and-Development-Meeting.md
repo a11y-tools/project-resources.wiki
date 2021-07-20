@@ -8,6 +8,6 @@
     * `complementary`
     * `contentinfo`
     * `banner`
-  * Other changes?
+  * Other updates or changes?
 * SkipTo website
 * Strategic planning
