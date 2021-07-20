@@ -3,6 +3,8 @@
 * Jon Gunderson
 
 ## Agenda
+* Update on changes to [A11y Evaluation Library](https://github.com/ainspector/a11y-evaluation-library) 
+  * [Planned rule additions and updates](https://github.com/ainspector/a11y-evaluation-library/wiki)
 * SkipTo Extension
   * Adding options to show additional landmark roles:
     * `complementary`
