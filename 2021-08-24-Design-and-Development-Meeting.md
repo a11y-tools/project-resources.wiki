@@ -27,3 +27,7 @@
     * [Chrome Extension](https://chrome.google.com/webstore/detail/skip-to-landmarks-and-hea/fjkpbfcodhflpdildjbmdhhmcoplghgf)
     * [Firefox Extension](https://addons.mozilla.org/en-US/firefox/addon/skipto/)
   * [Extension repository wiki](https://github.com/skipto/extension/wiki)
+
+[Added by NH]
+* New projects other than browser extensions
+  * disclosure menu library using web components
