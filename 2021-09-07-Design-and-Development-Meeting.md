@@ -9,3 +9,4 @@
 
 ## SkipTo Browser Extension
 * Version 2.0 now available
+* Explore Safari and Edge version
