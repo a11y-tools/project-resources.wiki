@@ -3,5 +3,5 @@
 * Jon Gunderson
 
 ## Agenda 
-* Tools user group meeting next week agenda
+* [Tools user group meeting agenda for 15 September](https://github.com/a11y-tools/user-group/wiki/2021-09-15-Open-Source-Web-Accessibility-Tools-User-Group-Meeting)
 * Project progress and planning
