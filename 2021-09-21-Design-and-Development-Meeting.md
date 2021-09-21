@@ -18,5 +18,5 @@
     * Section 508
   * Blog posts
     * a11y project
-* SkipTo web component 
+* SkipTo 5 script 
 * OpenAjax rule messaging updates
