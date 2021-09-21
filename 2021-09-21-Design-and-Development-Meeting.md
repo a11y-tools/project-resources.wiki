@@ -16,5 +16,7 @@
     * Educause IT Accessibility List
     * ATHEN 
     * Section 508
+  * Blog posts
+    * a11y project
 * SkipTo web component 
 * OpenAjax rule messaging updates
