@@ -8,3 +8,4 @@
   * Date
   * Agenda
 * SkipTo updates
+  * Chrome discontinuing support for Manifest 2 in January 2023
