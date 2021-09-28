@@ -27,6 +27,6 @@
 ### Informal meeting protocol
 1. Introductions
     * Depending on size of group (e.g., 15 or more) ask that introductions be brief
-2. First Agend Item: Any questions for discussion
+2. First agenda ttem: Any questions or additional agenda items for discussion?
     * Make it clear that questions at any level of familiarity with our tools are welcome
 
