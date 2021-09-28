@@ -28,6 +28,8 @@
 1. Introductions
     * Depending on size of group (e.g., 15 or more) ask that introductions be brief
 1. Definition of user group and purpose of meetings
+    * For people using our tools: forum for feedback and questions; can learn more about our tools
+    * For tools developers: forum for announcing changes to current tools; forum for introducing new tools/designs
 2. First agenda item: Any questions or additional agenda items for discussion?
     * Make it clear that questions at any level of familiarity with our tools are welcome
 
