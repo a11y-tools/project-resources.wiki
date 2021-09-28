@@ -21,3 +21,4 @@
     * Allows people who are just curious about the tools to learn more
 
 1. What are our needs as tools developers and designers?
+    * When we are designing new tools, we can demo prototypes to get feedback
