@@ -8,7 +8,7 @@
   * Date
   * Agenda
 * Tools Documentation
-
+  * [Design and Conceptual Model](https://github.com/ainspector/design/wiki/Getting-Started:-Conceptual-Foundation) 
 * SkipTo updates
   * Chrome discontinuing support for Manifest V2 in January 2023
   * Manifest V3 requires service workers and no support for background script
