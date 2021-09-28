@@ -23,3 +23,10 @@
 1. What are our needs as tools developers and designers?
     * When we are designing new tools, we can demo prototypes to get feedback
     * Forum for announcing changes to current tools
+
+### Informal meeting protocol
+1. Introductions
+    * Depending on size of group (e.g., 15 or more) ask that introductions be brief
+2. First Agend Item: Any questions for discussion
+    * Make it clear that questions at any level of familiarity with our tools are welcome
+
