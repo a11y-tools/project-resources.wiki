@@ -16,5 +16,8 @@
 ## Notes
 
 ### Tools User Group meetings
-1. What are the needs of users that having meetings help to satisfy
-1. What are our needs as tools developers and designers that the meetings would help
+1. What are the needs of users?
+    * Forum for feedback and questions
+    * Allows people who are just curious about the tools to learn more
+
+1. What are our needs as tools developers and designers?
