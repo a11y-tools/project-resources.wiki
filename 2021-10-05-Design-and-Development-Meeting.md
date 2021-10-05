@@ -9,6 +9,8 @@
 * Updates on Tools Documentation
   * [Design and Conceptual Model](https://github.com/ainspector/design/wiki/Getting-Started:-Conceptual-Foundation) 
 * SkipTo Landmarks & Headings extension
+  * Manifest V3 migration
+  * SkipTo script rewrite: rationale
   * Blog post
   * Is it possible to include landmarks created in Web Components? 
  
