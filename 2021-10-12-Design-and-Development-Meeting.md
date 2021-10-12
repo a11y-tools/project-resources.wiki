@@ -11,6 +11,7 @@
 * Setup a meeting with Matt and Brian
   * What are the short and long terms plans for web components
   * Interest in a skipto component
+  * Jon will contact them about a meeting, send a draft e-mail to Nick
 * Developing some browser extension to show accessibility information about a page
   * List of landmarks
   * List of headings
