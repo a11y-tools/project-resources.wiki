@@ -11,4 +11,12 @@
 * Setup a meeting with Matt and Brian
   * What are the short and long terms plans for web components
   * Interest in a skipto component
+* Developing some browser extension to show accessibility information about a page
+  * List of landmarks
+  * List of headings
+  * List of form controls
+  * List of links
+  * List of tables
+
+
   
