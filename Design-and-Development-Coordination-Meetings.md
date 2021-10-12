@@ -1,6 +1,7 @@
 ## 2021
 
 ### October
+* [Tue 12 October 2021 Design and Development Coordination Meeting](2021-10-12-Design-and-Development-Meeting)
 * [Tue 5 October 2021 Design and Development Coordination Meeting](2021-10-05-Design-and-Development-Meeting)
 
 ### September
