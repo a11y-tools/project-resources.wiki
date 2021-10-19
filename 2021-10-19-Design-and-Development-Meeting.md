@@ -3,4 +3,5 @@
 * Jon Gunderson
 
 ## Agenda
-* AInspector WCAG updating the evaluation when new page loads.
+* Issue when AInspector WCAG is not always updating the evaluation when a new page loads.
+
