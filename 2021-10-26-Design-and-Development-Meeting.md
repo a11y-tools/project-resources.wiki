@@ -8,4 +8,6 @@
 * AITG Meeting Thursday
 * Update on working with [Illinois Web Components Group](https://webtheme.illinois.edu/about/web-components/) (e.g. Matt Sharkey and Brian Jonkers)
   * Every other Wednesday meeting
+  * COntact Christy to learn how to transfer the database
+  * Try migrating to Illinois web toolkit to our development website
 * Update on ideas for next browser extension? 
