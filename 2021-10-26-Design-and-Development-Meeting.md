@@ -7,4 +7,5 @@
 * [IT Pro Forum](https://www.itproforum.illinois.edu) is next week
 * AITG Meeting Thursday
 * Update on working with [Illinois Web Components Group](https://webtheme.illinois.edu/about/web-components/) (e.g. Matt Sharkey and Brian Jonkers)
+  * Every other Wednesday meeting
 * Update on ideas for next browser extension? 
