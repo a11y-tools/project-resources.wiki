@@ -5,3 +5,5 @@
 ## Agenda
 * [Edits to AHS interview transcript](https://wiki.illinois.edu/wiki/display/DRESITAC/AHS+Interview+on+14+October+2021)
 * AITG Meeting Thursday
+* Update on working with [Illinois Web Components Group](https://webtheme.illinois.edu/about/web-components/) (e.g. Matt Sharkey and Brian Jonkers)
+* Update on ideas for next browser extension? 
