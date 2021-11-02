@@ -10,7 +10,7 @@
 * Review the agenda for the [Open Source Tools group meeting on 17 November](https://github.com/a11y-tools/user-group/wiki/2021-11-17-Open-Source-Web-Accessibility-Tools-User-Group-Meeting)
 * Copying AITG WordPress Database from AITG production to [AITG development website](https://accessibleitg.web.illinois.edu/dev-aitg/wp-login.php) 
   * Looks like the data is pretty up-to-date, so no need to copy.
-* Next steps working with [Illinois Web Components Group](https://webtheme.illinois.edu/about/web-components/) (e.g. Matt Sharkey and Brian Jonkers)
+* Next steps working with [Illinois Web Components Group](https://webtheme.illinois.edu/about/web-components/) (e.g. Matt Sharkey and Brian Jonker)
   * Documentation and conceptual model
   * Using the theme on the AITG website
 * Ideas on new browser extensions
