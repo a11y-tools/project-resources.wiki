@@ -12,4 +12,4 @@
 * Next steps working with [Illinois Web Components Group](https://webtheme.illinois.edu/about/web-components/) (e.g. Matt Sharkey and Brian Jonkers)
   * Documentation and conceptual model
   * Using the theme on the AITG website
-* Ideas on ne
+* Ideas on new browser extensions
