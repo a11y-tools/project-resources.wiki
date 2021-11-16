@@ -11,7 +11,7 @@
   * Adding a way to export reports
   * Make sure `copy selected text` works within all results content
 * Updating Evaluation Library
-  * Created new branch `[custom-elements-templates](https://github.com/ainspector/a11y-evaluation-library/tree/custom-elements-templates)`
+  * Created new branch [custom-elements-templates](https://github.com/ainspector/a11y-evaluation-library/tree/custom-elements-templates)
   * Added support for `shadowRoot` DOM in custom elements 
   * Added support for `attachedNodes` in `slot` elements
   * Changes created issues with a few rules:
