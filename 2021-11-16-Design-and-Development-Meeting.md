@@ -3,6 +3,7 @@
 * Jon Gunderson
 
 ## Agenda
+* Updates or additions to agenda
 * Purchasing a new MacBook Pro laptop 
   * Current laptop will not update to latest macOS needed for testing
 * Review [17 November agenda](custom-elements-templates) for the Open Source Tools Group meeting tomorrow
