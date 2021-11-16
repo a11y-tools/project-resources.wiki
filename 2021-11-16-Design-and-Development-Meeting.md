@@ -3,6 +3,7 @@
 * Jon Gunderson
 
 ## Agenda
+* Purchasing a new MacBook Pro laptop 
 * Review [17 November agenda](custom-elements-templates) for the Open Source Tools Group meeting tomorrow
 * Updates to issues related to Illinois Web Toolkit
   * Processing accessibility issues raised
