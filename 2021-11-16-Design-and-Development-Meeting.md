@@ -11,10 +11,14 @@
   * Adding a way to export reports
   * Make sure `copy selected text` works within all results content
 * Updating Evaluation Library
+  * Created new branch `[custom-elements-templates](https://github.com/ainspector/a11y-evaluation-library/tree/custom-elements-templates)`
   * Added support for `shadowRoot` DOM in custom elements 
   * Added support for `attachedNodes` in `slot` elements
+  * Changes created issues with a few rules:
+    * Landmark 4, 5, 8 and 9
+    * Widget 13
   * Need to update Widget 16 rule to report only `closed` shadowRoot DOMs
-  * Need to create a rule for SVG elements
-    * `aria-hidden` is the same as `alt=""` for `img` elements
+  * Need to create a new rule for SVG elements
+    * `aria-hidden="true"` is the same as `alt=""` for `img` elements
     * Accessible name computed from `title` element, `aria-label` or `aria-labelledby`.
   * Need to create test cases for new features 
