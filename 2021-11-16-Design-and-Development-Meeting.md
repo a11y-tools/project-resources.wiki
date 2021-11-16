@@ -28,6 +28,7 @@
   * Need to create test cases for new features 
 
 ## References
+* [il nav section · a11y-tools/web-toolkit Wiki](https://github.com/a11y-tools/web-toolkit/wiki/il-nav-section)
 * [Toolkit Navigation Sections](https://cdn.brand.illinois.edu/toolkit/dev/examples/components/navigation/sections/index.html)
 * [ACES / Research / Safety | CDN Branding Example](https://cdn.brand.illinois.edu/toolkit/dev/examples/pages/aces-research-safety/index.html)
 * [Disclosure Pattern | WAI-ARIA Authoring Practices 1.2](https://w3c.github.io/aria-practices/#disclosure)
