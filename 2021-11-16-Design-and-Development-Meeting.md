@@ -11,7 +11,7 @@
   * Adding a way to export reports
   * Make sure `copy selected text` works within all results content
 * Updating Evaluation Library
-  * Added support for `shadowRoot` DOM in custom elements
+  * Added support for `shadowRoot` DOM in custom elements 
   * Added support for `attachedNodes` in `slot` elements
   * Need to update Widget 16 rule to report only `closed` shadowRoot DOMs
   * Need to create a rule for SVG elements
