@@ -3,6 +3,7 @@
 * Jon Gunderson
 
 ## Agenda
+* Review [17 November agenda](custom-elements-templates) for the Open Source Tools Group meeting tomorrow
 * Updates to issues related to Illinois Web Toolkit
   * Processing accessibility issues raised
   * A review process for new custom elements during design and deployment
@@ -14,7 +15,7 @@
   * Created new branch [custom-elements-templates](https://github.com/ainspector/a11y-evaluation-library/tree/custom-elements-templates)
   * Added support for `shadowRoot` DOM in custom elements 
   * Added support for `attachedNodes` in `slot` elements
-  * Changes created issues with a few rules:
+  * Changes created issues with a few rules (investigating):
     * Landmark 4, 5, 8 and 9
     * Widget 13
   * Need to update Widget 16 rule to report only `closed` shadowRoot DOMs
