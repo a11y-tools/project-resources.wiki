@@ -6,7 +6,7 @@
 * Updates or additions to agenda
 * Purchasing a new MacBook Pro laptop 
   * Current laptop will not update to latest macOS needed for testing
-* Review [17 November agenda](custom-elements-templates) for the Open Source Tools Group meeting tomorrow
+* Review [17 November agenda](https://github.com/a11y-tools/user-group/wiki/2021-11-17-Open-Source-Web-Accessibility-Tools-User-Group-Meeting) for the Open Source Tools Group meeting tomorrow
 * Updates to issues related to Illinois Web Toolkit
   * Processing accessibility issues raised
   * A review process for new custom elements during design and deployment
