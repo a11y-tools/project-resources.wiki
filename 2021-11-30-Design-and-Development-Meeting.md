@@ -6,3 +6,5 @@
 * Disclosure pattern for web toolkit menus
   * https://github.com/web-illinois/toolkit/issues/235
   * https://github.com/web-illinois/toolkit/issues/234
+* SkipTo DOM Traversal
+  * Traversing the DOM to create a array of landmarks and headings
