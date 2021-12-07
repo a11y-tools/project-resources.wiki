@@ -3,6 +3,7 @@
 * Jon Gunderson
 
 ## Agenda
+* Review agenda 
 * SkipTo DOM Traversal
   * Traversing the DOM to create an array of landmarks and headings
 * New architecture for AInspector WCAG
