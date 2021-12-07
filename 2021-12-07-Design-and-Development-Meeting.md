@@ -4,6 +4,7 @@
 
 ## Agenda
 * Review agenda for any changes
+* Structure extension
 * SkipTo DOM Traversal
   * Traversing the DOM to create an array of landmarks and headings
 * New architecture for AInspector WCAG
