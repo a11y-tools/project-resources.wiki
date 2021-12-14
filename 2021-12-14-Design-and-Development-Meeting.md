@@ -7,4 +7,4 @@
 * Explore with Hadi meeting today
 * Lunch on Thursday
 * Structure Extension updates
-* AInspector WCAG updates
+* AInspector WCAG Extension updates
