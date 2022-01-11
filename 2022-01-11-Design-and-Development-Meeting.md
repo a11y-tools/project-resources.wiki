@@ -5,5 +5,5 @@
 ## Agenda
 * Review agenda for any changes
 * Explore with Hadi today
-* Structure Extension updates
+* Page Structure Extension updates
 * AInspector WCAG Extension updates
