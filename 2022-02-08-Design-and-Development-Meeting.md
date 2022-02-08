@@ -11,4 +11,8 @@
 * What's left with AInspector before release
   * Some i18n issues with options panel
 * [Documentation for AInspector](https://ainspector.disability.illinois.edu/) 
+* Highlighting and focusing elements in custom web components for Page Structure extensions 
+  * Slotted content
+  * Shadow DOM content
+* 
 
