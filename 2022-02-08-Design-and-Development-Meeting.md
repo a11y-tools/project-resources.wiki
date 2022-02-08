@@ -3,7 +3,7 @@
 * Jon Gunderson
 
 ## Agenda
-* Review agenda for any changes
+* Review agenda for any changes or additions
 * Telecommuting agreement form
 * Merging branches planning
   * dev/layout-tweaks --> dev/v2.0 or to main
