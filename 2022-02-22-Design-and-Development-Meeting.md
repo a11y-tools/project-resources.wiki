@@ -5,6 +5,9 @@
 ## Agenda
 * Future of FAE meeting
   * What does sponsorship success look like?
+    * Development resources
+    * Marketing and communications
+    * Steering committee
   * Names for Evaluation Library
     * WCAG ARIA Evaluation Library
 * Open Source Tools User Group meeting
