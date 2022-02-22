@@ -6,7 +6,7 @@
 * Future of FAE meeting
   * What does sponsorship success look like?
     * Development resources
-    * Marketing and communications
+    * Documentation, communications, (marketing?)
     * Steering committee
   * Names for Evaluation Library
     * WCAG ARIA Evaluation Library
