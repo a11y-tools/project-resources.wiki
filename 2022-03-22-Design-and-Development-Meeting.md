@@ -23,5 +23,5 @@
 
 ### Safari Extensions
 * Safari appears to have a sidebar; not sure whether it's in their API for extensions
-
+* [Orion Browser by Kagi](https://browser.kagi.com/) will run Chrome and Firefox extensions
 
