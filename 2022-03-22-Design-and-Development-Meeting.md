@@ -20,3 +20,8 @@
 * Future versions: a way to bring in the Evaluation Library and rule evaluation
   that starts with a selected element and then gives you information about all
   of the rules that apply to it.
+
+### Safari Extensions
+* Safari appears to have a sidebar; not sure whether it's in their API for extensions
+
+
