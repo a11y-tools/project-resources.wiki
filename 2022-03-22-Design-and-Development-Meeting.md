@@ -7,3 +7,5 @@
 * Reviewing AInspector documentation
 * Page Structure
 * Lit development environment
+* Evaluation Library: npm 'scripts'
+* Evaluation Library: DebugLogging
