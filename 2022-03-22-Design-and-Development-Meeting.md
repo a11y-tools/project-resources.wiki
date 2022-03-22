@@ -10,8 +10,10 @@
 * Evaluation Library: npm 'scripts'
 * Evaluation Library: DebugLogging
 
-## Page Structure
-* Possibly add 'List' tab
+## Notes
+
+### Page Structure
+* Possibly add 'List' tab (consider whether all tabs should be 'options')
 * Highlighting needs to use traversal rather than querySelector(All)
 * Future versions: a way to bring in the Evaluation Library and rule evaluation
   that starts with a selected element and then gives you information about all
