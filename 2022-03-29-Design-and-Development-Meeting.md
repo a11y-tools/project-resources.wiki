@@ -2,7 +2,8 @@
 * Jon Gunderson
 * Nicholas Hoyt
 
-## Draft Agenda
+## Agenda
+* Review agenda for additions or changes
 * AInspector 2.0 release
 * Updating evaluation library and fae-util used by FAE
 * Reviewing AInspector documentation
