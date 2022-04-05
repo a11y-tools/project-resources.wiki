@@ -14,4 +14,5 @@
     1. assistive technologies and other resources available on campus
     1. panel session: people with disabilities from campus community discussing their experience in dealing with IT
     1. update on campus policy
-    1. communities of practice: e.g. members of liason program connecting with others with similar interests/goals
+    1. communities of practice: e.g. members of liasson program connecting with others with similar interests/goals
+       (or possibly a tools group?)
