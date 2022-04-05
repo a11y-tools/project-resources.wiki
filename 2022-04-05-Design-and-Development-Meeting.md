@@ -13,9 +13,9 @@
 
 ### GAAD event on May 19th: possible tracks
 * Assistive Technologies and other resources available on campus
-* Panel Session: people with disabilities from campus community discussing their experience
+* Panel Session: People with disabilities from campus community discussing their experiences
   in dealing with IT
-* Update on Campus policy
+* Update on Campus Policy for IT Accessibility
 * Communities of Practice: e.g. members of liasson program connecting with others with
   similar interests/goals (possibly a tools group?)
 
