@@ -9,4 +9,5 @@
 * Page Structure browser extension
 * Web toolkit development
 * Evaluation library
+  * JSON parsing
   * Accessible name calculation
