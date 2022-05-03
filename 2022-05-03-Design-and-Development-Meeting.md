@@ -4,7 +4,6 @@
 
 ## Agenda
 * Review agenda for additions or changes
-* Page Structure browser extension
-  * Publish 0.9.0 version to Mozilla Store
+* Next steps with Page Structure browser extension
 * Web toolkit development
 * Update on evaluation library development
