@@ -8,3 +8,4 @@
 * Update on Web toolkit development
 * Update on annual report
 * Update on evaluation library development
+  * Using `node` and `github.io` to generate HTML documentation of rules
