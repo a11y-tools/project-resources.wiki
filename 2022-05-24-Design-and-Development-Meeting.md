@@ -16,5 +16,6 @@
     * Add labels to the highlight boxes: e.g. h1, main, etc.
 
 * Annual report
-  Suggestion:  With the investment the University is making in the Liaison program there are many people new to accessibility being asked to assess the accessibility of online resources.   The accessibility tools developed by the Accessible IT Group are designed to help people new to accessibility be able to learn and report accessibility issues.
+  * Suggestion A:  With the investment the University is making in the Liaison program there are many people new to accessibility being asked to assess the accessibility of online resources.   The accessibility tools developed by the Accessible IT Group are designed to help people new to accessibility be able to learn and report accessibility issues.
+ * Suggestion B: Software tools magnify the effectiveness of the human resources of the university to support IT accessibility.    
  
