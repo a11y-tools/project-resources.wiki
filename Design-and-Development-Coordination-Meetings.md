@@ -1,7 +1,7 @@
 ## 2022
 
 ### May
-* [Tue 26 May 2022 Design and Development Coordination Meeting](2022-05-26-Design-and-Development-Meeting)
+* [Thu 26 May 2022 Design and Development Coordination Meeting](2022-05-26-Design-and-Development-Meeting)
 * [Tue 24 May 2022 Design and Development Coordination Meeting](2022-05-24-Design-and-Development-Meeting)
 * [Tue 17 May 2022 Design and Development Coordination Meeting](2022-05-17-Design-and-Development-Meeting)
 * [Thu 5 May 2022 Design and Development Coordination Meeting](2022-05-05-Design-and-Development-Meeting)
