@@ -4,4 +4,4 @@
 
 ## Agenda
 * Generating HTML documentation for github.io from repository content
-* Automating generation using CLIs
+* Automating HTML documentation generation using GitHUb CLIs
