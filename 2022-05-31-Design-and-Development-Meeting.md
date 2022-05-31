@@ -14,7 +14,11 @@
 ## Notes
 
 ### IT Pro Presentation
-
+Jon:
 * Changes in AInspector: export feature and additional info in element-level view
 * Status of updates to Evaluation Library
 * Plans for Future of FAE
+
+Nick:
+* Page Structure
+* SkipTo Landmarks & Headings
