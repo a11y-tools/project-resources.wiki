@@ -4,6 +4,7 @@
 
 ## Agenda
 * Review agenda for additions or changes
+* IT Pro Presentation
 * Update on Page Structure browser extension
 * Update on annual report
 * Update on evaluation library development
