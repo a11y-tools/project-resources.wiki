@@ -32,7 +32,16 @@ subsections (covers many pages) should have HTML headings.
 ```
 
 #### Landmarks
-Semantic regions such as 'header', 'nav', 'main', 'footer', 'aside', and 'search'.
+Semantic regions such as:
+
+| HTML Element | ARIA Role     |
+| ------------ | ------------- |
+| main         | main          |
+| header       | banner        |
+| footer       | contentinfo   |
+| nav          | navigation    |
+| div or form  | search        |
+| aside        | complementary |
 
 ```
 [PRESENTER NOTES]
