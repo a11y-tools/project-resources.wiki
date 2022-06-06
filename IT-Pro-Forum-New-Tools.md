@@ -97,14 +97,8 @@ Installation:
     * Are headings used, and do they properly label the content sections? Are they used in the proper order?
     * Are landmarks used to identify the important regions on a page?
 
-* SkipTo Landmarks & Headings is an assistive technology. It enables easy and efficient navigation with the page to its headings and important landmark regions.
-    * Default heading levels:  h1 – h3 (configurable to maximum depth of h6)
+* SkipTo Landmarks & Headings is an assistive technology. It enables fast and efficient navigation within the page to the section headings and important landmark regions.
+    * Heading levels are configurable; default is 'h1' through 'h3'
     * Not all landmarks are shown
         * Always shown: 'main', 'search', 'navigation' and 'contentinfo'
         * Optionally, 'complementary' landmarks can be included
-
-```
-[PRESENTER NOTES]
-Through user preferences you can change this from a minimum depth of h2 to a maximum of h6.
-```
-
