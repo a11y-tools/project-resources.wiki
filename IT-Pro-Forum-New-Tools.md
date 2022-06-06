@@ -26,6 +26,7 @@ of the page (especially true of the top-level headings).
 
 ```
 [PRESENTER NOTES]
+
 As pointed out in WCAG 2.1 (Success Criterion 2.4.10 - Section Headings), not all
 pages require headings. However, any page with content broken down into sections and
 subsections (covers many pages) should have HTML headings.
@@ -45,6 +46,7 @@ Semantic regions such as:
 
 ```
 [PRESENTER NOTES]
+
 As pointed out on the WebAIM page linked below, every page should have one 'main'
 element, and most pages should have only one 'header' and one 'footer'. All three
 of these should be top-level elements (direct children of the 'body' element).
