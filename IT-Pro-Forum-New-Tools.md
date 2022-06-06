@@ -36,7 +36,8 @@ Utilize the Firefox Sidebar to display the semantic structure of a web page, inc
 
 [DEMO]
 
-Installation: [Page Structure for 🦊 Firefox](https://addons.mozilla.org/en-US/firefox/addon/page-structure/)
+Installation:
+* [Page Structure for Firefox](https://addons.mozilla.org/en-US/firefox/addon/page-structure/)
 
 ## SkipTo Extension
 
@@ -45,7 +46,7 @@ Provides keyboard access to landmark regions and headings (h1–h6) on a web pag
 [DEMO]
 
 Installation:
-* [SkipTo Landmarks & Headings for 🦊 Firefox](https://addons.mozilla.org/en-US/firefox/addon/skipto/)
+* [SkipTo Landmarks & Headings for Firefox](https://addons.mozilla.org/en-US/firefox/addon/skipto/)
 * [SkipTo Landmarks & Headings for Brave/Chrome](https://chrome.google.com/webstore/detail/skipto-landmarks-headings/fjkpbfcodhflpdildjbmdhhmcoplghgf)
 
 ## Differences
