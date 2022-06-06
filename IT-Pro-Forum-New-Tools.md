@@ -1,4 +1,12 @@
-## Overview
+## Overview [SLIDE]
+
+Two new browser extension tools:
+* Page Structure
+* SkipTo Landmarks & Headings
+
+What do they do, and why are they useful?
+
+## The Importance of Semantic Structure [SLIDE]
 
 ### Structural Elements
 
@@ -30,7 +38,7 @@ More than one region of the same type need unique labels so that users can tell 
 
 * [WebAIM: Semantic Structure: Regions, Headings, and Lists](https://webaim.org/techniques/semanticstructure/)
 
-## Page Structure for Firefox
+## Page Structure for Firefox [SLIDE]
 
 Utilize the Firefox Sidebar to display the semantic structure of a web page, including its page title, headings, and landmark regions, for web accessibility evaluation.
 
@@ -39,7 +47,7 @@ Utilize the Firefox Sidebar to display the semantic structure of a web page, inc
 Installation:
 * [Page Structure for Firefox](https://addons.mozilla.org/en-US/firefox/addon/page-structure/)
 
-## SkipTo Extension
+## SkipTo Extension [SLIDE]
 
 Provides keyboard access to landmark regions and headings (h1–h6) on a web page.
 
@@ -49,7 +57,7 @@ Installation:
 * [SkipTo Landmarks & Headings for Firefox](https://addons.mozilla.org/en-US/firefox/addon/skipto/)
 * [SkipTo Landmarks & Headings for Brave/Chrome](https://chrome.google.com/webstore/detail/skipto-landmarks-headings/fjkpbfcodhflpdildjbmdhhmcoplghgf)
 
-## Differences
+## Differences [SLIDE]
 
 * Page Structure lists all headings and landmarks on a page. Its purpose is for manual checking of the semantic structure of a page.
     * Does the page title accurately describe what is found on the page?
@@ -59,7 +67,3 @@ Installation:
 * SkipTo Landmarks & Headings is an assistive technology. It enables easy and efficient navigation with the page to its headings and important landmark regions.
     * Heading levels displayed are configurable. By default, only h1 through h3 are shown. Through user preferences you can change this to a depth of h2 (minimum) to h6 (maximum depth).
     * Not all landmarks are shown. The extension will alway list 'main', 'search', 'navigation'
-
-### Resources
-
-* [SkipTo Extension: Documentation](https://skipto.github.io/)
