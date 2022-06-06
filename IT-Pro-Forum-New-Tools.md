@@ -26,7 +26,7 @@ More than one region of the same type need unique labels so that users can tell 
 
 * All users benefit from being able to scan the headings on a page and treat them as if they were an outline or table of contents.
 
-* Screen reader users rely heavily on navigating among headings (especially the top-level headings: h1, h2, h3).
+* Screen reader users rely heavily on navigating within pages among headings (especially the top-level headings: h1, h2, h3) and landmark regions.
 
 ### Resources
 
