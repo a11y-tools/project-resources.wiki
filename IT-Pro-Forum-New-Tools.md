@@ -97,5 +97,12 @@ Installation:
     * Are landmarks used to identify the important regions on a page?
 
 * SkipTo Landmarks & Headings is an assistive technology. It enables easy and efficient navigation with the page to its headings and important landmark regions.
-    * Heading levels displayed are configurable. By default, only h1 through h3 are shown. Through user preferences you can change this to a depth of h2 (minimum) to h6 (maximum depth).
-    * Not all landmarks are shown. The extension will alway list the following landmark roles: 'main', 'search', 'navigation', and 'contentinfo'. You can toggle on or off the display of 'complementary' landmarks ('aside' element).
+    * Heading levels displayed are configurable
+    * Default:  h1 – h3
+```
+[PRESENTER NOTES]
+Through user preferences you can change this from a minimum depth of h2 to a maximum of h6.
+```
+    * Not all landmarks are shown.
+    * Always shown: 'main', 'search', 'navigation' and 'contentinfo'
+    * Optionally, 'complementary' landmarks can be included
