@@ -1,6 +1,4 @@
-## Page Structure for Firefox
-
-Utilize the Firefox Sidebar to display the semantic structure of a web page, including its page title, headings, and landmark regions, for web accessibility evaluation.
+## Overview
 
 ### Structural Elements
 
@@ -32,4 +30,20 @@ More than one region of the same type need unique labels so that users can tell 
 
 * [WebAIM: Semantic Structure: Regions, Headings, and Lists](https://webaim.org/techniques/semanticstructure/)
 
+## Page Structure for Firefox
+
+Utilize the Firefox Sidebar to display the semantic structure of a web page, including its page title, headings, and landmark regions, for web accessibility evaluation.
+
+[DEMO]
+
 ## SkipTo Extension
+
+Provides keyboard access to landmark regions and headings (h1–h6) on a web page.
+
+[DEMO]
+
+## Differences
+
+* Page Structure lists all headings and landmarks on a page. Its purpose is for manual checking of the semantic structure of a page.
+    * Are headings used, and do they properly label the content sections? Are they used in the proper order?
+    * Are landmarks used to identify the important regions on a page, such as 'main', 'header', 'footer' and 'nav'?
