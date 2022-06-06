@@ -47,7 +47,7 @@ Utilize the Firefox Sidebar to display the semantic structure of a web page, inc
 Installation:
 * [Page Structure for Firefox](https://addons.mozilla.org/en-US/firefox/addon/page-structure/)
 
-## SkipTo Extension [SLIDE]
+## SkipTo Landmarks & Headings [SLIDE]
 
 Provides keyboard access to landmark regions and headings (h1–h6) on a web page.
 
@@ -57,7 +57,7 @@ Installation:
 * [SkipTo Landmarks & Headings for Firefox](https://addons.mozilla.org/en-US/firefox/addon/skipto/)
 * [SkipTo Landmarks & Headings for Brave/Chrome](https://chrome.google.com/webstore/detail/skipto-landmarks-headings/fjkpbfcodhflpdildjbmdhhmcoplghgf)
 
-## Differences Between Page Structure and SkipTo [SLIDE]
+## Differences between the two extensions [SLIDE]
 
 * Page Structure lists all headings and landmarks on a page. Its purpose is for manual checking of the semantic structure of a page.
     * Does the page title accurately describe what is found on the page?
