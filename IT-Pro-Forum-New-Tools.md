@@ -34,14 +34,14 @@ subsections (covers many pages) should have HTML headings.
 #### Landmarks
 Semantic regions such as:
 
-| HTML Element   | ARIA Role     | Notes            |
-| -------------- | ------------- | ---------------- |
-| main           | main          | default role     |
-| header         | banner        | default role     |
-| footer         | contentinfo   | default role     |
-| nav            | navigation    | default role     |
-| ? (div, form)  | search        | role="search"    |
-| aside          | complementary | default role     |
+| HTML Element      | ARIA Role     | Notes            |
+| ----------------- | ------------- | ---------------- |
+| `main`            | main          | default role     |
+| `header`          | banner        | default role     |
+| `footer`          | contentinfo   | default role     |
+| `nav`             | navigation    | default role     |
+| ? (`div`, `form`) | search        | role="search"    |
+| `aside`           | complementary | default role     |
 
 ```
 [PRESENTER NOTES]
