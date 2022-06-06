@@ -1,6 +1,6 @@
-## Overview [SLIDE]
+## New Accessibility Tools [SLIDE]
 
-Two new browser extension tools:
+Two new browser extensions:
 * Page Structure
 * SkipTo Landmarks & Headings
 
