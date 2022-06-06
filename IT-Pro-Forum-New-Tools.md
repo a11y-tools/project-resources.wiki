@@ -6,7 +6,7 @@ Utilize the Firefox Sidebar to display the semantic structure of a web page, inc
 
 #### Page Title
 
-Included because heading semantics (hierarchical labels describing sections of content) should align with the title of the page.
+Included because heading semantics (hierarchical labels describing sections of content) should align with the title of the page (especially the top-level headings).
 
 #### Headings
 
