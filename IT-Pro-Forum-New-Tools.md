@@ -54,7 +54,8 @@ Generally a page should have a primary navigation region, and perhaps one or two
 secondary 'nav' regions. Links in the 'footer' do not necessarily need to be enclosed
 in a 'nav' element.
 
-More than one region of the same type need unique labels so that users can tell them apart. (See this frequently with the 'navigation' role.)
+When there are multiple landmark regions of the same type, each needs a unique label
+so that users can tell them apart. (We see this frequently with the 'navigation' role.)
 ```
 
 ### Benefits of Clear Semantic Structure
@@ -97,12 +98,13 @@ Installation:
     * Are landmarks used to identify the important regions on a page?
 
 * SkipTo Landmarks & Headings is an assistive technology. It enables easy and efficient navigation with the page to its headings and important landmark regions.
-    * Heading levels displayed are configurable
-    * Default:  h1 – h3
+    * Default heading levels:  h1 – h3 (configurable to maximum depth of h6)
+    * Not all landmarks are shown
+        * Always shown: 'main', 'search', 'navigation' and 'contentinfo'
+        * Optionally, 'complementary' landmarks can be included
+
 ```
 [PRESENTER NOTES]
 Through user preferences you can change this from a minimum depth of h2 to a maximum of h6.
 ```
-    * Not all landmarks are shown.
-    * Always shown: 'main', 'search', 'navigation' and 'contentinfo'
-    * Optionally, 'complementary' landmarks can be included
+
