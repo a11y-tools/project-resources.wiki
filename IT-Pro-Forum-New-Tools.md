@@ -102,3 +102,16 @@ Installation:
     * Not all landmarks are shown
         * Always shown: 'main', 'search', 'navigation' and 'contentinfo'
         * Optionally, 'complementary' landmarks can be included
+
+```
+[PRESENTER NOTES]
+
+WebAIM: Semantic Structure: Regions, Headings, and Lists
+https://webaim.org/techniques/semanticstructure/
+
+Page Structure for Firefox
+https://addons.mozilla.org/en-US/firefox/addon/page-structure/
+
+SkipTo Landmarks & Headings: Documentation
+https://skipto.github.io/
+```
