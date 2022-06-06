@@ -53,6 +53,9 @@ Provides keyboard access to landmark regions and headings (h1–h6) on a web pag
 
 [DEMO]
 
+Keyboard Shortcuts:
+* [SkipTo Extension: Documentation](https://skipto.github.io/)
+
 Installation:
 * [SkipTo Landmarks & Headings for Firefox](https://addons.mozilla.org/en-US/firefox/addon/skipto/)
 * [SkipTo Landmarks & Headings for Brave/Chrome](https://chrome.google.com/webstore/detail/skipto-landmarks-headings/fjkpbfcodhflpdildjbmdhhmcoplghgf)
@@ -66,4 +69,4 @@ Installation:
 
 * SkipTo Landmarks & Headings is an assistive technology. It enables easy and efficient navigation with the page to its headings and important landmark regions.
     * Heading levels displayed are configurable. By default, only h1 through h3 are shown. Through user preferences you can change this to a depth of h2 (minimum) to h6 (maximum depth).
-    * Not all landmarks are shown. The extension will alway list 'main', 'search', 'navigation'
+    * Not all landmarks are shown. The extension will alway list the following landmark roles: 'main', 'search', 'navigation', and 'contentinfo'. You can toggle on or off the display of 'complementary' landmarks ('aside' element).
