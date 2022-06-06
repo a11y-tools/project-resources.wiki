@@ -105,9 +105,8 @@ Installation:
         * Always shown: 'main', 'search', 'navigation' and 'contentinfo'
         * Optionally, 'complementary' landmarks can be included
 
-```
 [PRESENTER NOTES]
-
+```
 WebAIM: Semantic Structure: Regions, Headings, and Lists
 https://webaim.org/techniques/semanticstructure/
 
