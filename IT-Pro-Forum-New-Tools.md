@@ -11,17 +11,21 @@ What do they do, and why are they useful?
 ### Structural Elements
 
 #### Page Title
+Describes the content or purpose of the page
 
+[PRESENTER NOTES]
 Included because heading semantics (hierarchical labels describing sections of content) should align with the title of the page (especially the top-level headings).
 
 #### Headings
+Provide labels for the content sections and subsections
 
+[PRESENTER NOTES]
 As pointed out in WCAG 2.1 (Success Criterion 2.4.10 - Section Headings), not all pages require headings. However, any page with content broken down into sections (covers many pages) should have HTML headings.
 
 #### Landmarks
-
 Semantic regions such as 'header', 'nav', 'main', 'footer', 'aside', and 'search'.
 
+[PRESENTER NOTES]
 As pointed out on the WebAIM page linked below, every page should have one 'main' element, and most pages should have only one 'header' and one 'footer'. All three of these should be top-level elements (direct children of the 'body' element).
 
 WebAIM also warns against the overuse of 'nav' elements (or the 'navigation' role). Generally a page should have a primary navigation region, and perhaps one or two secondary 'nav' regions. Links in the 'footer' do not necessarily need to be enclosed in a 'nav' element.
