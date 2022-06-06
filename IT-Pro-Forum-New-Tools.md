@@ -114,6 +114,6 @@ https://webaim.org/techniques/semanticstructure/
 Page Structure for Firefox
 https://addons.mozilla.org/en-US/firefox/addon/page-structure/
 
-SkipTo Landmarks & Headings: Documentation
+SkipTo Landmarks & Headings: Documentation with Installation Links
 https://skipto.github.io/
 ```
