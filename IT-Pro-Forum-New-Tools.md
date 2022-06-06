@@ -16,7 +16,7 @@ Included because heading semantics (hierarchical labels describing sections of c
 
 #### Headings
 
-As pointed out in WCAG 2.1 (Success Criteria 2.4.10 - Section Headings), not all pages require headings. However, any page with content broken down into sections (covers many pages) should have HTML headings.
+As pointed out in WCAG 2.1 (Success Criterion 2.4.10 - Section Headings), not all pages require headings. However, any page with content broken down into sections (covers many pages) should have HTML headings.
 
 #### Landmarks
 
