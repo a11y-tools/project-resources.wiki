@@ -22,7 +22,7 @@ of the page (especially true of the top-level headings).
 ```
 
 #### Headings
-`h1` – `h6`: Provide labels for the content sections and subsections
+`h1` – `h6`: Provide labels for sections and subsections of content
 
 ```
 [PRESENTER NOTES]
