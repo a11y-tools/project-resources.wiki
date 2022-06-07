@@ -5,7 +5,7 @@
 ## Agenda
 * Review agenda for additions or changes
 * IT Pro Presentation
-  * Changes to slides
+  * Changes to [slides](https://accessibleit.disability.illinois.edu/presentations/2022-06-itpro/)
   * Zoom link for tomorrow
 * Project planning for next year
 * Update on Page Structure browser extension
