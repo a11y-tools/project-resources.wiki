@@ -33,7 +33,7 @@ subsections (covers many pages) should have HTML headings.
 ```
 
 #### Landmarks
-Semantic regions such as:
+Define semantic regions on the page:
 
 | HTML Element      | ARIA Role     | Notes            |
 | ----------------- | ------------- | ---------------- |
