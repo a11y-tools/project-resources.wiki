@@ -16,9 +16,9 @@ Describes the content or purpose of the page
 ```
 [PRESENTER NOTES]
 
-Page Title is included here as a structural element because the heading semantics
-(hierarchical labels describing sections of content) should align with the title
-of the page (especially true of the top-level headings).
+We include Page Title as a structural element because:
+* It should describe the main content of the page, and
+* most likely, top-level heading semantics should align with it.
 ```
 
 #### Headings
