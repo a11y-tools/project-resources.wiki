@@ -18,7 +18,7 @@ Describes the content or purpose of the page
 
 We include Page Title as a structural element because:
 * It should describe the main content of the page, and
-* most likely, top-level heading semantics should align with it.
+* in many cases, the semanctics of top-level headings should be aligned with the page title.
 ```
 
 #### Headings
