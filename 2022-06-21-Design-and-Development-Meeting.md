@@ -1,0 +1,13 @@
+## Present
+* Jon Gunderson
+* Nicholas Hoyt
+
+## Agenda
+* Review agenda for additions or changes
+* GitHub Repository Re-organization
+    * Renaming GutHub SkipTo organization, possible options:
+        1. SkipTo-landmarks-headings
+        1. a11y-skipto
+    * Moving "AInspector for Firefox" repository from "AInspector" organization to the "OpenA11y" organization
+        * It uses the OpenA11y evaluation library, so it would be easier to document as a part of the "OpenA11y" organization using GitHub.io.
+
