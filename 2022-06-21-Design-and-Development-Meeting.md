@@ -11,5 +11,5 @@
         1. a11y-skipto
     * Moving "AInspector for Firefox" repository from "AInspector" organization to the "OpenA11y" organization
         * It uses the OpenA11y evaluation library, so it would be easier to document as a part of the "OpenA11y" organization using GitHub.io.
-        * illinois-dres-aitg repo: clarify its purpose and future usage
+    * illinois-dres-aitg repo: clarify its purpose and future usage
 
